@@ -3,6 +3,14 @@ Running Binacle.Net with your own presets is highly desirable, especially if you
 This way, you avoid the need to send all of the bins in every request.
 
 
+## Contents
+1. [Step 1: Modify Presets](#step-1-modify-presets)
+2. [Step 2: Use a Bind Mount to Replace Default Presets](#step-2-use-a-bind-mount-to-replace-default-presets)
+    - [Option 1: Command Line](#option-1-command-line)
+    - [Option 2: Docker Compose](#option-2-docker-compose)
+3. [Docker Compose File Template](#docker-compose-file-template)
+
+
 ## Step 1: Modify Presets
 - Download the [Presets.json](https://github.com/ChrisMavrommatis/Binacle.Net/blob/main/src/Binacle.Net.Api/Config_Files/Presets.json) file.
 - Modify the file according to your requirements. 
