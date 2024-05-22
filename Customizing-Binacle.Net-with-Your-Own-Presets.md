@@ -2,10 +2,10 @@ Running Binacle.Net with your own presets is highly desirable, especially if you
 
 This way, you avoid the need to send all of the bins in every request.
 
+
 # Step 1: Modify Presets
 - Download the [Presets.json](https://github.com/ChrisMavrommatis/Binacle.Net/blob/main/src/Binacle.Net.Api/Config_Files/Presets.json) file.
 - Modify the file according to your requirements. 
-
 
 > [!Caution] 
 >
@@ -15,7 +15,8 @@ This way, you avoid the need to send all of the bins in every request.
 # Step 2: Use a Bind Mount to Replace Default Presets
 Replace the default `Presets.json` located at `/app/Config_Files/Presets.json` with your customized version by using a bind mount.
 
-There are 2 options to achieve that locally using docker
+There are 2 options to achieve that locally using docker.
+
 
 ## Option 1: Command Line
 1. Place the updated `Presets.json` file anywhere on your system.
@@ -23,7 +24,6 @@ There are 2 options to achieve that locally using docker
 3. Run the following command:
 
 ```bash
-
 docker run --name binacle-net -p 8080:8080 -e SWAGGER_UI=True -v $(pwd)/Presets.json:/app/Config_Files/Presets.json:ro chrismavrommatis/binacle-net:latest
 ```
 
@@ -31,15 +31,14 @@ docker run --name binacle-net -p 8080:8080 -e SWAGGER_UI=True -v $(pwd)/Presets.
 >
 > If you are running under **Windows** replace `$(pwd)` with `%cd%`, so the command looks like this:
 
-
 ```cmd
 docker run --name binacle-net -p 8080:8080 -e SWAGGER_UI=True -v %cd%/Presets.json:/app/Config_Files/Presets.json:ro chrismavrommatis/binacle-net:latest
 ```
 
-
 > [!Note]
 >
 > Since we are using a bind mount for a single file, the full path must be provided.
+
 
 ## Option 2: Docker Compose
 
@@ -52,15 +51,13 @@ docker run --name binacle-net -p 8080:8080 -e SWAGGER_UI=True -v %cd%/Presets.js
 docker compose up
 ```
 
-# Docker Compose File Template
 
+# Docker Compose File Template
 
 > [!Note]
 > Using the long syntax in the Docker Compose file allows you to specify a relative path rather than an absolute one.
 
 ```yaml
-
-
 services:
   binacle-net:
     image: chrismavrommatis/binacle-net:latest
@@ -74,5 +71,6 @@ services:
     environment:
       - SWAGGER_UI=True
 ```
+
 
 By following these steps, you can easily run Binacle.Net with your customized presets, ensuring optimal performance and avoiding the need to send bin data with every request.
