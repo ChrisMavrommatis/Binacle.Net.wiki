@@ -1,3 +1,5 @@
 - [Home](Home)
+- [Guides](Guides)
+  - [Quick Start](Quick-Start)
 - [Customization](Customization)
   - [Customizing Presets](Customizing-Presets)
