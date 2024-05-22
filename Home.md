@@ -1,7 +1,7 @@
 Welcome to the Binacle.Net wiki!
 
 
-# What is Binacle.Net
+## What is Binacle.Net
 
 
 
