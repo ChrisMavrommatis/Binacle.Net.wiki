@@ -77,5 +77,6 @@ If your existing measurements are in a unit other than centimeters, it is advisa
 - **Accuracy:** Double-check the accuracy of your measurements to ensure optimal packing efficiency and avoid errors in bin selection.
 - **Automation:** Consider automating the measurement conversion process to maintain consistency and reduce manual workload.
 - **Standardization:** Standardize the measurement input process across your inventory management system to prevent discrepancies and ensure uniform data entry.
+- **Use Maximum Measurements:** When measuring items, use the maximum dimensions to account for any slight variations or irregularities. This helps avoid fitting errors and ensures all items will fit into the selected bins correctly.
 
 By paying close attention to these details, you can ensure a smooth integration with Binacle.Net and maximize the efficiency of your packing and shipping operations.
