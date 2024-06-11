@@ -1,6 +1,14 @@
 
 Businesses wishing to integrate Binacle.Net will need to make some important decisions beforehand.
 
+
+## Contents
+1. [The Bin Set](#the-bin-set)
+    1. [Option 1: Using the Final Bin Destination Dimensions](#option-1-using-the-final-bin-destination-dimensions)
+    2. [Option 2: Using Your Own Packaging Boxes as Bins](#option-2-using-your-own-packaging-boxes-as-bins)
+    3. [Additional Considerations](#additional-considerations)
+2. [Dimensions and Unit of measurement](#dimensions-and-unit-of-measurement)
+
 ## The Bin Set
 Choosing the set of bins is a critical decision to make before integrating Binacle.Net. 
 Fortunately, this choice is flexible and can be changed. 
@@ -53,12 +61,21 @@ By carefully weighing these factors and making informed decisions, you can optim
 
 ---
 
-## Dimensions and Unit of measurement
-This is potentially the most labor intensive procedure you will face when integrating with Binacle.Net.
+## Dimensions and Unit of Measurement
+This is potentially the most important and labor-intensive procedure you will face when integrating with Binacle.Net.
 
-Binacle.Net assumes the unit of measurement is centimeters by default.
-It can work with any unit of measurement as long as the unit is an integer and follows the same principles.
-It is inadvisable to change this unless you really need to.
+### Measurement Unit
+Binacle.Net assumes the unit of measurement is centimeters by default. However, it can work with any unit of measurement as long as the unit is an integer and follows the same principles. While it is technically possible to use other units, it is advisable to stick with centimeters to avoid unnecessary complications.
 
+### Consistent Dimensions
+Ensure that all product measurements in your backend are accurate and consistent. Binacle.Net does not handle irregular shapes, so you must provide dimensions for items as if they are rectangular prisms (3D rectangles).
 
-2. **Consistent Dimensions:** Ensure that all product measurements in your backend are accurate and consistent. Binacle.Net does not handle irregular shapes, so you must provide dimensions for items as if they are rectangular prisms (3D rectangles).
+### Conversion Considerations
+If your existing measurements are in a unit other than centimeters, it is advisable to perform a conversion to centimeters. This can be done by storing the converted measurements or by converting them on the fly, for example, if your measurements are in millimeters.
+
+### Additional Tips
+- **Accuracy:** Double-check the accuracy of your measurements to ensure optimal packing efficiency and avoid errors in bin selection.
+- **Automation:** Consider automating the measurement conversion process to maintain consistency and reduce manual workload.
+- **Standardization:** Standardize the measurement input process across your inventory management system to prevent discrepancies and ensure uniform data entry.
+
+By paying close attention to these details, you can ensure a smooth integration with Binacle.Net and maximize the efficiency of your packing and shipping operations.
