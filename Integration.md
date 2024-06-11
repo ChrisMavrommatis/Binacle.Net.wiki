@@ -8,7 +8,7 @@ Consider the following options based on your business needs and operational scal
 
 
 #### Option 1: Using the Final Bin Destination Dimensions
-With this option, you use the dimensions of the final lockers for your bins. hen you can call the Api to determine which one of the lockers will fit all of the items in an order.
+With this option, you use the dimensions of the final lockers for your bins. Then you can call the Api to determine which one of the lockers will fit all of the items in an order.
 
 **Advantages:**
 - **Maximizes:** Space Utilization: Fully utilizes the available locker space.
