@@ -1,4 +1,5 @@
 - [Home](Home)
 - [Quick Start](Quick-Start)
+- [Integration](Integration)
 - [Customization](Customization)
   - [Customizing Presets](Customizing-Presets)
