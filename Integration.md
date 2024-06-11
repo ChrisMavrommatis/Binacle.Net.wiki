@@ -11,9 +11,8 @@ Consider the following options based on your business needs and operational scal
 With this option, you use the dimensions of the final lockers for your bins. Then you can call the Api to determine which one of the lockers will fit all of the items in an order.
 
 **Advantages:**
-- **Maximizes:** Space Utilization: Fully utilizes the available locker space.
-- **Flexibility:** Accommodates a variety of item sizes and shapes.
-- **Adaptability:** Easily adjustable if locker dimensions change.
+- **Maximizes Space Utilization:** Fully utilizes the available locker space.
+- **Adaptability:** Easily adjustable if provider's locker dimensions change.
 
 **Disadvantages:**
 - **Complex Management:** Requires tracking each provider's bin set separately.
@@ -30,12 +29,11 @@ With this option, you commit to a set of boxes and you will have to manually ass
 **Advantages:**
 - **Standardized Packing:** Reduces packing time and errors with a consistent set of box sizes.
 - **Simplified Inventory Management:** Easier to manage inventory with standardized boxes.
-- **Uniformity:** Boxes can be designed to fit into lockers from multiple providers.
+- **Uniformity:** Boxes can be ordered to fit into lockers from multiple providers.
 - **Cost Efficiency:** Potentially reduces costs through bulk purchasing and streamlined logistics.
 
 **Disadvantages:**
 - **Limited Space Utilization:** May not fully utilize locker space if box sizes do not match locker dimensions perfectly.
-- **Reduced Flexibility:** Less adaptable to varying item sizes and shapes.
 - **Manual Assignment:** Requires manual assignment of lockers, increasing initial integration labor.
 
 **Ideal For:**
