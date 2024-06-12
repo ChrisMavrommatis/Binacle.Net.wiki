@@ -2,6 +2,6 @@
 - [Quick Start](Quick-Start)
 - [Integration](Integration)
   - [Dimensions and Unit of Measurement](Integration%3A-Dimensions-and-Unit-of-Measurement)
-  - [The Bin Set](Integration:-The-Bin-Set)
+  - [The Bin Set](Integration%3A-The-Bin-Set)
 - [Customization](Customization)
   - [Customizing Presets](Customizing-Presets)
