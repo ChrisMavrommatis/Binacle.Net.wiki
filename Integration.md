@@ -10,3 +10,4 @@ Businesses wishing to integrate Binacle.Net will need to make some important dec
     1. [Option 1: Using the Final Bin Destination Dimensions](Integration%3A-The-Bin-Set#option-1-using-the-final-bin-destination-dimensions)
     2. [Option 2: Using Your Own Packaging Boxes as Bins](Integration%3A-The-Bin-Set#option-2-using-your-own-packaging-boxes-as-bins)
     3. [Additional Considerations](Integration%3A-The-Bin-Set#additional-considerations)
+3. [A Typical Implementation](Integration%3A-A-Typical-Implementation)
