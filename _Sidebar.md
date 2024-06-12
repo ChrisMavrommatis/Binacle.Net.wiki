@@ -1,5 +1,7 @@
 - [Home](Home)
 - [Quick Start](Quick-Start)
 - [Integration](Integration)
+  - [Dimensions and Unit of Measurement](Integration%3Α-Dimensions-and-Unit-of-Measurement)
+  - [The Bin Set](Integration%3Α-The-Bin-Set)
 - [Customization](Customization)
   - [Customizing Presets](Customizing-Presets)
