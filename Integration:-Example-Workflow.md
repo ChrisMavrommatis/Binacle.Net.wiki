@@ -1,24 +1,37 @@
+Example Workflow for Ordering with Binacle.Net
 
-Example Workflow
-User Adds Items to Cart:
+1. User Adds Items to Cart
+Selection: The user selects items and adds them to their shopping cart.
 
-User selects items and adds them to their shopping cart.
-The backend system retrieves the dimensions of the selected items.
-User Proceeds to Checkout:
+2. User Proceeds to Checkout
+Visit Checkout: The user decides to place their order and visits the checkout page.
 
-The user proceeds to the checkout page.
-An API call is made to Binacle.Net with the item dimensions to determine the appropriate bin.
-Binacle.Net Response:
+3. Binacle.Net API Call
+Backend Processing: On the backend server, call Binacle.Net to determine if the user's items fit into any of the bins in a given bin preset.
+Store Response: If the items fit into a bin, store the response for later use. Consider the weight limitations of the lockers during this process.
 
-Binacle.Net evaluates the items and returns a response indicating whether the items fit into the available bins.
-If items fit, the locker shipping option is enabled; if not, it is disabled.
-Checkout Completion:
+4. Checkout Page Adjustment
+Shipping Option Display: Based on the response from Binacle.Net, show or hide the option to ship to lockers when the checkout page loads.
+User Selection: Assume the user wants to receive their order from a locker, and they click the locker shipping option.
 
-The user completes the checkout process.
-The stored response from Binacle.Net is used to finalize the locker assignment.
-An order confirmation is sent to the customer with locker details.
-Additional Tips
-Error Handling: Implement robust error handling to manage cases where Binacle.Net might be temporarily unavailable or returns unexpected results.
-User Communication: Clearly communicate any limitations or conditions related to locker shipping to users during the checkout process.
-Performance Optimization: Optimize the performance of API calls to Binacle.Net to ensure a smooth and responsive checkout experience for users.
-By following these steps and incorporating these tips, you can effectively integrate Binacle.Net into your system, providing a streamlined and efficient shipping process that enhances customer satisfaction.
+5. Locker Selection
+Map Interface: A map opens, prompting the user to enter their zip code to zoom into their location, or navigate the map to see available lockers.
+Locker Selection: The user finds a suitable locker, selects it, and proceeds to complete their order.
+
+6. Store Locker Selection
+Data Storage: Store the locker selection made by the user in the backend system.
+
+7. Send Confirmation Email
+Email Notification: Send a confirmation email to the user, including details of their order and the selected locker.
+
+8. Prepare for Shipment
+Order Preparation: Once the order is ready for shipment, call the locker provider's API.
+Provide Information: Provide the locker provider with the user's information, the selected locker, and the compartment size the order fits into.
+
+9. Handoff to Locker Provider
+Package and Ship: Package the order and hand it to the locker provider.
+Customer Notification: The locker provider places the order in the selected locker and notifies the customer about the exact compartment where their order is stored.
+
+By following this workflow, you can ensure a smooth and efficient process for integrating Binacle.Net into your ordering system, providing a seamless experience for users who choose locker shipping.
+
+Here's an example workflow of how ordering with Binacle.Net would look like.
