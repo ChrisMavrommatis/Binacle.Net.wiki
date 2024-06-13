@@ -1,26 +1,25 @@
-Integrating Binacle.Net requires custom development or creating a module within your backend system. Here’s a typical implementation process in more detail:
+Integrating Binacle.Net requires custom development or the creation of a module within your backend system. Here’s a detailed implementation process:
 
-## 1. Set Up Binacle.Net:
+# 1. Set Up Binacle.Net
+- **Run Binacle.Net:** Deploy the Binacle.Net Docker image on your infrastructure. If you have multiple environments for testing, you can use a single instance of Binacle.Net, provided the presets are consistent across environments.
+- **Configure Presets:** Customize your bin presets according to your packaging requirements. Follow the guide on [Customizing Presets](Customizing-Presets) to define the dimensions and capacities of the bins you will be using.
 
-- **Run an instance of Binacle.Net:** Start by setting up an instance of Binacle.Net in your system. During production that means deploying the docker image depending of your infrastructure this can change.
-- **Configure Presets:** Customize your bin Presets according to your packaging requirements. Refer to the guide on [Customizing Presets](Customizing-Presets) for detailed instructions on configuring your bins. This step includes defining the dimensions and capacities of the bins you'll be using.
+# 2. Add Locker Shipping Provider
+- **Integration:** Implement the locker provider's APIs. This typically includes calls for locker availability, shipment orders, and displaying lockers as pins on a map for user selection.
+- **UI/UX Design:** Clearly present the locker shipping option to users at checkout, with appropriate messaging about availability and conditions for using locker shipping.
 
-## 2. Add Locker Shipping Provider:
-- **Integration:** Integrate the locker shipping provider into your checkout process. This could involve using APIs provided by the shipping service to offer locker delivery options.
-- **UI/UX Design:** Ensure the shipping option is clearly presented to users at checkout, with appropriate messaging about availability and conditions for using locker shipping.
-
-## 3. Import Product Dimensions:
-- **Data Management:** Import and manage product dimensions in your backend system. Ensure that dimensions are accurate and consistently formatted as 3D rectangles (length, width, height).
+# 3. Import Product Dimensions
+- **Data Management:** Import and manage product dimensions in your backend system, ensuring that dimensions are accurate and consistently formatted as 3D rectangles (length, width, height).
 - **Automation:** Automate the measurement entry process to minimize errors and maintain consistency across your inventory.
 
-## 4. Call Binacle.Net at Checkout:
-- **API Call:** When a user visits the checkout page, make an API call to Binacle.Net with the dimensions of the items in the cart. This call will determine if the items fit into the available bins and which one.
-- **Response Handling:** Based on the response from Binacle.Net, enable or disable the locker shipping option. If the items do not fit into the bins, disable the locker option and provide alternative shipping methods.
+# 4. Call Binacle.Net at Checkout
+- **API Call:** When a user visits the checkout page, make an API call to Binacle.Net with the dimensions and weight of the items in the cart. This call will determine if the items fit into the available bins.
+- **Response Handling:** Based on the response from Binacle.Net, enable or disable the locker shipping option. If the items do not fit into the bins or exceed weight limits, disable the locker option and provide alternative shipping methods. Optionally, store the response from Binacle.Net for use during order completion.
 
-## 5. Store the Response:
-- **Data Storage:** Optionally, store the response from Binacle.Net. This can include details about which bins were selected and their capacities.
-- **Final Shipping Decision:** Use the stored information during checkout completion to finalize the locker assignment. This ensures that the correct locker is reserved and ready for the shipment.
-- **Order Confirmation:** Include the locker assignment details in the order confirmation sent to the customer, ensuring they are informed about the delivery method and locker location.
+# 5. Order Completion
+- **Shipping:** Use the stored response after the user finalizes their order to determine which locker to ship to. This ensures that the correct locker is reserved and ready for the shipment.
+- **Order Confirmation:** If the provider notifies you about the locker details upon order completion, include the locker assignment details in the order confirmation email sent to the customer, ensuring they are informed about the delivery method and locker location. If the locker provider notifies the customer directly, ensure this process is seamless to provide a pleasant experience.
+By following these steps, you can effectively integrate Binacle.Net into your system, enhancing your shipping and packaging operations.
 
 
 Example Workflow
