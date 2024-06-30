@@ -13,8 +13,9 @@ Integrating Binacle.Net requires custom development or the creation of a module 
 - **Automation:** Automate the measurement entry process to minimize errors and maintain consistency across your inventory.
 
 ## 4. Call Binacle.Net at Checkout
-- **API Call:** When a user visits the checkout page, make an API call to Binacle.Net with the dimensions and weight of the items in the cart. This call will determine if the items fit into the available bins.
-- **Response Handling:** Based on the response from Binacle.Net, enable or disable the locker shipping option. If the items do not fit into the bins or exceed weight limits, disable the locker option and provide alternative shipping methods. Optionally, store the response from Binacle.Net for use during order completion.
+- **API Call:** When a user visits the checkout page, make an API call to Binacle.Net with the dimensions of the items in the cart. This call will determine if the items fit into the available bins.
+- **Consider Weight Limitations**: If the Locker provider has weight limitations on the lockers you can perform a quick check to determine if the items in the cart exceed the weight limits before calling Binacle.Net.
+- **Response Handling:** Based on the response from Binacle.Net, enable or disable the locker shipping option. If the items do not fit into the bins, disable the locker option and provide alternative shipping methods. Optionally, store the response from Binacle.Net for use during order completion.
 
 ## 5. Order Completion
 - **Shipping:** Use the stored response after the user finalizes their order to determine which locker to ship to. This ensures that the correct locker is reserved and ready for the shipment.
