@@ -24,16 +24,16 @@ Version 2 expands on the capabilities of Version 1 by offering both the **Fittin
 - **Pack By Custom**: This endpoint enables you to send both bins and items in one request. The API carries out the Packing function, returning results for each bin in the request, along with the positions for each item.
 
 ### Fitting Parameters
-Both **Fitting** endpoints support the following parameters:
+Both **Fitting** endpoints support the following parameters, which are disabled by default:
 
 - **Report Fitted Items**: Indicates whether to return details of the items that fit within the bins.
 - **Report Unfitted Items**: Specifies whether to include information about items that could not be accommodated.
 - **Find Smallest Bin Only**: Restricts the response to only the smallest bin that can hold all items.
 
 ### Packing Parameters
-Both **Packing** endpoints accept the following parameters:
+Both **Packing** endpoints accept the following parameters, which are disabled by default:
 
 - **Opt In To Early Fails**: Allows the process to terminate early if it determines that not all items can be packed.
 - **Report Packed Items Only When Fully Packed**: Ensures that packed items are reported only when all items fit completely.
 - **Never Report Unpacked Items**: Excludes any information about items that remain unpacked in the response.
-- **Stop At Smallest Bin**: Stops the packing process once the smallest suitable bin is found.
+- **Stop At Smallest Bin**: Stops the packing process once the smallest bin is found.
