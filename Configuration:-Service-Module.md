@@ -1,1 +1,1 @@
-todo
+The Service module was designed so Binacle.Net could be used in a public environment. It introduces rate limiting on the calculation endpoints, a user management api and authentication, so authenticated users can bypass the rate limiter.
