@@ -8,3 +8,6 @@
   - [A Typical Implementation](Integration%3A-A-Typical-Implementation)
 - [Configuration](Configuration)
   - [Presets](Configuration%3A-Presets)
+  - [Diagnostics Module](Configuration%3A-Diagnostics-Module)
+  - [Service Module](Configuration%3A-Service-Module]
+  - [UI Module](Configuration%3A-UI-Module)
