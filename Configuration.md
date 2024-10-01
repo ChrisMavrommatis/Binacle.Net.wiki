@@ -8,7 +8,7 @@ Binacle.Net’s modular architecture allows for additional functionality and cus
 At its foundation, Binacle.Net provides the API functionality outlined in [About the API](About-the-API). The core also supports customization of presets and includes the Swagger UI, which is disabled by default.
 
 - **Presets**:
-For instructions on customizing presets, see [Customization: Presets](Customization%3A-Presets).
+For instructions on customizing presets, see [Configuration: Presets](Configuration%3A-Presets).
 
 - **Swagger UI**:
 To enable Swagger UI, you can either set the environment variable `SWAGGER_UI=True` or update the `Features.json` file as follows:
@@ -25,17 +25,17 @@ To enable Swagger UI, you can either set the environment variable `SWAGGER_UI=Tr
 ## Diagnostics Module
 The **Diagnostics Module** offers logging, health checks, and telemetry. This module is always active and cannot be disabled, but individual features—such as health checks and telemetry—must be manually enabled. Logging is the default feature.
 
-For detailed configuration instructions, see [Configuring the Diagnostics Module](Configuring-the-Diagnostics-Module).
+For detailed configuration instructions, see [Configuration: Diagnostics Module](Configuration%3A-Diagnostics-Module).
 
 ## Service Module
 The **Service Module** is designed for public environments, introducing rate limiting on calculation endpoints and user authentication to allow authenticated users to bypass rate limits. This module requires a database to function.
 
-For setup instructions, see [Setting up the Service Module](Setting-up-the-Service-Module).
+For setup instructions, see [Configuration: Service Module](Configuration%3A-Service-Module).
 
 ## UI Module
 The UI Module adds a user interface, including a visualizer demo for the Packing function, allowing users to see the packing process in action.
 
-For detailed setup instructions, see [Setting up the UI Module](Setting-up-the-UI-Module).
+For detailed setup instructions, see [Configuration: UI Module](Configuration%3A-UI-Module).
 
 ## Typical Use Cases
 While the **Core** and **Diagnostics** modules are fundamental to all deployments, other modules like the **Service** and **UI** modules may not be necessary in most environments. For example, public-facing features like rate limiting and user authentication are often unnecessary in controlled, internal systems. Similarly, the **UI Module** may not be needed if interactions with Binacle.Net are primarily through the API.
