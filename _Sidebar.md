@@ -6,5 +6,5 @@
   - [Dimensions and Unit of Measurement](Integration%3A-Dimensions-and-Unit-of-Measurement)
   - [The Bin Set](Integration%3A-The-Bin-Set)
   - [A Typical Implementation](Integration%3A-A-Typical-Implementation)
-- [Customization](Customization)
-  - [Presets](Customization%3A-Presets)
+- [Configuration](Configuration)
+  - [Presets](Configuration%3A-Presets)
