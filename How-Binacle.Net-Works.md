@@ -1,3 +1,10 @@
+## Contents
+
+- [Algorithms](#algorithms)
+- [Functions](#functions)
+
+---
+
 ## Algorithms
 In order to solve the Bin Packing problem in real time Binacle.Net employs heuristic algorithms.
 
@@ -26,3 +33,4 @@ This is especially useful for optimizing space and providing step-by-step packin
 > Both the **Fitting** and **Packing** functions support multiple bins in a single request. 
 >
 > The API will return results for each bin in one response, reducing the need for multiple API calls and improving overall efficiency in your packing workflow.
+***
