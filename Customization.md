@@ -8,7 +8,7 @@ Binacle.Net’s modular architecture allows for additional functionality and cus
 At its foundation, Binacle.Net provides the API functionality outlined in [About the API](About-the-API). The core also supports customization of presets and includes the Swagger UI, which is disabled by default.
 
 - **Presets**:
-For instructions on customizing presets, see [Customizing Presets](Customizing-Presets).
+For instructions on customizing presets, see [Customization: Presets](Customization%3A-Presets).
 
 - **Swagger UI**:
 To enable Swagger UI, you can either set the environment variable `SWAGGER_UI=True` or update the `Features.json` file as follows:
