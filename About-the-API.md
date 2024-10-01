@@ -1,4 +1,9 @@
+## Contents
 Binacle.Net offers two versions of its API, each tailored to different needs.
+- [Version 1](#version-1)
+- [Version 2](#version-2)
+
+---
 
 ## Version 1
 Version 1 focuses exclusively on the **Fitting** function, with the goal of finding the **smallest bin** that can accommodate all of the items.
@@ -9,6 +14,7 @@ Version 1 focuses exclusively on the **Fitting** function, with the goal of find
   
 - **Query by Custom**: Allows you to send both the bins and items in a single request. The API will return the smallest bin that that can accommodate all items, if such a bin exists.
 
+---
 
 ## Version 2
 Version 2 expands on the capabilities of Version 1 by offering both the **Fitting** and **Packing** Functions. Unlike Version 1, it doesn't focus solely on finding the smallest bin but returns results for all bins.
