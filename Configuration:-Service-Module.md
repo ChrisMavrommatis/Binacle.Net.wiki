@@ -38,8 +38,8 @@ After activation, follow the steps below to fully configure the **Service Module
 
 ## Configuration Files
 
-Theese are the configurationfiles the **Service Module** provides
-```dir
+Theese are the configuration files the **Service Module** provides
+```text
 app
 └── Config_Files
     └── ServiceModule
@@ -51,10 +51,10 @@ app
 
 
 ## Database
-As stated previously the Service Module requires some form of storage to be able to save the users.
+As stated previously the **Service Module** requires some form of storage to be able to save the users.
 Currently the Service module only supports the following database:
 
-- Azure Storage (Azure Tables)
+- **Azure Storage** (Azure Tables)
 
 To configure the database, you'll need the connection string. Once obtained, you can set it up using one of the following methods:
 
@@ -66,17 +66,17 @@ Each database provider has its own specific environment variables and JSON confi
 ### Azure Storage (Azure Tables)
 If you haven't done so already, create an Azure Storage account. The **Service Module** specifically utilizes **Azure Tables** and will automatically create a table named `users`. If you already have a table with this name, ensure it is removed or use a different storage account to avoid conflicts. Additionally, please note that the **Service Module** will not utilize any other features of the storage account.
 
-The Storage Account connection string will typically look like this:
-```
+The **Storage Account** connection string will typically look like this:
+```bash
 DefaultEndpointsProtocol=https;AccountName=your_account_name;AccountKey=your_account_key;TableEndpoint=https://your_account_name.table.core.windows.net/;
 ```
 
-Once you have obtained the connection string for your Azure Storage account you can configure the Service Module using one of the following environment variables:
+Once you have obtained the connection string for your **Azure Storage account** you can configure the **Service Module** using one of the following environment variables:
 
 - `ConnectionStrings__AzureStorage`
 - `AZURESTORAGE_CONNECTION_STRING`
 
-Alternatively, you can modify the ConnectionString.json file to include the connection string:
+Alternatively, you can modify the `ConnectionString.json` file to include the connection string:
 
 ```json 
 {
@@ -87,11 +87,11 @@ Alternatively, you can modify the ConnectionString.json file to include the conn
 ```
 
 ## JWT Authentication
-Binacle.Net utilizes stateless JWT tokens to bypass the rate limiter. These tokens are generated through the authentication endpoint and remain valid for a specified duration. To enable the Service Module to create these tokens, you must configure several secrets.
+Binacle.Net utilizes stateless JWT tokens to bypass the rate limiter. These tokens are generated through the authentication endpoint and remain valid for a specified duration. To enable the **Service Module** to create these tokens, you must configure several secrets.
 
 The JWT settings are defined in the ``JwtAuth.json`` file, structured as follows:
 
-```
+```json
 ﻿{
   "JwtAuth": {
     "Issuer": "https://localhost:7194",
@@ -107,22 +107,23 @@ The JWT settings are defined in the ``JwtAuth.json`` file, structured as follows
 3. **TokenSecret**: A secret key used to sign the JWT. The secret should be long and complex to enhance security.
 4. **ExpirationInSeconds**: The duration for which the token is valid, specified in seconds. Adjust this value based on your application's needs, a common setting is 3600 seconds (1 hour).
 
-
-Here’s a revised version incorporating your suggestions:
-
-Alternatively, you can pass all the JWT settings as environment variables. For example:
-```
+Alternatively, you can pass all the JWT settings as environment variables using the following.
+```bash
 JwtAuth__Issuer
 JwtAuth__Audience
 JwtAuth__ExpirationInSeconds
 JwtAuth__TokenSecret
 ```
-You can also choose to set just the issuer and pass the secret as an environment variable. For instance:
 
-```
-JwtAuth__Issuer="https://localhost:7194"
+You can also choose to set just pass the secret as an environment variable and have everything else in the json. For instance:
+
+```bash
 JwtAuth__TokenSecret="ThisIsAVerySecretKeyMeantToBeStoredSecurelyAndNotLikeThisSoPleaseChangeIt"
 ```
+
+> [!WARNING]
+>
+> Environment variables take precedence over configuration file settings.
 
 By using environment variables, you can easily manage sensitive information without hardcoding it in your configuration files.
 
