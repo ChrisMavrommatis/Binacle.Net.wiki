@@ -128,7 +128,7 @@ JwtAuth__ExpirationInSeconds
 JwtAuth__TokenSecret
 ```
 
-You can also choose to set just pass the secret as an environment variable and have everything else in the json. For instance:
+You can also just pass the secret as an environment variable and have everything else in the json. For instance:
 
 ```bash
 JwtAuth__TokenSecret="ThisIsAVerySecretKeyMeantToBeStoredSecurelyAndNotLikeThisSoPleaseChangeIt"
