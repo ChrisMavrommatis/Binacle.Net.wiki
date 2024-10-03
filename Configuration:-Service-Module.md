@@ -200,3 +200,5 @@ In the example `SlidingWindow::100/30-3`
 
 This configuration makes it so that requests processed in expired segments are recycled into the current segment, leading to smoother request handling.
 
+## Conclusion
+The **Service Module** enables secure, public-facing use of Binacle.Net by implementing rate limiting, user authentication, and management. While designed for public environments, private hosting is recommended for optimal performance. With flexible configuration options, the **Service Module** helps control access, protect resources, and ensure smooth operations in shared infrastructures.
