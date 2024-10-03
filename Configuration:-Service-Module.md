@@ -1,17 +1,8 @@
-## Contents
 The **Service Module** was designed to make Binacle.Net suitable for public environments. It adds crucial features such as rate limiting on calculation endpoints, user management, and authentication, allowing authenticated users to bypass the rate limiter.
 
 Ideally, Binacle.Net should be hosted in a private cloud or environment, as the module was primarily created for its internal needs. Key decisions, such as database selection, were made based on Binacle.Net’s specific use case and cost efficiency.
 
 However, for those without access to a private cloud, the Service Module provides a way to publicly host Binacle.Net while preventing costly requests to calculation endpoints. This module ensures that your public deployment can handle high traffic efficiently, while still protecting resources through rate limiting.
-
-- [How It Works](#how-it-works)
-- [API](#api)
-- [Configuration Files](#configuration-files)
-- [Database](#database)
-- [JWT Authentication](#jwt-authentication)
-- [Users](#users)
-- [Rate Limiter](#rate-limiter)
 
 ## How It Works
 The **Service Module** requires a database to store user information and includes a simple user management API. An admin user is created with preset credentials, and only the admins can manage users.
@@ -62,3 +53,10 @@ app
         └── Users.json
 ```
 
+## Configuring the Service Module
+To configure the service module you need 
+
+- [Database](configuration%3A-service-module---database)
+- [Authentication](configuration%3A-service-module---authentication)
+- [Users](configuration%3A-service-module---users)
+- [Rate Limiter](configuration%3A-service-module---rate-limiter)
