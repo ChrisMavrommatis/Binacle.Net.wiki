@@ -1,5 +1,5 @@
 ## Contents
-As stated previously the **Service Module** requires some form of storage to be able to save the users.
+As previously mentioned, the **Service Module** requires a storage solution to save user data.
 
 - [Suported Databases](#supported-databases)
 - [Azure Storage](#azure-storage-azure-tables)
@@ -9,32 +9,35 @@ Currently the Service module only supports the following database:
 
 - **Azure Storage** (Azure Tables)
 
-To configure the database, you'll need the connection string. Once obtained, you can set it up using one of the following methods:
+To set up the database, you'll need the connection string. Once you have it, you can configure the **Service Module** in one of two ways:
 
 1. **Environment Variable**: Pass the connection string using the appropriate environment variable for your chosen provider.
 2. **Configuration File**: Alternatively, you can modify the ``ConnectionString.json`` file.
 
-Each database provider has its own specific environment variables and JSON configuration section, so ensure you only configure one at a time.
+Ensure only one database provider is configured at a time, as each provider has its own environment variables and JSON configuration section.
 
 ## Azure Storage (Azure Tables)
-If you haven't done so already, create an Azure Storage account. The **Service Module** specifically utilizes **Azure Tables** and will automatically create a table named `users`. If you already have a table with this name, ensure it is removed or use a different storage account to avoid conflicts. Additionally, please note that the **Service Module** will not utilize any other features of the storage account.
+If you haven't already, create an **Azure Storage** account. The **Service Module** specifically utilizes Azure Tables and will automatically create a table named `users`. If a table with this name already exists, ensure there are no conflicts or use a different storage account.
 
-The **Storage Account** connection string will typically look like this:
+Please note that the Service Module only interacts with the Azure Tables service and will not make use of any other features of the storage account.
+
+### Example Connection String:
+A typical Azure Storage connection string looks like this:
 ```bash
 DefaultEndpointsProtocol=https;AccountName=your_account_name;AccountKey=your_account_key;TableEndpoint=https://your_account_name.table.core.windows.net/;
 ```
 
-Once you have obtained the connection string for your **Azure Storage account** you can configure the **Service Module** using one of the following environment variables:
+### Configuration Options:
+Once you have the connection string, configure the Service Module by using one of these methods:
 
-- `ConnectionStrings__AzureStorage`
-- `AZURESTORAGE_CONNECTION_STRING`
-
-Alternatively, you can modify the `ConnectionString.json` file to include the connection string:
-
-```json 
-{
-  "ConnectionStrings": {
-    "AzureStorage":""
-  }
-}
-```
+1. **Environment Variables**:
+    - `ConnectionStrings__AzureStorage`
+    - `AZURESTORAGE_CONNECTION_STRING`
+2. **Configuration File**: Update the `ConnectionString.json` file with your **Azure Storage** connection string:
+    ```json
+    {
+      "ConnectionStrings": {
+        "AzureStorage": "your_connection_string_here"
+      }
+    }
+    ```
