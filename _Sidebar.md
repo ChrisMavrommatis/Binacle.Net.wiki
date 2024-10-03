@@ -10,4 +10,5 @@
   - [Presets](Configuration%3A-Presets)
   - [Diagnostics Module](Configuration%3A-Diagnostics-Module)
   - [Service Module](Configuration%3A-Service-Module)
+    - [Database](Configuration%3A-Service-Module-‐-Database)
   - [UI Module](Configuration%3A-UI-Module)
