@@ -62,5 +62,15 @@ While the **Core** and **Diagnostics** modules are fundamental to all deployment
 
 In many cases, Binacle.Net will likely be used primarily for its core API functionality and diagnostics, with other modules only activated based on specific needs, such as public API exposure or packing visualization.
 
+## Configuration
+You can configure the Service Module either by editing the appropriate configuration file or by setting environment variables.
+
+To modify a configuration file, you’ll need to use a bind volume mount to ensure the file is accessible and persists across deployments.
+
+> [!WARNING]
+>
+> Environment variables will always override settings in configuration files. Be mindful of this when deploying or changing settings.
+
+
 ## Conclusion
 Binacle.Net's modular design allows you to tailor the API to your specific requirements. Whether you need enhanced diagnostics, public environment support, or a user-friendly interface for packing visualization, each module offers flexibility and can be enabled as needed. Refer to the relevant configuration guides to ensure a smooth setup and optimal functionality within your environment.
