@@ -2,6 +2,26 @@ Binacle.Net is designed for flexibility, with many optional features that can be
 
 Configuration files are located in the `Config_Files` folder, or in the container at `/app/Config_Files`.
 
+Here’s the directory tree structure:
+
+```text
+app
+└── Config_Files
+    ├── Features.json
+    ├── Presets.json
+    ├── DiagnosticsModule
+    │   ├── ConnectionStrings.json
+    │   ├── HeathChecks.json
+    │   └── Serilog.json
+    ├── ServiceModule
+    │   ├── ConnectionStrings.json
+    │   ├── JwtAuth.json
+    │   ├── RateLimiter.json
+    │   └── Users.json
+    └── UiModule
+        └── ConnectionStrings.json
+```
+
 Binacle.Net’s modular architecture allows for additional functionality and customization options through its various modules.
 
 ## Core
