@@ -11,4 +11,7 @@
   - [Diagnostics Module](Configuration%3A-Diagnostics-Module)
   - [Service Module](Configuration%3A-Service-Module)
     - [Database](Configuration%3A-Service-Module-‐-Database)
+    - [Authentication](Configuration%3A-Service-Module-‐-Authentication)
+    - [Users](Configuration%3A-Service-Module-‐-Users)
+    - [Rate Limiter](Configuration%3A-Service-Module-‐-Rate-Limiter)
   - [UI Module](Configuration%3A-UI-Module)
