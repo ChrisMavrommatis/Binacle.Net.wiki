@@ -176,27 +176,27 @@ The following rate limiter types are supported
 - Sliding Window (`SlidingWindow`)
 
 ### Fixed Window
-The Fixed Window limiter enforces a fixed number of requests over a defined time period. The configuration format is:
-`{Number of requests}/{Time in seconds}`
+The Fixed Window limiter enforces a fixed number of requests over a defined time period. This means a constant limit is applied, regardless of when requests are made within the window.
 
-This means a constant limit is applied, regardless of when requests are made within the window.
+The configuration format is: `{Number of requests}/{Time in seconds}`.
 
-In the example `FixedWindow::10/60`:
+In the example `FixedWindow::10/60`
 
 - FixedWindow: This means the limiter is using the fixed window strategy.
 - 10: This is the number of allowed requests within the time window.
 - 60: This is the duration of the time window, in seconds.
 
+### Sliding Window
+The Sliding Window rate limiter is a more adaptive alternative to the Fixed Window approach. 
+It allows smoother traffic distribution by dividing the time window into smaller segments, reducing the chance of sudden bursts or idle periods in request handling.
 
-### Slidinbg Window
-The Sliding Window rate limiter is a more adaptive alternative to the Fixed Window approach. It allows smoother traffic distribution by dividing the time window into smaller segments, reducing the chance of sudden bursts or idle periods in request handling.
 The configuration format is: `{Number of requests}/{Time in seconds}-{Number of segments}`
 
-In the example `SlidingWindow::100/30-3
+In the example `SlidingWindow::100/30-3`
 - SlidingWindow: This means the limiter is using the sliding window strategy.
 - 100: This is the number of allowed requests within the time window.
 - 60: This is the duration of the time window, in seconds.
-- 3: 3 Segments in total.
+- 3: 3 Segments in total in the in the 60 second time window.
 
 This configuration makes it so that requests processed in expired segments are recycled into the current segment, leading to smoother request handling.
 
