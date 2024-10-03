@@ -1,29 +1,26 @@
-The **Service Module** was designed to make Binacle.Net suitable for public environments. It adds crucial features such as rate limiting on calculation endpoints, user management, and authentication, allowing authenticated users to bypass the rate limiter.
+The **Service Module** equips Binacle.Net for use in public environments by introducing essential features like rate limiting, user management, and authentication. Authenticated users can bypass the rate limiter to ensure seamless access to calculation endpoints.
 
-Ideally, Binacle.Net should be hosted in a private cloud or environment, as the module was primarily created for its internal needs. Key decisions, such as database selection, were made based on Binacle.Net’s specific use case and cost efficiency.
-
-However, for those without access to a private cloud, the Service Module provides a way to publicly host Binacle.Net while preventing costly requests to calculation endpoints. This module ensures that your public deployment can handle high traffic efficiently, while still protecting resources through rate limiting.
+While Binacle.Net is ideally hosted in a private cloud, the Service Module is designed for those who need a public deployment. Key choices, such as database type, were tailored for Binacle.Net’s needs and cost-effectiveness. However, this module ensures that public hosting remains efficient and prevents excessive, costly requests.
 
 ## How It Works
-The **Service Module** requires a database to store user information and includes a simple user management API. An admin user is created with preset credentials, and only the admins can manage users.
+The **Service Module** requires a database for user storage and includes a user management API, with an admin user created by default. Only admins can manage users.
 
-The module also provides an authentication endpoint, where users can log in to receive a token. This token can be used in subsequent requests to calculation endpoints, allowing authenticated users to bypass the rate limiter and ensure priority access.
+It also provides an authentication endpoint, where users can log in and receive a token. This token is used to bypass the rate limiter for calculation endpoints, allowing priority access for authenticated users.
 
-## API
-When the Service Module is enabled, the following endpoints become available:
+## API Endpoints
+Once enabled, the following API endpoints become available:
 
 ### Authentication:
 
-- `POST /api/auth/token`: Authenticates a user by email and password, returning a JWT token for use in subsequent requests. Include the token in the `Authorization` header as a `Bearer` token.
+- `POST /api/auth/token`: Authenticates a user by email and password, returning a JWT token. This token is used in the `Authorization` header as a `Bearer` token for subsequent requests.
 
 ### User Management:
 - `POST /api/users`: Create a new user.
 - `PUT /api/users/{email}`: Update user details.
 - `PATCH /api/users/{email}`: Change a user's password.
 - `DELETE /api/users/{email}: Delete a user.
-Only Admin users have access to the user management endpoints. Admins can create, modify, and manage user accounts, including activating or deactivating users. They also have the authority to promote regular users to admin status or demote admins to regular users. Only active users are permitted to access and use the API.
 
-The `DELETE` endpoint performs a soft delete, meaning the user remains in the database but is deactivated. The user cannot be restored, but a new user with the same email can be created.
+Only admin users can manage other users. Admins can create, modify, activate/deactivate accounts, and promote or demote users. Only active users can interact with the API. Deleting a user is a soft delete—users remain in the database but cannot be restored. A new user with the same email can be created.
 
 ## Activating the Service Module
 To enable the Service Module, set the following environment variable: `SERVICE_MODULE=True`, or modify the `Features.json` file as shown below:
@@ -38,11 +35,8 @@ To enable the Service Module, set the following environment variable: `SERVICE_M
 }
 ```
 
-After activation, follow the steps below to fully configure the **Service Module**. All related configuration files can be found in the `ServiceModule` folder at `/app/Config_Files/ServiceModule`.
+Follow the steps to configure the module. All configuration files are located in `/app/Config_Files/ServiceModule`:
 
-## Configuration Files
-
-Theese are the configuration files the **Service Module** provides
 ```text
 app
 └── Config_Files
@@ -54,7 +48,7 @@ app
 ```
 
 ## Configuring the Service Module
-To configure the service module you need 
+To complete setup, configure the following:
 
 - [Database](Configuration%3A-Service-Module-‐-Database)
 - [Authentication](Configuration%3A-Service-Module-‐-Authentication)
