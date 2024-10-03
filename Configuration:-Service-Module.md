@@ -56,7 +56,7 @@ app
 ## Configuring the Service Module
 To configure the service module you need 
 
-- [Database](configuration%3A-service-module---database)
-- [Authentication](configuration%3A-service-module---authentication)
-- [Users](configuration%3A-service-module---users)
-- [Rate Limiter](configuration%3A-service-module---rate-limiter)
+- [Database](Configuration%3A-Service-Module---Database)
+- [Authentication](Configuration%3A-Service-Module---Authentication)
+- [Users](cConfiguration%3A-Service-Module---Users)
+- [Rate Limiter](Configuration%3A-Service-Module--Rate-Limiter)
