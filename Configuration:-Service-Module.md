@@ -10,6 +10,8 @@ However, for those without access to a private cloud, the Service Module provide
 - [Configuration Files](#configuration-files)
 - [Database](#database)
 - [JWT Authentication](#jwt-authentication)
+- [Users](#users)
+- [Rate Limiter](#rate-limiter)
 
 ## How It Works
 The **Service Module** requires a database to store user information and includes a simple user management API. An admin user is created with preset credentials, and only the admins can manage users.
@@ -152,3 +154,26 @@ You can change the default admin user if needed by either passing the environmen
 It's recommended to create a new user, promote them to admin, and then deactivate the default admin. The Service Module will always ensure the default admin exists in the database, but it will not enforce whether that account is active. If you accidentally demote yourself and the default admin is inactive, you can either change the default admin user or directly modify the database. This approach is preferable to managing multiple admin accounts unnecessarily.
 
 ## Rate Limiter
+As mentioned earlier, when the Service Module is activated, it introduces rate limiting on the calculation endpoints. While the rate limiter is preconfigured with default settings, these can be customized to fit your needs.
+
+Here's a look at the `RateLimiter.json` file:
+
+```json
+{
+  "RateLimiter": {
+    "Anonymous" : "SlidingWindow::10/60-10"
+  }
+}
+```
+
+This rate limiter applies only to anonymous users, and it functions globally rather than per user. For example, if it's set to 10 requests per minute, this means that all users—collectively—can only make a total of 10 requests per minute, not per individual.
+
+The limiter format is as follows
+`{RateLimiterType}::{RateLimiterConfiguration}`
+Each rate limiter type has a certain configuration format.
+The following rate limiter types are supported
+- Fixed Window `FixedWindow`
+- Sliding Window `SlidingWindow`
+
+### Fixed Window
+
