@@ -16,3 +16,13 @@ app
         ├── HeathChecks.json
         └── Serilog.json
 ```
+
+## Logging
+Binacle.Net uses **Serilog** to provide robust logging capabilities. **Serilog** is a widely-used library known for its flexibility and customization options. However, Binacle.Net supports only a subset of Serilog's features, so it's recommended to use the provided configurations and avoid adding unsupported functionalities.
+
+By default, Binacle.Net configures **Serilog** to log to both **Console** and **File**. The file logs are stored in the directory `app/data/logs/` with a daily log file format: `log-{date}.txt`. **Serilog** maintains a rolling log with a 7-day retention, meaning log files older than 7 days are automatically deleted.
+
+
+## Health Checks
+
+## Telemetry
