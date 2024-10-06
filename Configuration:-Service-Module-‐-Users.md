@@ -1,5 +1,9 @@
-Since only an admin can manage users, a default admin user is provided by default. Here's the structure of the `Users.json` file:
+In the **Service Module**, only admin users have the ability to manage other users. To ensure there's always an admin available, a default admin account is provided. This section will guide you through configuring the default admin and managing admin accounts effectively.
 
+
+The default admin user is defined in the `Users.json` file with the format `{email}:{password}`. 
+
+Below is the default configuration:
 ```json
 {
   "Users": {
@@ -7,6 +11,34 @@ Since only an admin can manage users, a default admin user is provided by defaul
   }
 }
 ```
-You can update the default admin user by either setting the environment variable `Users__DefaultAdminUser` or modifying the `Users.json` file directly. The format is `{email}:{password}`. The email must be a valid address (it will only be used as a username), and the password must be at least 10 characters long.
 
-It is recommended to create a new user, promote them to admin, and then deactivate the default admin. The Service Module ensures the default admin user always exists in the database, but it does not require the account to be active. If you accidentally demote yourself while the default admin is inactive, you can either change the default admin's credentials or directly modify the database. This is a more efficient way of recovering access rather than managing multiple admin accounts.
+## Email and Password Requirements
+- **Email**: The email must be a valid format, although it won't be used for any communication or marketing purposes.
+- **Password**: The password must be at least 10 characters long to ensure security.
+
+
+## Modifying the Default Admin
+
+If you wish to change the default admin, you have two options:
+
+1. **Environment Variable**: Set the `Users__DefaultAdminUser` environment variable. This will override the `Users.json` file. 
+2. **Configuration File**: You can directly modify the `Users.json` file by updating the email and password.
+
+## Recommended Practice: Creating a New Admin
+For better security, it is recommended to:
+
+1. **Create a New Admin User**: After setting up your default admin, create a new user account and promote them to admin status.
+2. **Deactivate the Default Admin**: Once a new admin is established, you can deactivate the default admin account. This ensures the default admin is not used regularly, reducing security risks.
+
+> [!Note]
+>
+> The Service Module will always ensure the default admin exists in the database. However, it does not enforce whether the account is active.
+
+## Recovering Admin Access
+In the event that you accidentally demote yourself or deactivate the only active admin user, and the default admin is also inactive, you have two options to recover access:
+
+1. **Update the Default Admin Credentials**:
+Modify the `Users.json` file or environment variable to change the default admin credentials. This will reactivate the admin account upon application restart.
+
+2. **Direct Database Modification**:
+If needed, you can directly modify the database to either reactivate the default admin or promote another user to admin. This is often the most efficient recovery method without having to rely on multiple admin accounts.
