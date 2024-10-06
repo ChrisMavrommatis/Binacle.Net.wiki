@@ -69,7 +69,8 @@ To modify a configuration file, you’ll need to use a bind volume mount to ensu
 
 > [!WARNING]
 >
-> Environment variables will always override settings in configuration files. Be mindful of this when deploying or changing settings.
+> Environment variables will always override settings in configuration files. Be mindful of this when deploying or modifying settings.
+> Exception: The settings in Features.json are not overridden by environment variables. Changes to features will take immediate effect if they are set to true or false.
 
 
 ## Conclusion
