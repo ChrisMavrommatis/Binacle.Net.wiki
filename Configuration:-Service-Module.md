@@ -23,7 +23,7 @@ Once enabled, the following API endpoints become available:
 Only admin users can manage other users. Admins can create, modify, activate/deactivate accounts, and promote or demote users. Only active users can interact with the API. Deleting a user is a soft delete—users remain in the database but cannot be restored. A new user with the same email can be created.
 
 ## Activating the Service Module
-To enable the Service Module, set the following environment variable: `SERVICE_MODULE=True`, or modify the `Features.json` file as shown below:
+To enable the **Service Module**, set the following environment variable: `SERVICE_MODULE=True`, or modify the `Features.json` file as shown below:
 
 ```json
 {
