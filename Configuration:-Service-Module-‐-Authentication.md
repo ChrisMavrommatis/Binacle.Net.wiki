@@ -20,7 +20,7 @@ The JWT settings are defined in the `JwtAuth.json` file, structured as follows:
 4. **ExpirationInSeconds**: The duration for which the token is valid, specified in seconds. Adjust this value based on your application's needs, a common setting is 3600 seconds (1 hour).
 
 ## Using Environment Variables
-Instead of (or alongside) using the JwtAuth.json file, you can pass the settings as environment variables, which override file-based configurations.
+Instead of (or alongside) using the `JwtAuth.json` file, you can pass the settings as environment variables, which override file-based configurations.
 
 Here are the corresponding environment variables:
 ```bash
