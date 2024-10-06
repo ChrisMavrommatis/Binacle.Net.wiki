@@ -1,9 +1,6 @@
+When the **Service Module** is enabled, rate limiting is applied to the calculation endpoints. The rate limiter is preconfigured with default settings, but you can adjust these to fit your specific requirements.
 
-
-## Rate Limiter
-As mentioned earlier, when the Service Module is activated, it introduces rate limiting on the calculation endpoints. While the rate limiter is preconfigured with default settings, these can be customized to fit your needs.
-
-Here's a look at the `RateLimiter.json` file:
+Below is an example of the default configuration found in the `RateLimiter.json` file:
 
 ```json
 {
@@ -12,37 +9,70 @@ Here's a look at the `RateLimiter.json` file:
   }
 }
 ```
+This rate limiter applies globally to anonymous users. For instance, with the default configuration of 10 requests per minute, all anonymous users collectively can only make 10 requests per minute, not per individual user.
 
-This rate limiter applies only to anonymous users, and it functions globally rather than per user. For example, if it's set to 10 requests per minute, this means that all users—collectively—can only make a total of 10 requests per minute, not per individual.
 
-### Configuration
-The limiter format is as follows `{RateLimiterType}::{RateLimiterConfiguration}`
-Each rate limiter type has a certain configuration format.
-The following rate limiter types are supported
-- Fixed Window (`FixedWindow`)
-- Sliding Window (`SlidingWindow`)
+## Configuration
+The rate limiter configuration follows the format:
+```text
+{RateLimiterType}::{RateLimiterConfiguration}
+```
 
-### Fixed Window
-The Fixed Window limiter enforces a fixed number of requests over a defined time period. This means a constant limit is applied, regardless of when requests are made within the window.
+Each rate limiter type has its own configuration format, as outlined below.
 
-The configuration format is: `{Number of requests}/{Time in seconds}`.
+## Supported Rate Limiter Types
+- [Fixed Window](#fixed-window) (`FixedWindow`)
+- [Sliding Window](#sliding-window) (`SlidingWindow`)
 
-In the example `FixedWindow::10/60`
+## Fixed Window
+The Fixed Window rate limiter enforces a hard limit on the number of requests that can be made within a fixed time window. It applies a constant rate limit regardless of when the requests occur within the window.
 
-- FixedWindow: This means the limiter is using the fixed window strategy.
-- 10: This is the number of allowed requests within the time window.
-- 60: This is the duration of the time window, in seconds.
+### Configuration Format:
+```text
+{Number of requests}/{Time in seconds}
+```
 
-### Sliding Window
-The Sliding Window rate limiter is a more adaptive alternative to the Fixed Window approach. 
-It allows smoother traffic distribution by dividing the time window into smaller segments, reducing the chance of sudden bursts or idle periods in request handling.
+### Example
+```text
+FixedWindow::10/60
+```
 
-The configuration format is: `{Number of requests}/{Time in seconds}-{Number of segments}`
+- **FixedWindow**: Uses the fixed window strategy.
+- **10**: Allows 10 requests during the time window.
+- **60**: Time window lasts 60 seconds (1 minute).
 
-In the example `SlidingWindow::100/30-3`
-- SlidingWindow: This means the limiter is using the sliding window strategy.
-- 100: This is the number of allowed requests within the time window.
-- 60: This is the duration of the time window, in seconds.
-- 3: 3 Segments in total in the in the 60 second time window.
+This means a maximum of 10 requests can be made every 60 seconds, and the counter resets at the end of each period.
 
-This configuration makes it so that requests processed in expired segments are recycled into the current segment, leading to smoother request handling.
+## Sliding Window
+The Sliding Window rate limiter provides a more adaptive approach by dividing the time window into smaller segments. This smoother traffic handling reduces sudden bursts or idle periods, ensuring a more consistent request flow.
+
+### Configuration Format:
+```text
+{Number of requests}/{Time in seconds}-{Number of segments}
+```
+
+### Example
+```text
+SlidingWindow::100/30-3
+```
+
+- **SlidingWindow**: Uses the sliding window strategy.
+- **100**: Allows 100 requests during the full time window.
+- **30**: Time window lasts 30 seconds.
+- **3**: The window is divided into 3 segments.
+
+In this configuration, the time window is divided into 3 segments. Requests processed in expired segments are recycled back into the current segment, leading to a more even distribution of requests over time.
+
+
+## Customizing the Rate Limiter
+To customize the rate limiter settings, you can do it either via:
+
+1. **Configuration File**: Edit the `RateLimiter.json` file.
+2. **Environment Variables**: Set the `RateLimiter__Anonymous`` environment variable. This will override the `RateLimiter.json` file. 
+
+> [!Note]
+>
+> If both the configuration file and environment variables are set, the environment variables will take precedence.
+
+## Conclusion
+This concludes the overview of the rate limiter configuration. Tailor these settings to suit the needs of your deployment, ensuring optimal performance and resource protection.
