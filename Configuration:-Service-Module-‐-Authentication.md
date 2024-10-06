@@ -42,6 +42,6 @@ JwtAuth__TokenSecret="ThisIsAVerySecretKeyMeantToBeStoredSecurelyAndNotLikeThisS
 > 
 > Environment variables take precedence over settings defined in the `JwtAuth.json` file.
 >
-> This allows you to manage sensitive information like the TokenSecret securely without hardcoding it into your configuration files.
+> This allows you to manage sensitive information like the `TokenSecret` securely without hardcoding it into your configuration files.
 
 By using environment variables, you can easily manage sensitive information without hardcoding it in your configuration files.
