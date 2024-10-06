@@ -1,4 +1,6 @@
-The **Service Module** in Binacle.Net uses stateless JWT tokens to allow authenticated users to bypass the rate limiter. These tokens are generated through the authentication endpoint and are valid for a specified duration. To enable the Service Module to generate tokens, several settings must be configured.
+The **Service Module** in Binacle.Net uses stateless JWT tokens to allow authenticated users to bypass the rate limiter. These tokens are generated through the authentication endpoint and are valid for a specified duration. 
+
+To enable the Service Module to generate tokens, several settings must be configured.
 
 ## Configuration Options
 The JWT settings are defined in the `JwtAuth.json` file, structured as follows:
@@ -36,5 +38,10 @@ For example, you can set only the `TokenSecret` as an environment variable while
 JwtAuth__TokenSecret="ThisIsAVerySecretKeyMeantToBeStoredSecurelyAndNotLikeThisSoPleaseChangeIt"
 ```
 
+> [!Warning]
+> 
+> Environment variables take precedence over settings defined in the `JwtAuth.json` file.
+>
+> This allows you to manage sensitive information like the TokenSecret securely without hardcoding it into your configuration files.
 
 By using environment variables, you can easily manage sensitive information without hardcoding it in your configuration files.
