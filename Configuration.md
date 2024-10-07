@@ -27,10 +27,10 @@ Binacle.Net’s modular architecture allows for additional functionality and cus
 ## Core
 At its foundation, Binacle.Net provides the API functionality outlined in [About the API](About-the-API). The core also supports customization of presets and includes the Swagger UI, which is disabled by default.
 
-- **Presets**:
+### Presets
 For instructions on customizing presets, see [Configuration: Presets](Configuration%3A-Presets).
 
-- **Swagger UI**:
+### Swagger UI
 To enable Swagger UI, you can either set the environment variable `SWAGGER_UI=True` or update the `Features.json` file as follows:
 ```json
 ﻿{
@@ -41,6 +41,15 @@ To enable Swagger UI, you can either set the environment variable `SWAGGER_UI=Tr
   }
 }
 ```
+
+### Customizing the Internal Port
+By default, Binacle.NET runs on port `8080`. To change the internal port within the container, you can specify a custom port using the `ASPNETCORE_HTTP_PORTS` environment variable.
+
+For example, to run the application on port `80` inside the container:
+```bash
+docker run --name binacle-net -e ASPNETCORE_HTTP_PORTS=80 -e SWAGGER_UI=True -p 8080:80 chrismavrommatis/binacle-net:latest
+```
+This allows flexibility in configuring the internal port according to your requirements.
 
 ## Diagnostics Module
 The **Diagnostics Module** offers logging, health checks, and telemetry. This module is always active and cannot be disabled, but individual features—such as health checks and telemetry—must be manually enabled. Logging is the default feature.
