@@ -2,7 +2,11 @@
 
 Binacle.NET is an API created to address the 3D Bin Packing Problem in real time.
 
-It is an ideal fit for e-commerce platforms offering parcel shipments to self-service locker systems, providing optimal bin packing calculations to ensure efficient use of space and smooth customer experiences during checkout.
+When provided with a set of bins and items, Binacle.NET quickly identifies the most suitable bin, if available, that can accommodate all items efficiently. This capability is particularly valuable for websites offering locker shipping options, allowing them to present this choice to customers during critical stages, such as the cart or checkout process.
+
+By employing heuristic algorithms, Binacle.NET ensures rapid responses and minimal wait times for customers. E-commerce platforms can leverage this API to either base their packaging on the dimensions of the lockers themselves or utilize pre-defined boxes designed to fit seamlessly within those lockers.
+
+---
 
 Explore the following sections to get started and learn more about Binacle.NET:
 
@@ -30,5 +34,6 @@ Customize Binacle.NET to suit your environment. Explore the following configurat
 - [Service Module](Configuration%3A-Service-Module): Enable rate limiting, authentication, and cloud logging.
 - [UI Module](Configuration%3A-UI-Module): Enable the visual demo interface for packing simulations.
 
+---
 
 This wiki will guide you through every aspect of using and integrating Binacle.NET. Whether you're looking for a quick deployment or deep customization, all the resources you need are here!
