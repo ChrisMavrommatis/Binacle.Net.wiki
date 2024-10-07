@@ -1,5 +1,3 @@
-Welcome to Binacle.NET wiki!
-
 Binacle.NET is an API created to address the 3D Bin Packing Problem in real time.
 
 It is an ideal fit for e-commerce platforms offering parcel shipments to self-service locker systems, providing optimal bin packing calculations to ensure efficient use of space and smooth customer experiences during checkout.
