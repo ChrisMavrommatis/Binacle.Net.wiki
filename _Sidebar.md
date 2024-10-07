@@ -9,6 +9,8 @@
 - [Configuration](Configuration)
   - [Presets](Configuration%3A-Presets)
   - [Diagnostics Module](Configuration%3A-Diagnostics-Module)
+    - [Health Checks](Configuration%3A-Diagnostics-Module-‐-Health-Checks)
+    - [Telemetry](Configuration%3A-Diagnostics-Module-‐-Telemetry)
   - [Service Module](Configuration%3A-Service-Module)
     - [Database](Configuration%3A-Service-Module-‐-Database)
     - [Authentication](Configuration%3A-Service-Module-‐-Authentication)
