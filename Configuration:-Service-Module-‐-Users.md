@@ -38,7 +38,7 @@ For better security, it is recommended to:
 In the event that you accidentally demote yourself or deactivate the only active admin user, and the default admin is also inactive, you have two options to recover access:
 
 1. **Update the Default Admin Credentials**:
-Modify the `Users.json` file or environment variable to change the default admin credentials. This will reactivate the admin account upon application restart.
+Modify the `Users.json` file or environment variable to change the default admin credentials. This will create a new admin account upon application restart.
 
 2. **Direct Database Modification**:
 If needed, you can directly modify the database to either reactivate the default admin or promote another user to admin. This is often the most efficient recovery method without having to rely on multiple admin accounts.
