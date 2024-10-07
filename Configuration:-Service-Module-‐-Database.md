@@ -12,7 +12,7 @@ Currently the Service module only supports the following database:
 To set up the database, you'll need the connection string. Once you have it, you can configure the **Service Module** in one of two ways:
 
 1. **Environment Variable**: Pass the connection string using the appropriate environment variable for your chosen provider.
-2. **Configuration File**: Alternatively, you can modify the ``ConnectionString.json`` file.
+2. **Configuration File**: Alternatively, you can modify the `ConnectionStrings.json` file.
 
 Ensure only one database provider is configured at a time, as each provider has its own environment variables and JSON configuration section.
 
