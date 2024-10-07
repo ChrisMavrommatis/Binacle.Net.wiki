@@ -18,7 +18,7 @@ Once enabled, the following API endpoints become available:
 - `POST /api/users`: Create a new user.
 - `PUT /api/users/{email}`: Update user details.
 - `PATCH /api/users/{email}`: Change a user's password.
-- `DELETE /api/users/{email}: Delete a user.
+- `DELETE /api/users/{email}`: Delete a user.
 
 Only admin users can manage other users. Admins can create, modify, activate/deactivate accounts, and promote or demote users. Only active users can interact with the API. Deleting a user is a soft delete—users remain in the database but cannot be restored. A new user with the same email can be created.
 
