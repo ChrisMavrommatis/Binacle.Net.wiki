@@ -30,8 +30,7 @@ DefaultEndpointsProtocol=https;AccountName=your_account_name;AccountKey=your_acc
 ### Configuration Options:
 Once you have the connection string, configure the Service Module by using one of these methods:
 
-1. **Environment Variables**:
-    - `ConnectionStrings__AzureStorage`
+1. **Environment Variable**:
     - `AZURESTORAGE_CONNECTION_STRING`
 2. **Configuration File**: Update the `ConnectionString.json` file with your **Azure Storage** connection string:
     ```json
@@ -41,3 +40,7 @@ Once you have the connection string, configure the Service Module by using one o
       }
     }
     ```
+
+> [!WARNING]
+>
+> Environment variables for connection strings do not take precedence over the configuration file. Instead, they act as fallback values if the configuration file does not provide them.
