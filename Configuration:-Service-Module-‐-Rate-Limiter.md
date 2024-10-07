@@ -68,9 +68,9 @@ In this configuration, the time window is divided into 3 segments. Requests proc
 To customize the rate limiter settings, you can do it either via:
 
 1. **Configuration File**: Edit the `RateLimiter.json` file.
-2. **Environment Variables**: Set the `RateLimiter__Anonymous`` environment variable. This will override the `RateLimiter.json` file. 
+2. **Environment Variables**: Set the `RateLimiter__Anonymous` environment variable. This will override the `RateLimiter.json` file. 
 
-> [!Note]
+> [!Warning]
 >
 > If both the configuration file and environment variables are set, the environment variables will take precedence.
 
