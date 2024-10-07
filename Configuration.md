@@ -63,15 +63,38 @@ While the **Core** and **Diagnostics** modules are fundamental to all deployment
 In many cases, Binacle.Net will likely be used primarily for its core API functionality and diagnostics, with other modules only activated based on specific needs, such as public API exposure or packing visualization.
 
 ## Configuration
-You can configure the Service Module either by editing the appropriate configuration file or by setting environment variables.
+Binacle.Net offers flexible configuration options, allowing you to set values either through files or environment variables. Every configuration option available in a file can also be set as an environment variable. Refer to each specific module’s section for the relevant keys.
 
-To modify a configuration file, you’ll need to use a bind volume mount to ensure the file is accessible and persists across deployments.
+### General Rule for Environment Variables
+To pass file-based configuration values as environment variables, use a format with double underscores (`__`). For example, given the following JSON structure:
+```json
+{
+  "Examples": {
+    "Example1": "example_value_1",
+    "Example2": {
+       "ExampleOption": "example_2_option"
+    }
+  }
+}
+```
+To set the environment variable for Example1, the format would be:
+```bash
+Examples__Example1=example_value_1
+```
+
+For nested configurations like `ExampleOption`, use the same format, continuing to follow the hierarchy down the tree:
+```bash
+Examples__Example2__ExampleOption=example_2_option
+```
+
+
 
 > [!WARNING]
 >
-> Environment variables will always override settings in configuration files. Be mindful of this when deploying or modifying settings.
+> Environment variables will always override the settings in configuration files. However, there are two exceptions to this rule:
 >
-> **Exception**: The settings in `Features.json` are not overridden by environment variables. Changes to features will take immediate effect if they are set to true or false.
+> - **Features**: The settings in `Features.json` are not overridden by environment variables. Changes to features take immediate effect when set to `true` or `false`. Unlike other configurations, features do not follow a hierarchy; each feature is applied directly. 
+> - **Connection Strings**: Connection strings follow a different approach. Instead of using the double underscore format, they rely on specific environment variables. The environment variable serves as a fallback rather than overriding the connection string from the file. Be mindful of this when managing connections.
 
 
 ## Conclusion
