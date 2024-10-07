@@ -1,4 +1,4 @@
-## Welcome-to-Binacle.NET-wiki
+## Welcome to Binacle.NET wiki!
 
 Binacle.NET is an API created to address the 3D Bin Packing Problem in real time.
 
