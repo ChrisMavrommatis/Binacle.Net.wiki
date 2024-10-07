@@ -24,5 +24,14 @@ By default, Binacle.Net configures **Serilog** to log to both **Console** and **
 
 
 ## Health Checks
+The Health Checks feature in the Diagnostics Module provides essential monitoring capabilities for Binacle.Net. By enabling health checks, you can easily integrate your monitoring tools, allowing for proactive alerts and efficient traffic management through load balancers.
+
+For detailed configuration options and examples, refer to the dedicated [Health Checks](Configuration%3A-Diagnostics-Module-‐-Health-Checks) page.
+
 
 ## Telemetry
+The Telemetry feature in the Diagnostics Module enhances the monitoring capabilities of Binacle.Net by providing real-time insights into application performance and usage metrics. By enabling telemetry, you can capture critical data about API requests, response times, and system health, which can be invaluable for diagnosing issues and optimizing performance.
+
+For more detailed information and configuration options, please refer to the dedicated [Telemetry](Configuration%3A-Diagnostics-Module-‐-Telemetry) page.
+
+
