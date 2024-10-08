@@ -20,7 +20,7 @@ app
 ## Logging
 Binacle.Net uses **Serilog** to provide robust logging capabilities. **Serilog** is a widely-used library known for its flexibility and customization options. 
 
-For more details [Logging](Configuration%3A-Diagnostics-Module-‐-Logging) page.
+For more detailed information please refer to the dedicated [Logging](Configuration%3A-Diagnostics-Module-‐-Logging) page.
 
 ## Health Checks
 The Health Checks feature in the Diagnostics Module provides essential monitoring capabilities for Binacle.Net. By enabling health checks, you can easily integrate your monitoring tools, allowing for proactive alerts and efficient traffic management through load balancers.
