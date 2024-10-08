@@ -9,3 +9,8 @@ Binacle.Net's default setup logs to both **Console** and **File** outputs. This 
 
 
 ## Cloud Providers
+When cloud providers are enabled, Binacle.Net automatically extends logging to these platforms in addition to the default logging outputs.
+
+Currently supported:
+- **Azure Application Insights**: When configured, logs are sent to Application Insights for enhanced monitoring and analysis in cloud environments.
+
