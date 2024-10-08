@@ -18,10 +18,9 @@ app
 ```
 
 ## Logging
-Binacle.Net uses **Serilog** to provide robust logging capabilities. **Serilog** is a widely-used library known for its flexibility and customization options. However, Binacle.Net supports only a subset of Serilog's features, so it's recommended to use the provided configurations and avoid adding unsupported functionalities.
+Binacle.Net uses **Serilog** to provide robust logging capabilities. **Serilog** is a widely-used library known for its flexibility and customization options. 
 
-By default, Binacle.Net configures **Serilog** to log to both **Console** and **File**. The file logs are stored in the directory `app/data/logs/` with a daily log file format: `log-{date}.txt`. **Serilog** maintains a rolling log with a 7-day retention, meaning log files older than 7 days are automatically deleted.
-
+For more details [Logging](Configuration%3A-Diagnostics-Module-‐-Logging) page.
 
 ## Health Checks
 The Health Checks feature in the Diagnostics Module provides essential monitoring capabilities for Binacle.Net. By enabling health checks, you can easily integrate your monitoring tools, allowing for proactive alerts and efficient traffic management through load balancers.
@@ -54,4 +53,4 @@ Azure Application Insights enhances both **Logging** and **Telemetry** within th
 > Environment variables for connection strings do not take precedence over the configuration file. Instead, they act as fallback values if the configuration file does not provide them.
 
 
-For more details on how each feature integrates with cloud services, refer to the respective sections on [Logging](#logging), [Health Checks](Configuration%3A-Diagnostics-Module-‐-Health-Checks), and [Telemetry](Configuration%3A-Diagnostics-Module-‐-Telemetry).
+For more details on how each feature integrates with cloud services, refer to the respective sections on [Logging](Configuration%3A-Diagnostics-Module-‐-Logging), [Health Checks](Configuration%3A-Diagnostics-Module-‐-Health-Checks), and [Telemetry](Configuration%3A-Diagnostics-Module-‐-Telemetry).
