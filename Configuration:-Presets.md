@@ -32,7 +32,7 @@ There are 2 options to achieve that locally using docker.
 3. Run the following command:
 
 ```bash
-docker run --name binacle-net -p 8080:8080 -e SWAGGER_UI=True -v $(pwd)/Presets.json:/app/Config_Files/Presets.json:ro chrismavrommatis/binacle-net:latest
+docker run --name binacle-net -p 8080:8080 -e SWAGGER_UI=True -v $(pwd)/Presets.json:/app/Config_Files/Presets.json:ro binacle/binacle-net:latest
 ```
 
 > [!Tip]
@@ -40,7 +40,7 @@ docker run --name binacle-net -p 8080:8080 -e SWAGGER_UI=True -v $(pwd)/Presets.
 > If you are running under **Windows** replace `$(pwd)` with `%cd%`, so the command looks like this:
 
 ```cmd
-docker run --name binacle-net -p 8080:8080 -e SWAGGER_UI=True -v %cd%/Presets.json:/app/Config_Files/Presets.json:ro chrismavrommatis/binacle-net:latest
+docker run --name binacle-net -p 8080:8080 -e SWAGGER_UI=True -v %cd%/Presets.json:/app/Config_Files/Presets.json:ro binacle/binacle-net:latest
 ```
 
 > [!Note]
@@ -68,7 +68,7 @@ docker compose up
 ```yaml
 services:
   binacle-net:
-    image: chrismavrommatis/binacle-net:latest
+    image: binacle/binacle-net:latest
     ports:
       - "8080:8080"
     volumes:

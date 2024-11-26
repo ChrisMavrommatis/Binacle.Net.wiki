@@ -7,7 +7,7 @@ Ensure that Docker is installed on your system. If you don’t have it yet, foll
 Launch a terminal or command prompt, and use the following command to pull and run the latest Binacle.Net Docker image:
 
 ```bash
-docker run -d --name binacle-net -p 8080:8080 -e SWAGGER_UI=True chrismavrommatis/binacle-net:latest
+docker run -d --name binacle-net -p 8080:8080 -e SWAGGER_UI=True binacle/binacle-net:latest
 ```
 
 This command will:

@@ -47,7 +47,7 @@ By default, Binacle.NET runs on port `8080`. To change the internal port within 
 
 For example, to run the application on port `80` inside the container:
 ```bash
-docker run --name binacle-net -e ASPNETCORE_HTTP_PORTS=80 -e SWAGGER_UI=True -p 8080:80 chrismavrommatis/binacle-net:latest
+docker run --name binacle-net -e ASPNETCORE_HTTP_PORTS=80 -e SWAGGER_UI=True -p 8080:80 binacle/binacle-net:latest
 ```
 This allows flexibility in configuring the internal port according to your requirements.
 
