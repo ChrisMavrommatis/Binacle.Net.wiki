@@ -9,13 +9,14 @@ Binacle.Net offers three versions of its API, each tailored to different needs.
 ## Version 1 (Deprecated)
 Version 1 focuses exclusively on the **Fitting** function, with the goal of finding the **smallest bin** that can accommodate all of the items.
 
+> [!Warning]
+> This api version is deprecated as of v1.2.0 and will be removed at v2.0.0.
+
 - **Presets**:  Returns a list of all available presets, which are predefined collections of bins.
 
 - **Query by Preset**: Lets you send only the items and the preset key.  The API will return the smallest bin from the specified preset that can accommodate all items, if such a bin exists.
   
 - **Query by Custom**: Allows you to send both the bins and items in a single request. The API will return the smallest bin that that can accommodate all items, if such a bin exists.
-
-This api version is deprecated as of v1.2.0 and will be removed at v2.0.0.
 
 ---
 
@@ -52,7 +53,8 @@ Both **Packing** endpoints accept the following parameters, which are disabled b
 ## Version 3 (Experimental)
 This version retains the same functionality as Version 2's **Pack By Custom**, but only accepts **algorithm selection** as a parameter.
 
-Version 3 is an experimental API version that can change at any time.
+> [!Warning]
+> This api version is experimental and can change at any time.
 
 - **Pack By Custom**: Allows you to submit both the bins and items in a single request. The API performs the **Packing function**, returning results for each bin in the request, along with the positions for each item.
 
