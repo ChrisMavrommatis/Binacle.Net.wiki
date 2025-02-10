@@ -15,6 +15,8 @@ Version 1 focuses exclusively on the **Fitting** function, with the goal of find
   
 - **Query by Custom**: Allows you to send both the bins and items in a single request. The API will return the smallest bin that that can accommodate all items, if such a bin exists.
 
+This api version is deprecated as of v1.2.0 and will be removed at v2.0.0.
+
 ---
 
 ## Version 2
@@ -48,7 +50,9 @@ Both **Packing** endpoints accept the following parameters, which are disabled b
 ---
 
 ## Version 3 (Experimental)
-Version 3 is an experimental API version that includes only the **Pack By Custom** endpoint. This version retains the same functionality as Version 2's **Pack By Custom**, but only accepts **algorithm selection** as a parameter.
+This version retains the same functionality as Version 2's **Pack By Custom**, but only accepts **algorithm selection** as a parameter.
+
+Version 3 is an experimental API version that can change at any time.
 
 - **Pack By Custom**: Allows you to submit both the bins and items in a single request. The API performs the **Packing function**, returning results for each bin in the request, along with the positions for each item.
 
@@ -59,4 +63,5 @@ Version 3 is an experimental API version that includes only the **Pack By Custom
   - FFD (First Fit Decreasing)
   - WFD (Worst Fit Decreasing)
   - BFD (Best Fit Decreasing)
+
 
