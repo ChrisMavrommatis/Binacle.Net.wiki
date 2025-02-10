@@ -33,7 +33,7 @@ The **UI Module** requires the location of Binacle.Net’s API to function. This
 ```json
 {
   "ConnectionStrings": {
-    "BinacleApi": "endpoint=https://localhost:7194/"
+    "BinacleApi": "endpoint=https://localhost:8080/"
   }
 }
 ```
