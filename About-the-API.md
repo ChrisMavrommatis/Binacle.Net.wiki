@@ -1,11 +1,12 @@
 ## Contents
-Binacle.Net offers two versions of its API, each tailored to different needs.
-- [Version 1](#version-1)
+Binacle.Net offers three versions of its API, each tailored to different needs.
+- [Version 1 (Deprecated)](#version-1)
 - [Version 2](#version-2)
+- [Version 3 (Experimental)](#version-3)
 
 ---
 
-## Version 1
+## Version 1 (Deprecated)
 Version 1 focuses exclusively on the **Fitting** function, with the goal of finding the **smallest bin** that can accommodate all of the items.
 
 - **Presets**:  Returns a list of all available presets, which are predefined collections of bins.
@@ -43,3 +44,19 @@ Both **Packing** endpoints accept the following parameters, which are disabled b
 - **Report Packed Items Only When Fully Packed**: Ensures that packed items are reported only when all items fit completely.
 - **Never Report Unpacked Items**: Excludes any information about items that remain unpacked in the response.
 - **Stop At Smallest Bin**: Stops the packing process once the smallest bin is found.
+
+---
+
+## Version 3 (Experimental)
+Version 3 is an experimental API version that includes only the **Pack By Custom** endpoint. This version retains the same functionality as Version 2's **Pack By Custom**, but only accepts **algorithm selection** as a parameter.
+
+- **Pack By Custom**: Allows you to submit both the bins and items in a single request. The API performs the **Packing function**, returning results for each bin in the request, along with the positions for each item.
+
+### Packing Parameters
+- **Algorithm**: Specifies the packing algorithm to use for determining the best arrangement of items within the bins. 
+  
+  Available algorithms:
+  - FFD (First Fit Decreasing)
+  - WFD (Worst Fit Decreasing)
+  - BFD (Best Fit Decreasing)
+
