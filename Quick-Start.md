@@ -25,3 +25,24 @@ This command will:
 
 ## 📦 Run with Docker Compose 
 For more advanced setups, you can use Docker Compose with the provided [Samples](https://github.com/ChrisMavrommatis/Binacle.Net/tree/main/samples)
+
+- [Core with Presets](https://github.com/ChrisMavrommatis/Binacle.Net/tree/main/samples/CoreWithPresets): Set up Binacle.Net with custom presets.
+- [With All Features](https://github.com/ChrisMavrommatis/Binacle.Net/tree/main/samples/WithAllFeatures): Run with all features enabled, including Azurite for local storage.
+- [UI Module Only](https://github.com/ChrisMavrommatis/Binacle.Net/tree/main/samples/WithUiModuleOnly): Run Binacle.Net with just the UI Module for quick visual demos.
+
+## ☁️ Cloud Deployment
+Want to deploy Binacle.Net to the cloud? Here are the recommended platforms:
+
+- 🔷 [Azure App Service](https://azure.microsoft.com/en-us/products/app-service/)
+- 🟠 [AWS Elastic Container Service (ECS)](https://aws.amazon.com/ecs/) or [Fargate](https://aws.amazon.com/fargate/) for serverless container management.
+- 🟢 [Google Cloud Run](https://cloud.google.com/run)
+
+## 🗂️ Choosing the Right Option
+| Deployment | Best For | Platform |
+| -- | -- | -- |
+| Local (Docker) | Quick development, testing, and demos | [Docker](https://www.docker.com/) |
+| Azure | Seamless integration with Microsoft services, scalable web apps |[Azure App Service](https://azure.microsoft.com/en-us/products/app-service/) |
+| AWS | High-scale microservices, flexible container management | [AWS ECS](https://aws.amazon.com/ecs/) or [Fargate](https://aws.amazon.com/fargate/) |
+| Google Cloud | Serverless deployments, cost-effective auto-scaling APIs | [Google Cloud Run](https://cloud.google.com/run) |
+
+You’re now ready to get started with Binacle.Net—locally or in the cloud! 🚀
