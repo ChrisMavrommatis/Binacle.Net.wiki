@@ -51,9 +51,11 @@ Both **Packing** endpoints accept the following parameters, which are disabled b
 ---
 
 ## Version 3 (Experimental)
-This version retains the same functionality as Version 2's **Pack By Custom**, but only accepts **algorithm selection** as a parameter.<br>
-Version 3 also introduces **ViPaq**, a protocol designed to efficiently encode packing information.<br>
-You can read more about it in [ViPaq Protocol](ViPaq-Protocol)
+Version 3 builds upon the functionality of Version 2’s **Pack By Custom**, but now only accepts **algorithm selection** as a parameter. In addition to this, **ViPaq** has been introduced, a protocol designed to efficiently encode packing information.
+
+For more details on ViPaq, please refer to the [ViPaq Protocol](ViPaq-Protocol).
+
+You can also copy the ViPaq data returned by the API and easily paste it into the [UI Module](https://github.com/ChrisMavrommatis/Binacle.Net/wiki/About-the-API/Configuration%3A-UI-Module)'s Protocol Decoder for visualization.
 
 > [!Warning]
 > This api version is experimental and can change at any time.
@@ -63,8 +65,8 @@ You can read more about it in [ViPaq Protocol](ViPaq-Protocol)
 ### Packing Parameters
 - **Algorithm**: Specifies the packing algorithm to use for determining the best arrangement of items within the bins. 
   
-  Available algorithms:
-  - FFD (First Fit Decreasing)
-  - WFD (Worst Fit Decreasing)
-  - BFD (Best Fit Decreasing)
+### Available algorithms:
+- FFD (First Fit Decreasing)
+- WFD (Worst Fit Decreasing)
+- BFD (Best Fit Decreasing)
 
