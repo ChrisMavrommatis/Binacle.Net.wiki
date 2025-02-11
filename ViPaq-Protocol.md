@@ -20,4 +20,6 @@ ViPaq encodes the dimensions of the bin nd the dimensions and coordinates of eac
 - **Bin**: Includes the bin's length, width, and height.
 - **Items**: Each item is represented by its dimensions (Length, Width, Height) and its coordinates (X, Y, Z), listed in the order they were packed.
 
+The resulting data is then **Base64-encoded**, which further simplifies transfer and storage, as it can be handled as a standard string.
+
 ViPaq uses **Variable Length Encoding (VLE)** to optimize space and compress the data as efficiently as possible. For larger data sets, gzip compression is automatically applied once the encoded data exceeds a certain size threshold.
