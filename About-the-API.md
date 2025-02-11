@@ -53,7 +53,7 @@ Both **Packing** endpoints accept the following parameters, which are disabled b
 ## Version 3 (Experimental)
 This version retains the same functionality as Version 2's **Pack By Custom**, but only accepts **algorithm selection** as a parameter.<br>
 Version 3 also introduces **ViPaq**, a protocol designed to efficiently encode packing information.<br>
-You can read more about in [ViPaq Protocol](ViPaq-Protocol)
+You can read more about it in [ViPaq Protocol](ViPaq-Protocol)
 
 > [!Warning]
 > This api version is experimental and can change at any time.
