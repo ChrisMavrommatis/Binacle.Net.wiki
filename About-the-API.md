@@ -51,12 +51,13 @@ Both **Packing** endpoints accept the following parameters, which are disabled b
 ---
 
 ## Version 3 (Experimental)
-This version retains the same functionality as Version 2's **Pack By Custom**, but only accepts **algorithm selection** as a parameter.
+This version retains the same functionality as Version 2's **Pack By Custom**, but only accepts **algorithm selection** as a parameter.<br>
+Version 3 also introduces **ViPaq**, a protocol designed to efficiently encode packing information. You can read more about in [ViPaq Protocol](/vipaq-protocol)
 
 > [!Warning]
 > This api version is experimental and can change at any time.
 
-- **Pack By Custom**: Allows you to submit both the bins and items in a single request. The API performs the **Packing function**, returning results for each bin in the request, along with the positions for each item.
+- **Pack By Custom**: Allows you to submit both the bins and items in a single request. The API performs the **Packing function**, returning results for each bin in the request, along with the positions for each item. 
 
 ### Packing Parameters
 - **Algorithm**: Specifies the packing algorithm to use for determining the best arrangement of items within the bins. 
@@ -65,5 +66,4 @@ This version retains the same functionality as Version 2's **Pack By Custom**, b
   - FFD (First Fit Decreasing)
   - WFD (Worst Fit Decreasing)
   - BFD (Best Fit Decreasing)
-
 
