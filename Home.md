@@ -11,7 +11,7 @@ By employing heuristic algorithms, Binacle.NET ensures rapid responses and minim
 Explore the following sections to get started and learn more about Binacle.NET:
 
 ## 🚀 [Quick Start](Quick-Start)
-Get started with Binacle.Net in just a few steps! The Quick Start Guide covers everything you need to deploy the service and interact with its API.
+Get started with Binacle.Net in just a few steps! The Quick Start Guide covers the basics you need to run it quickly.
 
 ## 🔍 [How Binacle.NET Works](How-Binacle.Net-Works)
 Discover the algorithm behind Binacle.NET, including its First Fit Decreasing (FFD) strategy, and learn how it handles fitting and packing items into bins.
