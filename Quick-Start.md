@@ -1,27 +1,27 @@
 Getting started with Binacle.Net is simple. You can quickly run it locally using a Docker image, complete with a pre-configured Swagger UI with to interact with all available API calls.
 
-## Step 1: Install Docker
-Ensure that Docker is installed on your system. If you don’t have it yet, follow the installation instructions on the [Docker website](https://www.docker.com/get-started/).
+## 🖥️ Run Locally with Docker
+This option is the fastest if you want to just try it out.
 
-## Step 2: Run Binacle.Net
-Launch a terminal or command prompt, and use the following command to pull and run the latest Binacle.Net Docker image:
+### Step 1: Install Docker
+Ensure Docker is installed on your system. If not, follow the instructions on the [Docker website](https://www.docker.com/get-started/).
+
+### Step 2: Run Binacle.Net
+Open your terminal and run:
 
 ```bash
-docker run -d --name binacle-net -p 8080:8080 -e SWAGGER_UI=True binacle/binacle-net:latest
+docker run -d --name binacle-net -p 8080:8080 -e SWAGGER_UI=True -e UI_MODULE=True binacle/binacle-net:latest
 ```
 
 This command will:
 
 - Pull the latest Binacle.Net image.
-- Start the container with the Swagger UI enabled.
+- Start the container with the Swagger UI and UI Module enabled.
 - Expose the API on port 8080.
 
-## Step 3: Access the Swagger UI
-Once the container is up and running, open your browser and go to:
+### Step 3: Access Binacle.Net
+- **Swagger UI**: http://localhost:8080/swagger/
+- **UI Module**: http://localhost:8080/
 
-http://localhost:8080/swagger/
-
-Here, you can explore the Binacle.Net API, test calls, and see sample data—all through an intuitive user interface.
-
-
-That’s it! You’re now ready to start working with Binacle.Net’s powerful API.
+## 📦 Run with Docker Compose 
+For more advanced setups, you can use Docker Compose with the provided [Samples](https://github.com/ChrisMavrommatis/Binacle.Net/tree/main/samples)
