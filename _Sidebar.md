@@ -18,3 +18,4 @@
     - [Users](Configuration%3A-Service-Module-‐-Users)
     - [Rate Limiter](Configuration%3A-Service-Module-‐-Rate-Limiter)
   - [UI Module](Configuration%3A-UI-Module)
+- [ViPaq Protocol](ViPaq-Protocol)
