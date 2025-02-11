@@ -3,7 +3,10 @@ The UI Module introduces a user-friendly frontend to Binacle.Net, primarily desi
 ## Features
 - **Packing Demo**: This demo allows users to input bin and item data, and submit packing requests to Binacle.Net’s API. The results are displayed visually, showing how items are packed into each bin. Users can interact with the demo by stepping through the packing process item by item, using controls to see exactly how each item is placed within the bins.
 
-- **Protocol Decoder**: The Protocol Decoder enables users to decode ViPaq-encoded packing data and visualize the container layouts interactively. By decoding the data, users can easily analyze packing arrangements. Users can use the same controlls as the Packing Demo to see exactly how each item is placed within the bin.
+- **Protocol Decoder**: The Protocol Decoder allows users to decode ViPaq-encoded packing data and visualize the container layouts in an interactive manner. This tool helps users easily analyze packing arrangements and step through the layout, just like in the Packing Demo.
+<br><br>
+To obtain ViPaq data, use [Version 3](About-the-API#version-3-experimental) of the API.<br>
+For detailed information on ViPaq, check out the [ViPaq Protocol](ViPaq-Protocol).
 
 ## Enabling the  UI Module
 To enable the **UI Module**, set the following environment variable: `UI_MODULE=True`, or modify the `Features.json` file as shown below:
