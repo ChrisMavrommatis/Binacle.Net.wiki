@@ -3,6 +3,8 @@ The UI Module introduces a user-friendly frontend to Binacle.Net, primarily desi
 ## Features
 - **Packing Demo**: This demo allows users to input bin and item data, and submit packing requests to Binacle.Net’s API. The results are displayed visually, showing how items are packed into each bin. Users can interact with the demo by stepping through the packing process item by item, using controls to see exactly how each item is placed within the bins.
 
+- **Protocol Decoder**: 
+
 ## Enabling the  UI Module
 To enable the **UI Module**, set the following environment variable: `UI_MODULE=True`, or modify the `Features.json` file as shown below:
 
@@ -28,7 +30,9 @@ app
 ```
 
 ## Binacle API Configuration
-The **UI Module** requires the location of Binacle.Net’s API to function. This can be configured by specifying the API endpoint in the `ConnectionStrings.json` file, as shown below:
+The **UI Module** attempts to automatically detect the correct URL for connecting to the Binacle.Net API. However, in some environments—especially when behind proxies or forwarding services—the URL detection may fail, resulting in issues with the Packing Demo or API communication errors.
+
+If you encounter such issues, you may need to manually configure the API endpoint. This can be done by specifying the API URL in the `ConnectionStrings.json` file, as demonstrated below:
 
 ```json
 {
