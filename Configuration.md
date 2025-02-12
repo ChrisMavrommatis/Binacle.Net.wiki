@@ -43,7 +43,7 @@ To enable Swagger UI, you can either set the environment variable `SWAGGER_UI=Tr
 ```
 
 ### Customizing the Internal Port
-By default, Binacle.NET runs on port `8080`. To change the internal port within the container, you can specify a custom port using the `ASPNETCORE_HTTP_PORTS` environment variable.
+By default, Binacle.Net runs on port `8080`. To change the internal port within the container, you can specify a custom port using the `ASPNETCORE_HTTP_PORTS` environment variable.
 
 For example, to run the application on port `80` inside the container:
 ```bash
