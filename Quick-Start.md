@@ -24,11 +24,11 @@ This command will:
 - **UI Module**: http://localhost:8080/
 
 ## 📦 Run with Docker Compose 
-For more advanced setups, you can use Docker Compose with the provided [Samples](https://github.com/ChrisMavrommatis/Binacle.Net/tree/main/samples)
+For more advanced setups, you can use Docker Compose. Choose one of the provided [Samples](https://github.com/ChrisMavrommatis/Binacle.Net/tree/main/samples/docker) for a quick start:
 
-- [Core with Presets](https://github.com/ChrisMavrommatis/Binacle.Net/tree/main/samples/CoreWithPresets): Set up Binacle.Net with custom presets.
-- [With All Features](https://github.com/ChrisMavrommatis/Binacle.Net/tree/main/samples/WithAllFeatures): Run with all features enabled, including Azurite for local storage.
-- [UI Module Only](https://github.com/ChrisMavrommatis/Binacle.Net/tree/main/samples/WithUiModuleOnly): Run Binacle.Net with just the UI Module for quick visual demos.
+- [Minimal Setup](https://github.com/ChrisMavrommatis/Binacle.Net/tree/main/samples/docker/minimal-setup): Set up Binacle.Net with minimal configuration.
+- [Full Deployment with All Features](https://github.com/ChrisMavrommatis/Binacle.Net/tree/main/samples/docker/full-deployment): Run Binacle.Net with all features enabled, including Azurite for local storage, Open Telemetry and Aspire Dashboard.
+- [UI Module Only](https://github.com/ChrisMavrommatis/Binacle.Net/tree/main/samples/docker/ui-module-only): Run Binacle.Net with just the UI Module for quick visual demos.
 
 ## ☁️ Cloud Deployment
 Want to deploy Binacle.Net to the cloud? Here are the recommended platforms:
