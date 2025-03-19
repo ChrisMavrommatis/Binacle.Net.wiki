@@ -1,6 +1,6 @@
 At the heart of Binacle.Net, the Core module provides essential API functionality, as described in the [About the API](About-the-API) page. It also supports customizable presets and includes the Swagger UI (which is disabled by default).
 
-## Configuration
+## ⚙️ Configuration
 All configuration files for **Binacle.Net Core** are located in `/app/Config_Files`. Below is the structure:
 ```text
 app
@@ -9,7 +9,7 @@ app
     └── Presets.json
 ```
 
-## ⚙️ Presets
+## 🎛️ Presets
 For detailed instructions on how to customize presets, visit the [Presets](Configuration%3A-Core-‐-Presets) page.
 
 ## 🔧 Features Configuration
