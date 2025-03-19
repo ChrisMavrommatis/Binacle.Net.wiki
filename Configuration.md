@@ -83,27 +83,28 @@ Settings__Logs__Retention=5
 ## 🔧 Binacle.Net Modules Overview
 This overview guides you through the key areas of the system, with quick links to detailed sections on configuration and setup.
 
-### 1️⃣ Binacle.Net Core
+### 🔑 Binacle.Net Core
 The foundation of Binacle.Net, including the base API functionality, Swagger UI, and presets.
-- [Core](Configuration%3A-Core)
-  - [Presets](Configuration%3A-Core-‐-Presets)
+- [Core Overview](Configuration%3A-Core)
+- [Presets](Configuration%3A-Core-‐-Presets)
 
-### 2️⃣ Diagnostics Module
+
+### 🛠️ Diagnostics Module
 Manages system health, logging, and telemetry. This module is always enabled, but not all of its features come enabled by default.
-- Diagnostics Module
-  - Logging
-  - Health Checks
-  - Packing Logs
-  - Open Telemetry
+- [Diagnostics Module Overview](Configuration%3A-Diagnostics-Module)
+- [Logging](Configuration%3A-Diagnostics-Module)
+- [Health Checks](Configuration%3A-Diagnostics-Module)
+- [Packing Logs](Configuration%3A-Diagnostics-Module)
+- [OpenTelemetry](Configuration%3A-Diagnostics-Module)
 
-### 3️⃣ Service Module
+### 🔐 Service Module
 Makes Binacle.Net run as a managed service, adding authentication and rate limiting.
-- Service Module
-  - Database
-  - Authentication
-  - Users
-  - Rate Limiter
+- [Service Module Overview](Configuration%3A-Service-Module)
+- [Database](Configuration%3A-Service-Module)
+- [Authentication](Configuration%3A-Service-Module)
+- [Users](Configuration%3A-Service-Module)
+- [Rate Limiter](Configuration%3A-Service-Module)
 
 ### 4️⃣ UI Module
 Adds a Blazor UI for a packing demo and protocol decoder.
-- UI Module
+- [UI Module Overview](Configuration%3A-UI-Module)
