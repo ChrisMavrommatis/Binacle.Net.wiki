@@ -15,7 +15,7 @@ Binacle.Net is designed for flexibility, with many optional features that can be
 ---
 
 ## 📂 Configuration Files
-Configuration files are located in `Config_Files` (or `/app/Config_Files` in a containerized environment).
+Configuration files are located in `/app/Config_Files`.
 
 ### 📑 Directory Structure
 ```text
