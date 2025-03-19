@@ -1,5 +1,17 @@
 Binacle.Net is designed for flexibility, with many optional features that can be activated as needed. Most features reside within modules, which may have compatibility limitations depending on your stack, technologies, or databases.
 
+## 📖 Table of Contents
+- [📂 Configuration Files](#-configuration-files)
+  - [📑 Directory Structure](#-directory-structure)
+- [⚙️ Overriding Configuration](#%EF%B8%8F-overriding-configuration)
+  - [📝 Using Production Overrides](#-using-production-overrides-filenameproductionjson)
+  - [🌍 Using Environment Variables]#-using-environment-variables)
+- [🔧 Configuration Sections](#-configuration-sections)
+  - [1️⃣ Core](#1%EF%B8%8F%E2%83%A3-core)
+  - [2️⃣ Diagnostics Module](#2%EF%B8%8F%E2%83%A3-diagnostics-module)
+  - [3️⃣ Service Module](#3%EF%B8%8F%E2%83%A3-service-module)
+  - [4️⃣ UI Module](#4%EF%B8%8F%E2%83%A3-ui-module)
+
 ## 📂 Configuration Files
 Configuration files are located in `Config_Files` (or `/app/Config_Files` in a containerized environment).
 
@@ -25,7 +37,7 @@ app
 
 ## ⚙️ Overriding Configuration
 Configuration can be changed using:
-- **Direct file edits** (or bind mounts) – not recommended for production.
+- **Direct file edits** (or bind mounts) – _not recommended for production_.
 - **Production overrides** (`<filename>.Production.json`) – Override specific settings without modifying the original file.
 - **Environment variables** – Take precedence over configuration files.
 
@@ -65,3 +77,21 @@ You can override any setting using environment variables, replacing nested prope
 Settings__Enabled=True
 Settings__Logs__Retention=5
 ```
+
+## 🔧 Configuration Sections
+This section covers how to configure Binacle.Net based on its modular structure.
+
+### 1️⃣ Core
+Provides the foundation of Binacle.Net, which includes the base API functionality, Swagger UI, and presets.
+
+
+### 2️⃣ Diagnostics Module
+Handles logging, health checks, and telemetry. This module is always enabled.
+
+
+### 3️⃣ Service Module
+Runs Binacle.Net as a managed service, adding authentication and rate limiting.
+
+
+### 4️⃣ UI Module
+Adds a Blazor UI for a packing demo and protocol decoder.
