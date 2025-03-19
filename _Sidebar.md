@@ -8,7 +8,7 @@
   - [A Typical Implementation](Integration%3A-A-Typical-Implementation)
 - [Configuration](Configuration)
   - [Core](Configuration%3A-Core)
-    - [Presets](Configuration%3A-Core---Presets)
+    - [Presets](Configuration%3A-Core-‐-Presets)
   - [Diagnostics Module](Configuration%3A-Diagnostics-Module)
     - [Logging](Configuration%3A-Diagnostics-Module-‐-Logging)
     - [Health Checks](Configuration%3A-Diagnostics-Module-‐-Health-Checks)
