@@ -92,10 +92,10 @@ The foundation of Binacle.Net, including the base API functionality, Swagger UI,
 ### 2️⃣ Diagnostics Module
 Manages system health, logging, and telemetry. This module is always enabled, but not all of its features come enabled by default.
 - [Diagnostics Module Overview](Configuration%3A-Diagnostics-Module)
-- [Logging](Configuration%3A-Diagnostics-Module)
-- [Health Checks](Configuration%3A-Diagnostics-Module)
-- [Packing Logs](Configuration%3A-Diagnostics-Module)
-- [OpenTelemetry](Configuration%3A-Diagnostics-Module)
+- [Logging](Configuration%3A-Diagnostics-Module-‐-Logging)
+- [Health Checks](Configuration%3A-Diagnostics-Module-‐-Health-Checks)
+- [Packing Logs](Configuration%3A-Diagnostics-Module-‐-Packing-Logs)
+- [OpenTelemetry](Configuration%3A-Diagnostics-Module-‐-Open-Telemetry)
 
 ### 3️⃣ Service Module
 Makes Binacle.Net run as a managed service, adding authentication and rate limiting.
