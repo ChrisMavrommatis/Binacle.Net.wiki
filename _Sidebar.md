@@ -7,6 +7,7 @@
   - [The Bin Set](Integration%3A-The-Bin-Set)
   - [A Typical Implementation](Integration%3A-A-Typical-Implementation)
 - [Configuration](Configuration)
+  - [Binacle.Net Core](Configuration%3A-Binacle.Net-Core)
   - [Presets](Configuration%3A-Presets)
   - [Diagnostics Module](Configuration%3A-Diagnostics-Module)
     - [Logging](Configuration%3A-Diagnostics-Module-‐-Logging)
