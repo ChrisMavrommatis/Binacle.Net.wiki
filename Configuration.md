@@ -5,12 +5,14 @@ Binacle.Net is designed for flexibility, with many optional features that can be
   - [📑 Directory Structure](#-directory-structure)
 - [⚙️ Overriding Configuration](#%EF%B8%8F-overriding-configuration)
   - [📝 Using Production Overrides](#-using-production-overrides-filenameproductionjson)
-  - [🌍 Using Environment Variables]#-using-environment-variables)
+  - [🌍 Using Environment Variables](#-using-environment-variables)
 - [🔧 Configuration Sections](#-configuration-sections)
   - [1️⃣ Core](#1%EF%B8%8F%E2%83%A3-core)
   - [2️⃣ Diagnostics Module](#2%EF%B8%8F%E2%83%A3-diagnostics-module)
   - [3️⃣ Service Module](#3%EF%B8%8F%E2%83%A3-service-module)
   - [4️⃣ UI Module](#4%EF%B8%8F%E2%83%A3-ui-module)
+
+---
 
 ## 📂 Configuration Files
 Configuration files are located in `Config_Files` (or `/app/Config_Files` in a containerized environment).
