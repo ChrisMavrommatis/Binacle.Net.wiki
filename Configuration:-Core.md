@@ -12,7 +12,7 @@ app
 ## 🎛️ Presets
 For detailed instructions on how to customize presets, visit the [Presets](Configuration%3A-Core-‐-Presets) page.
 
-## 🔧 Features Configuration
+## 🔧 Features
 The `Features.json` file in Binacle.Net allows you to enable or disable various system features. This flexibility enables you to configure the modules and components that are part of Binacle.Net.
 
 You can customize features in one of the following ways:
