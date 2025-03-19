@@ -13,7 +13,7 @@
     - [Logging](Configuration%3A-Diagnostics-Module-‐-Logging)
     - [Health Checks](Configuration%3A-Diagnostics-Module-‐-Health-Checks)
     - [Packing Logs](Configuration%3A-Diagnostics-Module-‐-Packing-Logs)
-    - [OpenTelemetry](Configuration%3A-Diagnostics-Module-‐-OpneTelemetry)
+    - [OpenTelemetry](Configuration%3A-Diagnostics-Module-‐-OpenTelemetry)
   - [Service Module](Configuration%3A-Service-Module)
     - [Database](Configuration%3A-Service-Module-‐-Database)
     - [Authentication](Configuration%3A-Service-Module-‐-Authentication)
