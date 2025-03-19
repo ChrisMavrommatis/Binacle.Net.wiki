@@ -95,15 +95,15 @@ Manages system health, logging, and telemetry. This module is always enabled, bu
 - [Logging](Configuration%3A-Diagnostics-Module-‐-Logging)
 - [Health Checks](Configuration%3A-Diagnostics-Module-‐-Health-Checks)
 - [Packing Logs](Configuration%3A-Diagnostics-Module-‐-Packing-Logs)
-- [OpenTelemetry](Configuration%3A-Diagnostics-Module-‐-Open-Telemetry)
+- [OpenTelemetry](Configuration%3A-Diagnostics-Module-‐-OpenTelemetry)
 
 ### 3️⃣ Service Module
 Makes Binacle.Net run as a managed service, adding authentication and rate limiting.
 - [Service Module Overview](Configuration%3A-Service-Module)
-- [Database](Configuration%3A-Service-Module)
-- [Authentication](Configuration%3A-Service-Module)
-- [Users](Configuration%3A-Service-Module)
-- [Rate Limiter](Configuration%3A-Service-Module)
+- [Database](Configuration%3A-Service-Module-‐-Database)
+- [Authentication](Configuration%3A-Service-Module-‐-Authentication)
+- [Users](Configuration%3A-Service-Module-‐-Users)
+- [Rate Limiter](Configuration%3A-Service-Module-‐-Rate-Limiter)
 
 ### 4️⃣ UI Module
 Adds a UI for a packing demo and protocol decoder.
