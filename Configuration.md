@@ -6,8 +6,8 @@ Binacle.Net is designed for flexibility, with many optional features that can be
 - [⚙️ Overriding Configuration](#%EF%B8%8F-overriding-configuration)
   - [📝 Using Production Overrides](#-using-production-overrides-filenameproductionjson)
   - [🌍 Using Environment Variables](#-using-environment-variables)
-- [🔧 Configuration Sections](#-configuration-sections)
-  - [1️⃣ Core](#1%EF%B8%8F%E2%83%A3-core)
+- [🔧 Configuration Sections](#-binaclenet-modules-overview)
+  - [1️⃣ Core](#1%EF%B8%8F⃣-binaclenet-core)
   - [2️⃣ Diagnostics Module](#2%EF%B8%8F%E2%83%A3-diagnostics-module)
   - [3️⃣ Service Module](#3%EF%B8%8F%E2%83%A3-service-module)
   - [4️⃣ UI Module](#4%EF%B8%8F%E2%83%A3-ui-module)
@@ -80,20 +80,30 @@ Settings__Enabled=True
 Settings__Logs__Retention=5
 ```
 
-## 🔧 Configuration Sections
-This section covers how to configure Binacle.Net based on its modular structure.
+## 🔧 Binacle.Net Modules Overview
+This overview guides you through the key areas of the system, with quick links to detailed sections on configuration and setup.
 
-### 1️⃣ Core
-Provides the foundation of Binacle.Net, which includes the base API functionality, Swagger UI, and presets.
-
+### 1️⃣ Binacle.Net Core
+The foundation of Binacle.Net, including the base API functionality, Swagger UI, and presets.
+- [Core](Configuration%3A-Core)
+  - [Presets](Configuration%3A-Core-‐-Presets)
 
 ### 2️⃣ Diagnostics Module
-Handles logging, health checks, and telemetry. This module is always enabled.
-
+Manages system health, logging, and telemetry. This module is always enabled, but not all of its features come enabled by default.
+- Diagnostics Module
+  - Logging
+  - Health Checks
+  - Packing Logs
+  - Open Telemetry
 
 ### 3️⃣ Service Module
-Runs Binacle.Net as a managed service, adding authentication and rate limiting.
-
+Makes Binacle.Net run as a managed service, adding authentication and rate limiting.
+- Service Module
+  - Database
+  - Authentication
+  - Users
+  - Rate Limiter
 
 ### 4️⃣ UI Module
 Adds a Blazor UI for a packing demo and protocol decoder.
+- UI Module
