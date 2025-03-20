@@ -1,11 +1,13 @@
 Health checks are essential for maintaining the reliability and availability of your application. In Binacle.Net, they provide a structured way to monitor system health and integrate with external monitoring tools. By enabling health checks, you can:
 
-✅ Detect failures early and prevent service disruptions.
-🚦 Integrate with load balancers to ensure traffic is routed to healthy instances.
-📊 Monitor system health in real-time with external tools like Prometheus and Grafana.
+- ✅ Detect failures early and prevent service disruptions.
+- 🚦 Integrate with load balancers to ensure traffic is routed to healthy instances.
+- 📊 Monitor system health in real-time with external tools like Prometheus and Grafana.
 
-### ⚙️ Configuration
-Health checks are configured via the `HealthChecks.json` file. Below is an example configuration:
+### 🛠️ Configuration
+Health checks are configured via the `HealthChecks.json` file. 
+
+Below is the default configuration:
 
 ```json
 {
@@ -18,15 +20,17 @@ Health checks are configured via the `HealthChecks.json` file. Below is an examp
 }
 ```
 
+You can modify the Health Checks using **Production Overrides** by creating a `HealthChecks.Production.json` file, or by using **Environment Variables**.
+- Location: `/app/Config_Files/DiagnosticsModule` 
+- Full Path: `/app/Config_Files/DiagnosticsModule/HealthChecks.Production.json`
+
+For more information on this refer to the [Configuration](Configuration#%EF%B8%8F-overriding-configuration) page.
+
 ## 🔧 Configuration Options
 - **Enabled** (_boolean_) – Enables (true) or disables (false) health checks.
 - **Path** (_string_) – The endpoint path that health checks respond to (default: `/_health`).
 - **RestrictedIPs** (_array_) – Defines which IPs can perform health checks.
 - **RestrictedChecks** (_array_) – Excludes specific health checks from execution.
-
-You can always use **Production Overrides** by creating a `HealthChecks.Production.json` file, or use **Environment Variables**. 
-
-For more information on this refer to the [Configuration](Configuration#%EF%B8%8F-overriding-configuration) page.
 
 ## 🔒 Restricting Access
 By default, health checks are publicly accessible. However, you can restrict access by defining specific IPs or subnets in RestrictedIPs:
