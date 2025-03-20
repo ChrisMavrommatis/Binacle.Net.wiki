@@ -4,7 +4,7 @@ Health checks are essential for maintaining the reliability and availability of 
 - 🚦 Integrate with load balancers to ensure traffic is routed to healthy instances.
 - 📊 Monitor system health in real-time with external tools like Prometheus and Grafana.
 
-### 🛠️ Configuration
+## 🛠️ Configuration
 Health checks are configured via the `HealthChecks.json` file. 
 
 Below is the default configuration:
