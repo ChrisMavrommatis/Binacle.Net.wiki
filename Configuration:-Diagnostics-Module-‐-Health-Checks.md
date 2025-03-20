@@ -1,7 +1,11 @@
-Health checks are crucial for ensuring the reliability and availability of your application. In Binacle.Net, they provide a robust mechanism for monitoring the application's status and integrating with external monitoring tools. These checks can trigger alerts and route traffic through load balancers, ensuring that requests are directed only to healthy instances of the application.
+Health checks are essential for maintaining the reliability and availability of your application. In Binacle.Net, they provide a structured way to monitor system health and integrate with external monitoring tools. By enabling health checks, you can:
 
-## Configuration
-The health check functionality can be configured via the `HealthChecks.json` file. Below is an example configuration:
+✅ Detect failures early and prevent service disruptions.
+🚦 Integrate with load balancers to ensure traffic is routed to healthy instances.
+📊 Monitor system health in real-time with external tools like Prometheus and Grafana.
+
+### ⚙️ Configuration
+Health checks are configured via the `HealthChecks.json` file. Below is an example configuration:
 
 ```json
 {
@@ -14,45 +18,38 @@ The health check functionality can be configured via the `HealthChecks.json` fil
 }
 ```
 
-### Configuration Options
-- **Enabled**: A boolean flag to enable or disable health checks.
-- **Path**: The endpoint path that health checks will respond to (default is `/_health`).
-- **RestrictedIPs**: An array of IP addresses that are allowed to perform health checks. This can include:
-    - Single IP addresses
-    - Ranges of IP addresses
-    - CIDR notation for specifying subnets
-- **RestrictedChecks**: An array that defines specific health checks to be excluded from execution. This may be necessary if you cannot apply IP restrictions to the health check endpoint, and you want to maintain the confidentiality of your internal setup.
+## 🔧 Configuration Options
+- **Enabled** (_boolean_) – Enables (true) or disables (false) health checks.
+- **Path** (_string_) – The endpoint path that health checks respond to (default: `/_health`).
+- **RestrictedIPs** (_array_) – Defines which IPs can perform health checks.
+- **RestrictedChecks** (_array_) – Excludes specific health checks from execution.
 
-### Built-in Checks
-- **Database**:  This check, typically available with the **Service Module**, queries the configured database to assess its health.
+You can always use **Production Overrides** by creating a `HealthChecks.Production.json` file, or use **Environment Variables**. For more information on this refer to the [Configuration](Configuration#%EF%B8%8F-overriding-configuration) page.
 
-## Example of Restricted IPs
-You can configure the `RestrictedIPs` field with specific IP addresses or ranges. Here are a few examples:
+## 🔒 Restricting Access
+By default, health checks are publicly accessible. However, you can restrict access by defining specific IPs or subnets in RestrictedIPs:
 
 ```json
 "RestrictedIPs": [
   "192.168.1.1",                // Single IP
   "192.168.1.0-192.168.1.255",  // IP Range
-  "192.168.1.0/24",             // IP Range using CIDR notation 
-  "10.0.0.0/8"                  // Another CIDR range
+  "192.168.1.0/24",             // CIDR notation 
+  "10.0.0.0/8"                  // Larger subnet range
 ]
 ```
+This ensures that only authorized systems can query the health check endpoint.
 
-This flexibility allows you to control which systems can perform health checks, enhancing the security of your application.
+## 🛠️ Built-in Checks
+Binacle.Net comes with built-in health checks, including:
 
-## Example of Restricted Checks
-You can configure the `RestrictedChecks` field to prevent specific checks from being executed. For example:
+- ✅ **Database Check** – (Available with the **Service Module**) Queries the database to verify its health.
+
+You can disable specific checks using the RestrictedChecks option. Example:
 
 ```json
 "RestrictedChecks": [
   "Database"
 ]
 ```
+This can be useful if you cannot restrict access via RestrictedIPs but still want to hide sensitive system details from unauthorized users.
 
-## Integrating with Monitoring Tools
-Once health checks are configured and enabled, they can be easily integrated with monitoring tools such as Prometheus, Grafana, or custom alerting systems. This integration can help you monitor the performance and availability of your application in real-time.
-
-## Conclusion
-Health checks are an integral part of maintaining the health of your Binacle.Net application. Proper configuration and integration with monitoring tools ensure high availability and responsiveness, ultimately enhancing the user experience.
-
-For further details or advanced configurations, please refer to the related sections in the Diagnostics Module documentation.
