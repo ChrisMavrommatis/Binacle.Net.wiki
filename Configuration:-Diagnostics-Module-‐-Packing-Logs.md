@@ -47,9 +47,9 @@ For more information on this refer to the [Configuration](Configuration#%EF%B8%8
 ## 🔧 Configuration Options
 - **Enabled** (_boolean_) – Enables or disables packing logs.
 - Log Types:
-  - LegacyPacking – Logs from **v2 packing functions**.
-  - LegacyFitting – Logs from **v1 & v2 fitting functions**.
-  - Packing – Logs from **v3 packing functions**.
+  - **LegacyPacking** – Logs from **v2 packing functions**.
+  - **LegacyFitting** – Logs from **v1 & v2 fitting functions**.
+  - **Packing** – Logs from **v3 packing functions**.
 
 For each type the options is as follows.
 - **Path** (_string_) – Directory where log files are stored.
