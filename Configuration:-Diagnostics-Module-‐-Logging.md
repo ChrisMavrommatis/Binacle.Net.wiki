@@ -17,7 +17,7 @@ log-{date}.txt
 - Logs older than 7 days are automatically deleted to prevent excessive storage use.
 - No manual cleanup is required.
 
-## 🛠️ Default Configuration
+## 🛠️ Configuration
 The default Serilog configuration for Binacle.Net is as follows:
 ```json
 {
