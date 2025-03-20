@@ -24,7 +24,9 @@ Health checks are configured via the `HealthChecks.json` file. Below is an examp
 - **RestrictedIPs** (_array_) – Defines which IPs can perform health checks.
 - **RestrictedChecks** (_array_) – Excludes specific health checks from execution.
 
-You can always use **Production Overrides** by creating a `HealthChecks.Production.json` file, or use **Environment Variables**. For more information on this refer to the [Configuration](Configuration#%EF%B8%8F-overriding-configuration) page.
+You can always use **Production Overrides** by creating a `HealthChecks.Production.json` file, or use **Environment Variables**. 
+
+For more information on this refer to the [Configuration](Configuration#%EF%B8%8F-overriding-configuration) page.
 
 ## 🔒 Restricting Access
 By default, health checks are publicly accessible. However, you can restrict access by defining specific IPs or subnets in RestrictedIPs:
