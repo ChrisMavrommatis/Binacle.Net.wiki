@@ -60,7 +60,7 @@ The default Serilog configuration for Binacle.Net is as follows:
 }
 ```
 
-You can modify the logging configuration using **Production Overrides** by creating a `Serilog.Production.json`.
+You can modify the logging configuration using **Production Overrides** by creating a `Serilog.Production.json` file.
 - Location: `/app/Config_Files/DiagnosticsModule` 
 - Full Path: `/app/Config_Files/DiagnosticsModule/Serilog.Production.json`
 
