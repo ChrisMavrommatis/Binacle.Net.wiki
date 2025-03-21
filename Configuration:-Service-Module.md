@@ -1,42 +1,14 @@
-The **Service Module** equips Binacle.Net for use in public environments by introducing essential features like rate limiting, user management, and authentication. Authenticated users can bypass the rate limiter to ensure seamless access to calculation endpoints.
+The **Service Module** enables Binacle.Net to function as a managed service in public environments by introducing essential features such as **rate limiting**, **user management**, and **authentication**. Authenticated users can bypass rate limits, ensuring seamless access to calculation endpoints.
 
-While Binacle.Net is ideally hosted in a private cloud, the Service Module is designed for those who need a public deployment. Key choices, such as database type, were tailored for Binacle.Net’s needs and cost-effectiveness. However, this module ensures that public hosting remains efficient and prevents excessive, costly requests.
+> [!Note]
+> This module is disabled by default.
 
-## How It Works
-The **Service Module** requires a database for user storage and includes a user management API, with an admin user created by default. Only admins can manage users.
+While Binacle.Net is best suited for **private cloud hosting**, the Service Module allows for controlled public deployment by balancing performance, cost-effectiveness, and security. It prevents excessive resource consumption and helps manage user access efficiently.
 
-It also provides an authentication endpoint, where users can log in and receive a token. This token is used to bypass the rate limiter for calculation endpoints, allowing priority access for authenticated users.
+## ⚙️ Configuration
+All configuration files for the Service Module are located in `/app/Config_Files/ServiceModule`. 
 
-## API Endpoints
-Once enabled, the following API endpoints become available:
-
-### Authentication:
-
-- `POST /api/auth/token`: Authenticates a user by email and password, returning a JWT token. This token is used in the `Authorization` header as a `Bearer` token for subsequent requests.
-
-### User Management:
-- `POST /api/users`: Create a new user.
-- `PUT /api/users/{email}`: Update user details.
-- `PATCH /api/users/{email}`: Change a user's password.
-- `DELETE /api/users/{email}`: Delete a user.
-
-Only admin users can manage other users. Admins can create, modify, activate/deactivate accounts, and promote or demote users. Only active users can interact with the API. Deleting a user is a soft delete—users remain in the database but cannot be restored. A new user with the same email can be created.
-
-## Activating the Service Module
-To enable the **Service Module**, set the following environment variable: `SERVICE_MODULE=True`, or modify the `Features.json` file as shown below:
-
-```json
-{
-  "Features": {
-    "SERVICE_MODULE": "True",
-    "SWAGGER_UI": "NotSet",
-    "UI_MODULE": "NotSet"
-  }
-}
-```
-
-Follow the steps to configure the module. All configuration files are located in `/app/Config_Files/ServiceModule`:
-
+Below is the file structure:
 ```text
 app
 └── Config_Files
@@ -47,10 +19,56 @@ app
         └── Users.json
 ```
 
-## Configuring the Service Module
-To complete setup, configure the following:
+## 🗄️ Database
+The Service Module relies on a database to manage users. You must configure a database for proper operation.
 
-- [Database](Configuration%3A-Service-Module-‐-Database)
-- [Authentication](Configuration%3A-Service-Module-‐-Authentication)
-- [Users](Configuration%3A-Service-Module-‐-Users)
-- [Rate Limiter](Configuration%3A-Service-Module-‐-Rate-Limiter)
+🔗 [Learn more about database configuration →](Configuration%3A-Service-Module-‐-Database)
+
+## 🔐 Authentication
+The module uses stateless JWT tokens for authentication. Users authenticate using their email and password to receive a token.
+
+🔗 [See authentication details →](Configuration%3A-Service-Module-‐-Authentication)
+
+## 👥 Users
+A default admin user is created when the Service Module is first enabled. Admins can manage user access, promote users, and enforce security policies.
+
+🔗 [User management guide →](Configuration%3A-Service-Module-‐-Users)
+
+## 📊 Rate Limiter
+Unauthenticated users are rate-limited to prevent excessive requests. Configure rate limits to control usage.
+
+🔗 [Configure rate limiting →](Configuration%3A-Service-Module-‐-Rate-Limiter)
+
+## 📡 API Endpoints
+Once enabled, the Service Module exposes the following API endpoints:
+
+### 🔑 Authentication API
+- `POST /api/auth/token` – Authenticates a user using email and password, returning a JWT token.<br>
+  The token must be included in the Authorization header as a Bearer token for API requests.
+
+### 👥 User Management API (Admin Only)
+- `POST /api/users` – Create a new user.
+- `PUT /api/users/{email}` – Update user details.
+- `PATCH /api/users/{email}` – Change a user’s password.
+- `DELETE /api/users/{email}` – Soft-delete a user (users remain in the database but cannot be restored).
+
+## 🔑 User Management Rules
+- ✔️ Only admin users can manage other users.
+- ✔️ Admins can create, modify, activate, and deactivate accounts.
+- ✔️ Admins can promote or demote users.
+- ✔️ Only active users can interact with the API.
+- ✔️ Deleting a user is a soft delete – the user remains in the database but cannot be restored.
+- ✔️ A new user with the same email can be created after deletion.
+
+## 🔧 Activating the Service Module
+To enable the Service Module, use one of the following methods:
+
+1. 🏗️ **Environment Variable**: `SERVICE_MODULE=True`
+2. 🛠️ **Production Overrides**: Create or update the `Features.Production.json` file with the following content:
+```json
+{
+  "Features": {
+    "SERVICE_MODULE": "True"
+  }
+}
+```
