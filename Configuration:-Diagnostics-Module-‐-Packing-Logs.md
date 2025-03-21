@@ -38,7 +38,7 @@ Below is the default configuration:
 }
 ```
 
-You can modify the Health Checks using **Production Overrides** by creating a `PackingLogs.Production.json` file, or by using **Environment Variables**.
+You can modify the Packing Logs using **Production Overrides** by creating a `PackingLogs.Production.json` file, or by using **Environment Variables**.
 - 📁 Location: `/app/Config_Files/DiagnosticsModule` 
 - 📌 Full Path: `/app/Config_Files/DiagnosticsModule/PackingLogs.Production.json`
 
