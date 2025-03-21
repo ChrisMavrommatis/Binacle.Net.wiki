@@ -45,17 +45,17 @@ You can modify the Packing Logs using **Production Overrides** by creating a `Pa
 For more information on this refer to the [Configuration](Configuration#%EF%B8%8F-overriding-configuration) page.
 
 ## 🔧 Configuration Options
-- **Enabled** (_boolean_) – Enables or disables packing logs.
+- `Enabled` (_boolean_) – Enables or disables packing logs.
 - Log Types:
-  - **LegacyPacking** – Logs from **v2 packing functions**.
-  - **LegacyFitting** – Logs from **v1 & v2 fitting functions**.
-  - **Packing** – Logs from **v3 packing functions**.
+  - `LegacyPacking` – Logs from **v2 packing functions**.
+  - `LegacyFitting` – Logs from **v1 & v2 fitting functions**.
+  - `Packing` – Logs from **v3 packing functions**.
 
 For each type the options is as follows.
-- **Path** (_string_) – Directory where log files are stored.
-- **FileName** (_string_) – Log file name. `{0}` represents the date.
-- **DateFormat** (_string_) – Defines the format for `{0}` in FileName (e.g., `yyyyMMdd`).
-- **ChannelLimit** (_integer_) – Maximum queue size for logs:
+- `Path` (_string_) – Directory where log files are stored.
+- `FileName` (_string_) – Log file name. `{0}` represents the date.
+- `DateFormat` (_string_) – Defines the format for `{0}` in FileName (e.g., `yyyyMMdd`).
+- `ChannelLimit` (_integer_) – Maximum queue size for logs:
   - `0` = Unlimited <br>
     Limited only by available system memory.
   - `> 0` = Limits the log queue size. <br>
