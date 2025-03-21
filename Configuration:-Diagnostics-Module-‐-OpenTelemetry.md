@@ -1,18 +1,98 @@
-Binacle.Net leverages **OpenTelemetry** to monitor the performance and behavior of the application through detailed tracing and metrics. **OpenTelemetry** is a robust and flexible observability framework, providing key insights into how your application functions in real time.
+**OpenTelemetry** provides distributed tracing, metrics, and logging, helping you monitor and analyze application performance. If Binacle.Net is part of your system, you can push telemetry data to popular platforms for real-time observability.
+
+## 🛠️ Configuration
+OpenTelemetry is configured via the `OpenTelemetry.json` file.
+
+Below is the default configuration:
+
+```json
+{
+  "OpenTelemetry": {
+    "ServiceNamespace": "binacle",
+    "ServiceInstanceId": "1",
+    "AdditionalAttributes": {
+      
+    },
+    "Otlp": {
+      "Enabled": false,
+      "Endpoint": null,
+      "Protocol": "grpc"
+    },
+    "AzureMonitor": {
+      "Enabled": false,
+      "ConnectionString": null,
+      "EnableLiveMetrics": false,
+      "SamplingRatio": 1
+    },
+    "Metrics": {
+      "AdditionalMeters": [
+
+      ],
+      "AdditionalAttributes": {
+        
+      }
+    },
+    "Tracing": {
+      "AdditionalSources": [
+
+      ],
+      "AdditionalAttributes": {
+        
+      }
+    },
+    "Logging": {
+      "AdditionalAttributes": {
+        
+      }
+    }
+  }
+}
+```
+
+You can modify OpenTelemetry configuration using **Production Overrides** by creating an `OpenTelemetry.Production.json` file, or by using **Environment Variables**. 
 
 
-## Core Telemetry Features
-Binacle.Net’s telemetry setup includes:
+Config File path:
+- 📁 Location: `/app/Config_Files/DiagnosticsModule` 
+- 📌 Full Path: `/app/Config_Files/DiagnosticsModule/OpenTelemetry.Production.json`
 
-- **Tracing**: Tracks requests and operations within the application to help diagnose issues and monitor performance.
-- **Metrics**: Collects performance-related data such as request duration, resource consumption, and other runtime behaviors.
+For more information on this refer to the [Configuration](Configuration#%EF%B8%8F-overriding-configuration) page.
 
-> [!Warning]
->
-> Please note: As of now, Binacle.Net does not include a default implementation for telemetry. To collect telemetry data, you must enable Application Insights.
+## 🔧 Configuration Options
 
-## Cloud Providers
-When cloud providers are enabled, Binacle.Net seamlessly integrates telemetry data with these platforms. This extended telemetry allows you to view and analyze performance metrics and traces directly in your cloud monitoring dashboard, providing enhanced visibility into application health and user interactions.
+### 🌍 General Settings
+- `ServiceNamespace` (_string_) – Defines the namespace for your service.
+- `ServiceInstanceId` (_string_) – Unique identifier for the service instance.
+- `AdditionalAttributes` (_object_) – Custom key-value attributes to attach to telemetry data.
+### 📊 Metrics
+- `AdditionalMeters` (_array_) – List of additional meters to include for metric collection.
+- `AdditionalAttributes` (_object_) – Custom attributes for metrics.
+### 🎯 Tracing
+- `AdditionalSources` (_array_) – Additional tracing sources to listen to.
+- `AdditionalAttributes` (_object_) – Custom attributes for traces.
+### 📜 Logging
+- `AdditionalAttributes` (_object_) – Custom attributes for log entries.
 
-### Supported Cloud Providers
-- **Azure Application Insights**: Once enabled, telemetry data is automatically sent to Azure Application Insights, providing access to a suite of monitoring tools for detailed performance analysis.
+### 🌐 OTLP (OpenTelemetry Protocol) Exporter
+The OTLP Exporter is the recommended way to send OpenTelemetry data. It allows you to export traces, metrics, and logs to platforms like Grafana, Jaeger, Tempo, Prometheus, and others.
+
+- `Enabled` (_boolean_) – Enables or disables the OTLP exporter.
+- `Endpoint` (_string?_) – The OTLP collector URL (e.g., `http://localhost:4317`).
+- `Protocol` (_string_) – Supported values:
+  - `"grpc"` (__default__)
+  - `"http/protobuf"`
+
+The recommended way to configure the OTLP exporter can is via the officially supported environment variables.
+
+For a full list of available variables, check the [OpenTelemetry .NET OTLP Exporter Docs](https://github.com/open-telemetry/opentelemetry-dotnet/blob/main/src/OpenTelemetry.Exporter.OpenTelemetryProtocol/README.md#environment-variables).
+
+
+### ☁️ Azure Monitor Exporter
+The Azure Monitor Exporter sends telemetry to Azure Application Insights for monitoring and live diagnostics.
+
+- `Enabled` (_boolean_) – Enables or disables the Azure Monitor exporter.
+- `ConnectionString` (_string?_) – The Azure Monitor connection string.
+- `EnableLiveMetrics` (_boolean_) – Enables live metrics streaming in Application Insights.
+- `SamplingRatio` (_float_, default: `1`) – Defines how much telemetry data to sample (1 = 100% of requests, 0.5 = 50%, etc.).
+
+🔹 Azure Monitor Exporter requires an Application Insights resource. You can retrieve your connection string from the Azure Portal under the "Instrumentation Key" section of your Application Insights instance.
