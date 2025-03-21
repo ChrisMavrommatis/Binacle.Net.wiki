@@ -27,10 +27,10 @@ You can modify the Health Checks using **Production Overrides** by creating a `H
 For more information on this refer to the [Configuration](Configuration#%EF%B8%8F-overriding-configuration) page.
 
 ## 🔧 Configuration Options
-- **Enabled** (_boolean_) – Enables (true) or disables (false) health checks.
-- **Path** (_string_) – The endpoint path that health checks respond to (default: `/_health`).
-- **RestrictedIPs** (_array_) – Defines which IPs can perform health checks.
-- **RestrictedChecks** (_array_) – Excludes specific health checks from execution.
+- `Enabled` (_boolean_) – Enables (true) or disables (false) health checks.
+- `Path` (_string_) – The endpoint path that health checks respond to (default: `/_health`).
+- `RestrictedIPs` (_array_) – Defines which IPs can perform health checks.
+- `RestrictedChecks` (_array_) – Excludes specific health checks from execution.
 
 ## 🔒 Restricting Access
 By default, health checks are publicly accessible. However, you can restrict access by defining specific IPs or subnets in RestrictedIPs:
