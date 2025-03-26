@@ -1,30 +1,12 @@
-The UI Module introduces a user-friendly frontend to Binacle.Net, primarily designed for demonstration purposes. Instead of interacting with the API directly, users can explore and interact with the features of Binacle.Net through a visual interface. This makes it easier to showcase functionality and demonstrate how the system works.
+The UI Module provides a user-friendly interface for interacting with Binacle.Net. Instead of making direct API calls, users can visually explore its features, making it easier to demonstrate and understand the system’s capabilities.
 
-## Features
-- **Packing Demo**: This demo allows users to input bin and item data, and submit packing requests to Binacle.Net’s API. The results are displayed visually, showing how items are packed into each bin. Users can interact with the demo by stepping through the packing process item by item, using controls to see exactly how each item is placed within the bins.
+> [!Note]
+> This module is disabled by default.
 
-- **Protocol Decoder**: The Protocol Decoder allows users to decode ViPaq-encoded packing data and visualize the container layouts in an interactive manner. This tool helps users easily analyze packing arrangements and step through the layout, just like in the Packing Demo.
-<br><br>
-To obtain ViPaq data, use [Version 3](About-the-API#version-3-experimental) of the API.<br>
-For detailed information on ViPaq, check out the [ViPaq Protocol](ViPaq-Protocol).
+## ⚙️ Configuration
+All configuration files for the UI Module are located in `/app/Config_Files/UiModule`. 
 
-## Enabling the  UI Module
-To enable the **UI Module**, set the following environment variable: `UI_MODULE=True`, or modify the `Features.json` file as shown below:
-
-```json
-{
-  "Features": {
-    "SERVICE_MODULE": "NotSet",
-    "SWAGGER_UI": "NotSet",
-    "UI_MODULE": "True"
-  }
-}
-
-```
-
-## Configuration
-The configuration for the **UI Module** is located in `/app/Config_Files/UiModule`. Here’s the relevant structure:
-
+Below is the file structure:
 ```text
 app
 └── Config_Files
@@ -32,11 +14,37 @@ app
         └── ConnectionStrings.json
 ```
 
-## Binacle API Configuration
-The **UI Module** attempts to automatically detect the correct URL for connecting to the Binacle.Net API. However, in some environments—especially when behind proxies or forwarding services—the URL detection may fail, resulting in issues with the Packing Demo or API communication errors.
+## 📦 Packing Demo
+The Packing Demo allows users to input bin and item data, submit packing requests, and visualize how items are packed into each bin.
 
-If you encounter such issues, you may need to manually configure the API endpoint. This can be done by specifying the API URL in the `ConnectionStrings.json` file, as demonstrated below:
+- 🔹 Step-by-step interaction: Users can navigate through the packing process item by item.
+- 🔹 Real-time visualization: See exactly how each item is placed within the bins.
 
+## 📜 Protocol Decoder
+The Protocol Decoder enables users to decode ViPaq-encoded packing data and visualize container layouts interactively. It provides an easy way to analyze packing arrangements and navigate through the layout.
+
+- 📌 To obtain ViPaq data, use [Version 3](About-the-API#version-3-experimental) of the API.
+- 📖 For more details on ViPaq, refer to the [ViPaq Protocol](ViPaq-Protocol).
+
+## 🔧 Activating the UI Module
+To enable the UI Module, use one of the following methods:
+
+1. 🏗️ **Environment Variable**: `UI_MODULE=True`
+2. 🛠️ **Production Overrides**: Create or update the `Features.Production.json` file with the following content:
+```json
+{
+  "Features": {
+    "UI_MODULE": "True"
+  }
+}
+```
+
+## 🛠️ Configuration
+The UI Module attempts to auto-detect the Binacle.Net API URL. However, in some environments—especially when behind proxies or forwarding services—this may fail, causing issues with the Packing Demo or API communication.
+
+If this happens, you can manually specify the API endpoint in `ConnectionStrings.json`.
+
+**Default configuration:**
 ```json
 {
   "ConnectionStrings": {
@@ -45,8 +53,19 @@ If you encounter such issues, you may need to manually configure the API endpoin
 }
 ```
 
-Alternatively, you can provide the API connection string through the environment variable `BINACLEAPI_CONNECTION_STRING`.
+### 🔑 Connection String Fallbacks
+**Connection String Fallbacks** are dedicated environment variables that serve as an additional configuration method for connection strings. 
 
-> [!Warning]
->
-> Environment variables for connection strings do not take precedence over the configuration file. Instead, they act as fallback values if the configuration file does not provide them.
+Each fallback follows the format:
+🔹 Uppercase connection name + `_CONNECTION_STRING`
+
+Using **Connection String Fallbacks** is the recommended way to configure connection strings, ensuring flexibility across environments.
+
+For **Binacle Api**, the connection string is resolved in the following order of priority:
+
+- 1️⃣ **Environment Variable**: `ConnectionStrings__BinacleApi`
+- 2️⃣ **Production Override**: `ConnectionStrings.Production.json`
+- 3️⃣ **Configuration File**: `ConnectionStrings.json` (_not recomended_)
+- 4️⃣ **Connection String Fallback**: `BINACLEAPI_CONNECTION_STRING`
+
+The UI Module will use the highest-priority configuration method it can find.
