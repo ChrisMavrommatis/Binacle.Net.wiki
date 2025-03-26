@@ -1,25 +1,35 @@
-ViPaq is a protocol designed to efficiently encode packing information for one bin.
+**ViPaq** is a protocol designed to efficiently encode packing information for a single bin.
 
-By using binary-level encoding, it maximizes data compactness, making it ideal for storage, transfer, and easy copy-pasting.
+By leveraging binary-level encoding, it maximizes data compactness, making it ideal for:
+- ✅ Storage – Efficiently save packing data
+- ✅ Transfer – Minimize bandwidth usage
+- ✅ Copy-Pasting – Easily share data as a compact string
 
 > [!Warning]
-> This feature is still experimental and can change at any time.
+> ViPaq is still experimental and may change in future versions.
 
-## Purpose
-ViPaq was developed with users in mind, offering a simple, copy-pasteable string format to easily store and transfer bin packing data. While Binacle.Net’s API returns packing data for each bin, the response can become quite large, especially with numerous items. ViPaq addresses this challenge by providing a more compact and manageable representation of the packing information.
+## 🎯 Purpose
+ViPaq was developed to offer a simple, copy-pasteable string format for storing and transferring bin packing data.
 
-## How it works
-ViPaq encodes the dimensions of the bin nd the dimensions and coordinates of each item in a serialized format that maintains the necessary data for visualization and decoding. The structure is straightforward, focusing only on the essential details:
+While Binacle.Net’s API returns detailed packing data, responses can become large when handling numerous items. ViPaq addresses this by compressing the packing information into a compact, manageable representation.
 
+## ⚙️ How it works
+ViPaq encodes the bin's dimensions along with each item's dimensions and coordinates in a serialized format. This ensures all essential data is preserved for visualization and decoding.
+
+## 📌 Data Structure
 ```bash
 [Header] [Number of Items] [Bin: Length, Width, Height] [Item 1: Length, Width, Height, X, Y, Z] [Item 2: Length, Width, Height, X, Y, Z] ... [Item N: Length, Width, Height, X, Y, Z]
 ```
 
-- **Header**: Contains information necessary for decoding the data.
-- **Number of Items**: Indicates how many items are encoded.
-- **Bin**: Includes the bin's length, width, and height.
-- **Items**: Each item is represented by its dimensions (Length, Width, Height) and its coordinates (X, Y, Z), listed in the order they were packed.
+### 🛠️ Components
+- **Header**: Contains metadata for decoding.
+- **Number of Items**: Specifies how many items are encoded.
+- **Bin**: Stores the bin’s length, width, and height.
+- **Items**: Each item is represented by its: 
+  - **Dimensions** → (Length, Width, Height)
+  - **Position** → (X, Y, Z)
 
-The resulting data is then **Base64-encoded**, which further simplifies transfer and storage, as it can be handled as a standard string.
-
-ViPaq uses **Variable Length Encoding (VLE)** to optimize space and compress the data as efficiently as possible. For larger data sets, gzip compression is automatically applied once the encoded data exceeds a certain size threshold.
+### 🔑 Encoding & Compression
+- ✅ Base64 Encoding → Converts the binary data into a **transferable** string format.
+- ✅ Variable Length Encoding (VLE) → Optimizes storage by reducing unnecessary data.
+- ✅ Gzip Compression → Automatically applied when the encoded data exceeds a size threshold.
