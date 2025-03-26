@@ -6,7 +6,7 @@ The Service Module requires a storage solution to save user data.
 ## 🛠️ Configuration
 The database is configured via the `ConnectionStrings.json` file.
 
-Below is the default configuration:
+**Default configuration:**
 ```json
 {
   "ConnectionStrings": {
@@ -17,14 +17,20 @@ Below is the default configuration:
 > [!Warning]
 > Ensure only one database provider is configured at a time.
 
-## 🔑 Connection Strings 
-Connection strings have an additional environment variable specific to each connection string.
-For example, the order of precedence for the Azure Storage connection string is as follows:
+## 🔑 Connection String Fallbacks
+**Connection String Fallbacks** are dedicated environment variables that serve as an additional configuration method for connection strings. 
 
-1. **Environment Variable**: `ConnectionStrings__AzureStorage`
-2. **Production Override**: `ConnectionStrings.Production.json`
-3. **Configuration File**: `ConnectionStrings.json` (_not recomended_)
-4. **Connection String Environment Variable**. `AZURESTORAGE_CONNECTION_STRING`
+Each fallback follows the format:
+🔹 Uppercase connection name + `_CONNECTION_STRING`
+
+Using **Connection String Fallbacks** is the recommended way to configure connection strings, ensuring flexibility across environments.
+
+For **Azure Storage**, the connection string is resolved in the following order of priority:
+
+- 1️⃣ **Environment Variable**: `ConnectionStrings__AzureStorage`
+- 2️⃣ **Production Override**: `ConnectionStrings.Production.json`
+- 3️⃣ **Configuration File**: `ConnectionStrings.json` (_not recomended_)
+- 4️⃣ **Connection String Fallback**: `AZURESTORAGE_CONNECTION_STRING`
 
 The Service Module will use the highest-priority configuration method it can find.
 
