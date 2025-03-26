@@ -14,7 +14,7 @@ The user setting are configured via the `Users.json` file.
 
 You can modify the Packing Logs using **Production Overrides** by creating a `Users.Production.json` file, or by using **Environment Variables**.
 - 📁 Location: `/app/Config_Files/ServiceModule` 
-- 📌 Full Path: `/app/Config_Files/ServiceModule/..Production.json`
+- 📌 Full Path: `/app/Config_Files/ServiceModule/Users.Production.json`
 
 For more information on this refer to the [Configuration](Configuration#%EF%B8%8F-overriding-configuration) page.
 > [!Warning]
