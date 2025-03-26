@@ -7,8 +7,7 @@ Health checks are essential for maintaining the reliability and availability of 
 ## 🛠️ Configuration
 Health checks are configured via the `HealthChecks.json` file. 
 
-Below is the default configuration:
-
+**Default configuration:**
 ```json
 {
   "HealthChecks": {
