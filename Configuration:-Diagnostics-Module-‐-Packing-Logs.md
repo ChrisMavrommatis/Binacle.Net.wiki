@@ -10,8 +10,7 @@ Packing Logs are stored in NDJSON (newline-delimited JSON) format. No built-in a
 ## 🛠️ Configuration
 Packing Logs are configured via the `PackingLogs.json` file. 
 
-Below is the default configuration:
-
+**Default configuration:**
 ```json
 {
   "PackingLogs": {
