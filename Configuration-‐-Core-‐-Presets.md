@@ -1,11 +1,12 @@
-Using presets in Binacle.Net is highly beneficial, especially if your bin configurations remain constant. Instead of including bin definitions in every request, you can define them once and reuse them efficiently.
+Using presets in Binacle.Net can significantly streamline your packing process, especially when bin configurations are consistent. Instead of including bin definitions in every API request, you can define them once in the preset file and reuse them across multiple requests.
 
 > [!Caution] 
->
 > While Binacle.Net assumes the use of centimeters, you can use any measurement system as long as the dimensions are integers and consistent across bins and items.
 
 ## 🛠️ Configuration
-Presets are stored in the `Presets.json` file.
+Presets are stored in the `Presets.json` file. 
+
+This file contains predefined bin configurations that can be used directly in your packing operations.
 
 
 **Default configuration:**
@@ -48,21 +49,16 @@ However, unlike other configurations, presets are rarely modified incrementally.
 - 📁 Location: `/app/Config_Files` 
 - 📌 Full Path: `/app/Config_Files/Presets.json`
 
+---
+
 ## 🔄 Overriding Presets
-Below is an example of how to override the presets in Docker using a bind mount.
-
-**Step 1: Download and Modify the Presets File** <br>
-Download the [Presets.json](https://github.com/ChrisMavrommatis/Binacle.Net/blob/main/src/Binacle.Net.Api/Config_Files/Presets.json) file, and modify it according to your requirements.
-
-**Step 2: Use a Bind Mount to Override Presets** <br>
-Replace the default `Presets.json` file located at `/app/Config_Files/Presets.json` with your customized version.
-
-There are two ways to achieve this locally using Docker:
+There are multiple ways to override the default `Presets.json` file, particularly when using Docker. Below are two methods for overriding the presets file in a Docker environment:
 
 ### 🖥️ Option 1: Command Line
-1. Place your updated `Presets.json` file anywhere on your system.
-2. Open your terminal and navigate to the directory containing your `Presets.json` file.
-3. Run the following command:
+1. Download the [Presets.json](https://github.com/ChrisMavrommatis/Binacle.Net/blob/main/src/Binacle.Net.Api/Config_Files/Presets.json) file and modify it according to your needs.
+2. Place the modified `Presets.json` file anywhere on your system.
+3. Open your terminal and navigate to the directory containing your modified Presets.json file.
+4. Run the following Docker command to mount the updated presets file:
 
 ```bash
 docker run --name binacle-net -p 8080:8080 -e SWAGGER_UI=True -v $(pwd)/Presets.json:/app/Config_Files/Presets.json:ro binacle/binacle-net:latest
@@ -75,17 +71,18 @@ docker run --name binacle-net -p 8080:8080 -e SWAGGER_UI=True -v $(pwd)/Presets.
 ```cmd
 docker run --name binacle-net -p 8080:8080 -e SWAGGER_UI=True -v %cd%/Presets.json:/app/Config_Files/Presets.json:ro binacle/binacle-net:latest
 ```
-
 > [!Note]
 >
 > Since we are using a bind mount for a single file, the full path must be provided.
 
-
 ### 📝 Option 2: Docker Compose
-- Create a Docker Compose file (`compose.yaml`) if you don’t already have one.
-- Place the modified `Presets.json` file in the same directory as your compose.yaml.
-- Navigate to the directory and run:
+If you prefer to use Docker Compose, follow these steps:
 
+1. Create a Docker Compose file (compose.yaml) if you don’t already have one.
+2. Download the [Presets.json](https://github.com/ChrisMavrommatis/Binacle.Net/blob/main/src/Binacle.Net.Api/Config_Files/Presets.json) file and modify it according to your needs.
+3. Place the modified Presets.json file in the same directory as your compose.yaml.
+4. Navigate to the directory containing both the Presets.json and compose.yaml files.
+5. Run the following command:
 ```bash
 docker compose up
 ```
