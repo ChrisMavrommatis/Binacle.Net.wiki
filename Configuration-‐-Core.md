@@ -13,7 +13,7 @@ app
 ## 🎛️ Presets
 Binacle.Net allows you to predefine bin configurations using presets, so you don’t have to send them with each request.
 
-visit the [Presets](Configuration%3A-Core-‐-Presets) page for more details.
+visit the [Presets](Configuration-‐-Core-‐-Presets) page for more details.
 
 ## 🔑 Swagger UI
 Swagger UI provides an interactive interface for exploring and testing the API.
