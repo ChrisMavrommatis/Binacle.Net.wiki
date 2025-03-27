@@ -124,26 +124,26 @@ Each module adds functionality to Binacle.Net. This section provides an overview
 
 ### 🏗️ Binacle.Net Core
 The foundation of Binacle.Net. Provides essential API functionality, Swagger UI, and presets.
-- [📖 Core Overview](Configuration%3A-Core)
-- [⚙️ Presets](Configuration%3A-Core-‐-Presets)
+- [📖 Core Overview](Configuration-‐-Core)
+- [⚙️ Presets](Configuration-‐-Core-‐-Presets)
 
 
 ### 📊 Diagnostics Module
 Handles system health monitoring, logging, and telemetry. This module is always enabled, but not all of its features come enabled by default.
-- [🔍 Diagnostics Module Overview](Configuration%3A-Diagnostics-Module)
-- [📜 Logging](Configuration%3A-Diagnostics-Module-‐-Logging)
-- [❤️‍🩹 Health Checks](Configuration%3A-Diagnostics-Module-‐-Health-Checks)
-- [📦 Packing Logs](Configuration%3A-Diagnostics-Module-‐-Packing-Logs)
-- [📡 OpenTelemetry](Configuration%3A-Diagnostics-Module-‐-OpenTelemetry)
+- [🔍 Diagnostics Module Overview](Configuration-‐-Diagnostics-Module)
+- [📜 Logging](Configuration-‐-Diagnostics-Module-‐-Logging)
+- [❤️‍🩹 Health Checks](Configuration-‐-Diagnostics-Module-‐-Health-Checks)
+- [📦 Packing Logs](Configuration-‐-Diagnostics-Module-‐-Packing-Logs)
+- [📡 OpenTelemetry](Configuration-‐-Diagnostics-Module-‐-OpenTelemetry)
 
 ### 🛡️ Service Module
 Allows Binacle.Net to run as a managed service with authentication and rate limiting.
-- [🔍 Service Module Overview](Configuration%3A-Service-Module)
-- [🗄️ Database](Configuration%3A-Service-Module-‐-Database)
-- [🔐 Authentication](Configuration%3A-Service-Module-‐-Authentication)
-- [👥 Users](Configuration%3A-Service-Module-‐-Users)
-- [📉 Rate Limiter](Configuration%3A-Service-Module-‐-Rate-Limiter)
+- [🔍 Service Module Overview](Configuration-‐-Service-Module)
+- [🗄️ Database](Configuration-‐-Service-Module-‐-Database)
+- [🔐 Authentication](Configuration-‐-Service-Module-‐-Authentication)
+- [👥 Users](Configuration-‐-Service-Module-‐-Users)
+- [📉 Rate Limiter](Configuration-‐-Service-Module-‐-Rate-Limiter)
 
 ### 🎨 UI Module
 Provides a web-based UI for packing demos and protocol decoding.
-- [🖥️ UI Module Overview](Configuration%3A-UI-Module)
+- [🖥️ UI Module Overview](Configuration-‐-UI-Module)
