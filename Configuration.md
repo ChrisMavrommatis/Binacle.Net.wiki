@@ -10,12 +10,12 @@ This guide covers the configuration system, including file-based settings, envir
   - [📝 Using Production Overrides](#-production-overrides)
   - [🌍 Using Environment Variables](#-environment-variables)
   - [🔄 Connection String Fallbacks](#-connection-string-fallbacks)
-- [⚖️ Configuration Precedence](#-configuration-precidence)
+- [⚖️ Configuration Precedence](#%EF%B8%8F-configuration-precidence)
 - [🔧 Configuration Sections](#-binaclenet-modules-overview)
-  - [🏗️ Core](#1%EF%B8%8F⃣-binaclenet-core)
-  - [📊 Diagnostics Module](#2%EF%B8%8F%E2%83%A3-diagnostics-module)
-  - [🛡️ Service Module](#3%EF%B8%8F%E2%83%A3-service-module)
-  - [🎨 UI Module](#4%EF%B8%8F%E2%83%A3-ui-module)
+  - [🏗️ Core](#%EF%B8%8F-binaclenet-core)
+  - [📊 Diagnostics Module](#-diagnostics-module)
+  - [🛡️ Service Module](#%EF%B8%8F-service-module)
+  - [🎨 UI Module](#-ui-module)
 
 ---
 
