@@ -20,19 +20,19 @@ app
 ## 🛠️ Logging
 Binacle.Net utilizes Serilog for logging. 
 
-For setup and customization, see the [Logging](Configuration%3A-Diagnostics-Module-%E2%80%90-Logging) page.
+For setup and customization, see the [Logging](Configuration-‐-Diagnostics-Module-‐-Logging) page.
 
 ## 🩺 Health Checks
 Health Checks monitor the status of Binacle.Net, ensuring reliability.
 
-For more information, refer to the [Health Checks](Configuration%3A-Diagnostics-Module-%E2%80%90-Health-Checks) page.
+For more information, refer to the [Health Checks](Configuration-‐-Diagnostics-Module-‐-Health-Checks) page.
 
 ## 📦 Packing Logs
 Packing Logs track API usage by logging requests and their corresponding results for later analysis. 
 
-For detailed information on configuring and using packing logs, see the [Packing Logs](Configuration%3A-Diagnostics-Module-%E2%80%90-Packing-Logs) page.
+For detailed information on configuring and using packing logs, see the [Packing Logs](Configuration-‐-Diagnostics-Module-‐-Packing-Logs) page.
 
 ## 📊 OpenTelemetry
 OpenTelemetry enables distributed tracing, metrics collection, and logging to provide comprehensive insights into your application's performance. 
 
-To integrate and configure OpenTelemetry for these features, visit the [OpenTelemetry](Configuration%3A-Diagnostics-Module-%E2%80%90-OpenTelemetry) page.
+To integrate and configure OpenTelemetry for these features, visit the [OpenTelemetry](Configuration-‐-Diagnostics-Module-‐-OpenTelemetry) page.
