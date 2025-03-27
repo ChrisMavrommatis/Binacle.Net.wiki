@@ -1,14 +1,19 @@
-The **Service Module** enables Binacle.Net to function as a managed service in public environments by introducing essential features such as **rate limiting**, **user management**, and **authentication**. Authenticated users can bypass rate limits, ensuring seamless access to calculation endpoints.
+The Service Module enables Binacle.Net to function as a managed service in public environments, providing:
+- ✅ Rate limiting
+- ✅ User management
+- ✅ Authentication
+
+Authenticated users can bypass rate limits, ensuring seamless access to API endpoints.
 
 > [!Note]
 > This module is disabled by default.
 
-While Binacle.Net is best suited for **private cloud hosting**, the Service Module allows for controlled public deployment by balancing performance, cost-effectiveness, and security. It prevents excessive resource consumption and helps manage user access efficiently.
+While Binacle.Net is primarily designed for private cloud hosting, the Service Module enables controlled public deployment by balancing performance, security, and cost-effectiveness.
 
 ## ⚙️ Configuration
-All configuration files for the Service Module are located in `/app/Config_Files/ServiceModule`. 
+All configuration files for the Service Module are located in the `/app/Config_Files/ServiceModule` directory. 
 
-Below is the file structure:
+### 📑 Directory Structure
 ```text
 app
 └── Config_Files
@@ -25,17 +30,17 @@ The Service Module relies on a database to manage users. You must configure a da
 🔗 [Learn more about database configuration →](Configuration%3A-Service-Module-‐-Database)
 
 ## 🔐 Authentication
-The module uses stateless JWT tokens for authentication. Users authenticate using their email and password to receive a token.
+The module uses **stateless JWT tokens** for authentication. Users authenticate using their **email and password** to receive a token.
 
-🔗 [See authentication details →](Configuration%3A-Service-Module-‐-Authentication)
+🔗 [See authentication configuration →](Configuration%3A-Service-Module-‐-Authentication)
 
 ## 👥 Users
-A default admin user is created when the Service Module is first enabled. Admins can manage user access, promote users, and enforce security policies.
+When the Service Module is first enabled, a default admin user is created. 
 
-🔗 [User management guide →](Configuration%3A-Service-Module-‐-Users)
+🔗 [Users configuration guide →](Configuration%3A-Service-Module-‐-Users)
 
 ## 📊 Rate Limiter
-Unauthenticated users are rate-limited to prevent excessive requests. Configure rate limits to control usage.
+To prevent excessive requests, unauthenticated users are rate-limited.
 
 🔗 [Configure rate limiting →](Configuration%3A-Service-Module-‐-Rate-Limiter)
 
@@ -61,14 +66,8 @@ Once enabled, the Service Module exposes the following API endpoints:
 - ✔️ A new user with the same email can be created after deletion.
 
 ## 🔧 Activating the Service Module
-To enable the Service Module, use one of the following methods:
-
-1. 🏗️ **Environment Variable**: `SERVICE_MODULE=True`
-2. 🛠️ **Production Overrides**: Create or update the `Features.Production.json` file with the following content:
-```json
-{
-  "Features": {
-    "SERVICE_MODULE": "True"
-  }
-}
+To enable the Service Module, set the environment variable:
+```bash
+SERVICE_MODULE=True
 ```
+
