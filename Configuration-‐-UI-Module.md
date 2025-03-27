@@ -1,12 +1,12 @@
-The UI Module provides a user-friendly interface for interacting with Binacle.Net. Instead of making direct API calls, users can visually explore its features, making it easier to demonstrate and understand the system’s capabilities.
+The UI Module provides a user-friendly interface for interacting with Binacle.Net, allowing users to explore its features visually. This makes it easier to demonstrate and understand the system’s capabilities without making direct API calls.
 
 > [!Note]
 > This module is disabled by default.
 
 ## ⚙️ Configuration
-All configuration files for the UI Module are located in `/app/Config_Files/UiModule`. 
+All configuration files for the UI Module are located in the `/app/Config_Files/UiModule` directory.
 
-Below is the file structure:
+### 📑 Directory Structure
 ```text
 app
 └── Config_Files
@@ -15,34 +15,27 @@ app
 ```
 
 ## 📦 Packing Demo
-The Packing Demo allows users to input bin and item data, submit packing requests, and visualize how items are packed into each bin.
+The Packing Demo allows users to interact with the packing process visually by submitting bin and item data and observing how items are packed into bins.
 
-- 🔹 Step-by-step interaction: Users can navigate through the packing process item by item.
-- 🔹 Real-time visualization: See exactly how each item is placed within the bins.
+- 🔹 Step-by-step Interaction: Users can navigate through the packing process, handling items one by one.
+- 🔹 Real-time Visualization: Watch as each item is placed inside the bins in real-time.
 
 ## 📜 Protocol Decoder
-The Protocol Decoder enables users to decode ViPaq-encoded packing data and visualize container layouts interactively. It provides an easy way to analyze packing arrangements and navigate through the layout.
+The Protocol Decoder enables users to decode ViPaq-encoded packing data and visualize the container layouts interactively. It helps analyze packing arrangements and navigate through the layout easily.
 
 - 📌 To obtain ViPaq data, use [Version 3](About-the-API#version-3-experimental) of the API.
 - 📖 For more details on ViPaq, refer to the [ViPaq Protocol](ViPaq-Protocol).
 
 ## 🔧 Activating the UI Module
-To enable the UI Module, use one of the following methods:
-
-1. 🏗️ **Environment Variable**: `UI_MODULE=True`
-2. 🛠️ **Production Overrides**: Create or update the `Features.Production.json` file with the following content:
-```json
-{
-  "Features": {
-    "UI_MODULE": "True"
-  }
-}
+To enable the UIModule, set the environment variable:
+```bash
+UI_MODULE=True
 ```
 
 ## 🛠️ Configuration
-The UI Module attempts to auto-detect the Binacle.Net API URL. However, in some environments—especially when behind proxies or forwarding services—this may fail, causing issues with the Packing Demo or API communication.
+The UI Module attempts to auto-detect the **Binacle.Net API URL** by default. However, in some cases—particularly when using proxies or forwarding services—automatic detection may fail, leading to issues with the Packing Demo or API communication.
 
-If this happens, you can manually specify the API endpoint in `ConnectionStrings.json`.
+If automatic detection fails, you can manually specify the API endpoint for **BinacleApi **in the ConnectionStrings.json file.
 
 **Default configuration:**
 ```json
@@ -53,19 +46,5 @@ If this happens, you can manually specify the API endpoint in `ConnectionStrings
 }
 ```
 
-### 🔑 Connection String Fallbacks
-**Connection String Fallbacks** are dedicated environment variables that serve as an additional configuration method for connection strings. 
+🔗 For more details on how to configure connection strings, refer to the [Connection String Fallbacks section](Configuration#-connection-string-fallbacks).
 
-Each fallback follows the format:
-🔹 Uppercase connection name + `_CONNECTION_STRING`
-
-Using **Connection String Fallbacks** is the recommended way to configure connection strings, ensuring flexibility across environments.
-
-For **Binacle Api**, the connection string is resolved in the following order of priority:
-
-- 1️⃣ **Environment Variable**: `ConnectionStrings__BinacleApi`
-- 2️⃣ **Production Override**: `ConnectionStrings.Production.json`
-- 3️⃣ **Configuration File**: `ConnectionStrings.json` (_not recomended_)
-- 4️⃣ **Connection String Fallback**: `BINACLEAPI_CONNECTION_STRING`
-
-The UI Module will use the highest-priority configuration method it can find.
