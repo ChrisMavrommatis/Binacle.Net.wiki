@@ -1,8 +1,9 @@
-Health checks are essential for maintaining the reliability and availability of your application. In Binacle.Net, they provide a structured way to monitor system health and integrate with external monitoring tools. By enabling health checks, you can:
+Health checks are vital for ensuring the reliability and availability of your application. In Binacle.Net, health checks offer a structured way to monitor system health and integrate seamlessly with external monitoring tools. Enabling health checks helps you to:
 
-- ✅ Detect failures early and prevent service disruptions.
-- 🚦 Integrate with load balancers to ensure traffic is routed to healthy instances.
+- ✅ Detect failures early to prevent service disruptions.
+- 🚦 Integrate with load balancers to route traffic only to healthy instances.
 - 📊 Monitor system health in real-time with external tools like Prometheus and Grafana.
+
 
 ## 🛠️ Configuration
 Health checks are configured via the `HealthChecks.json` file. 
@@ -19,20 +20,22 @@ Health checks are configured via the `HealthChecks.json` file.
 }
 ```
 
-You can modify the Health Checks using **Production Overrides** by creating a `HealthChecks.Production.json` file, or by using **Environment Variables**.
-- 📁 Location: `/app/Config_Files/DiagnosticsModule` 
-- 📌 Full Path: `/app/Config_Files/DiagnosticsModule/HealthChecks.Production.json`
+You can modify the health check settings through **Production Overrides** by creating a `HealthChecks.Production.json` file, or by using **Environment Variables**.
 
-For more information on this refer to the [Configuration](Configuration#%EF%B8%8F-overriding-configuration) page.
+- 📁 **Location**: `/app/Config_Files/DiagnosticsModule`
+- 📌 **Full Path**: `/app/Config_Files/DiagnosticsModule/HealthChecks.Production.json`
+
+For more information on overriding configurations, refer to the [Configuration](Configuration#%EF%B8%8F-overriding-configuration) page.
+
 
 ## 🔧 Configuration Options
-- `Enabled` (_boolean_) – Enables (true) or disables (false) health checks.
+- `Enabled` (_boolean_) – Enables (`true`) or disables (`false`) health checks.
 - `Path` (_string_) – The endpoint path that health checks respond to (default: `/_health`).
 - `RestrictedIPs` (_array_) – Defines which IPs can perform health checks.
 - `RestrictedChecks` (_array_) – Excludes specific health checks from execution.
 
 ## 🔒 Restricting Access
-By default, health checks are publicly accessible. However, you can restrict access by defining specific IPs or subnets in RestrictedIPs:
+By default, health checks are publicly accessible. However, you can restrict access by specifying allowed IPs or subnets in the `RestrictedIPs` array:
 
 ```json
 "RestrictedIPs": [
@@ -47,14 +50,14 @@ This ensures that only authorized systems can query the health check endpoint.
 ## 🛠️ Built-in Checks
 Binacle.Net comes with built-in health checks, including:
 
-- ✅ **Database Check** – (Available with the **Service Module**) Queries the database to verify its health.
+- ✅ **Database Check** – (Available with the **Service Module**) Verifies the health of the database connection.
 
-You can disable specific checks using the RestrictedChecks option. Example:
+You can disable specific health checks by listing them in the `RestrictedChecks` array. For example, to disable the **Database Check**, you can configure it like this:
 
 ```json
 "RestrictedChecks": [
   "Database"
 ]
 ```
-This can be useful if you cannot restrict access via RestrictedIPs but still want to hide sensitive system details from unauthorized users.
 
+This feature is useful if you cannot restrict access using `RestrictedIPs` but still want to limit exposure to sensitive system details.
