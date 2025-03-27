@@ -1,21 +1,21 @@
-Binacle.Net utilizes Serilog for its logging framework, providing structured and flexible logging. While Serilog offers many advanced features, Binacle.Net supports a predefined subset to ensure stability. It is recommended to use the provided configuration and avoid adding unsupported Serilog features.
+Binacle.Net uses Serilog as its logging framework to provide structured, flexible, and efficient logging capabilities. While Serilog offers many advanced features, Binacle.Net supports a predefined subset to ensure stability. It is recommended to stick with the provided configuration and avoid using unsupported Serilog features.
 
 ## ⚙️ Default Logging Behavior
-By default, Binacle.Net logs to both Console and File outputs, ensuring real-time visibility and historical retention.
+By default, Binacle.Net logs events to both the Console and File outputs, ensuring real-time monitoring and historical log retention.
 
 ## 📟 Console Logging
-✅ Logs are output to the standard console, making it easy to monitor real-time activity.
+✅ Logs are output to the console, allowing you to monitor real-time activity.
 
 ## 📁 File Logging
-✅ Logs are stored in `app/data/logs/`, following a daily logging format:
+✅ Logs are stored in the `app/data/logs/` directory. Logs are created daily with the following naming format:
 
 ```bash
 log-{date}.txt
 ```
 
 ⏳ Retention Policy:
-- Logs older than 7 days are automatically deleted to prevent excessive storage use.
-- No manual cleanup is required.
+- Logs older than 7 days are automatically deleted to save storage.
+- No manual log cleanup is necessary.
 
 ## 🛠️ Configuration
 The default Serilog configuration for Binacle.Net is as follows:
@@ -60,14 +60,20 @@ The default Serilog configuration for Binacle.Net is as follows:
 }
 ```
 
-You can modify the logging configuration using **Production Overrides** by creating a `Serilog.Production.json` file.
-- 📁 Location: `/app/Config_Files/DiagnosticsModule` 
-- 📌 Full Path: `/app/Config_Files/DiagnosticsModule/Serilog.Production.json`
+You can modify the logging configuration through **Production Overrides** by creating a `Serilog.Production.json` file.
 
-For more information on this refer to the [Configuration](Configuration#%EF%B8%8F-overriding-configuration) page.
+- 📁 **Location**: `/app/Config_Files/DiagnosticsModule`
+- 📌 **Full Path**: `/app/Config_Files/DiagnosticsModule/Serilog.Production.json`
 
-However, this is **not recommended** unless you fully understand the implications, as incorrect configurations may impact stability and performance, or crash the application.
+For more details on overriding configurations, refer to the [Configuration](Configuration#%EF%B8%8F-overriding-configuration) page.
 
-For advanced customization, refer to the official Serilog documentation:<br>
-📖 [Configuration Basics](https://github.com/serilog/serilog/wiki/Configuration-Basics)<br>
-📖 [Serilog Settings Configuration](https://github.com/serilog/serilog-settings-configuration)<br>
+> [!Warning]
+> Modifying the logging configuration is not recommended unless you fully understand its implications, as improper configurations can impact application stability or even cause crashes.
+
+---
+
+## Advanced Customization
+
+For advanced customization, refer to the official Serilog documentation:
+- 📖 [Configuration Basics](https://github.com/serilog/serilog/wiki/Configuration-Basics)
+- 📖 [Serilog Settings Configuration](https://github.com/serilog/serilog-settings-configuration)
