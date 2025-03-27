@@ -26,7 +26,6 @@ All configuration files are located in `/app/Config_Files`.
 ```text
 app
 └── Config_Files
-    ├── Features.json
     ├── Presets.json
     ├── DiagnosticsModule
     │   ├── HealthChecks.json
