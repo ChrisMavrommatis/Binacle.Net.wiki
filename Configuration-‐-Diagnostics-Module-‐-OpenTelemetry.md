@@ -1,4 +1,4 @@
-**OpenTelemetry** provides distributed tracing, metrics, and logging, helping you monitor and analyze application performance. If Binacle.Net is part of your system, you can push telemetry data to popular platforms for real-time observability.
+**OpenTelemetry** offers distributed tracing, metrics, and logging, enabling you to monitor and analyze your application's performance. If Binacle.Net is part of your system, you can push telemetry data to popular platforms like **Grafana**, **Jaeger**, **Prometheus**, and **Azure Application Insights** for real-time observability.
 
 ## 🛠️ Configuration
 OpenTelemetry is configured via the `OpenTelemetry.json` file.
@@ -51,12 +51,10 @@ Below is the default configuration:
 
 You can modify OpenTelemetry configuration using **Production Overrides** by creating an `OpenTelemetry.Production.json` file, or by using **Environment Variables**. 
 
+- 📁 **Location**: `/app/Config_Files/DiagnosticsModule` 
+- 📌 **Full Path**: `/app/Config_Files/DiagnosticsModule/OpenTelemetry.Production.json`
 
-Config File path:
-- 📁 Location: `/app/Config_Files/DiagnosticsModule` 
-- 📌 Full Path: `/app/Config_Files/DiagnosticsModule/OpenTelemetry.Production.json`
-
-For more information on this refer to the [Configuration](Configuration#%EF%B8%8F-overriding-configuration) page.
+For more information on overriding configurations, refer to the [Configuration](Configuration#%EF%B8%8F-overriding-configuration) page.
 
 ## 🔧 Configuration Options
 
@@ -74,7 +72,7 @@ For more information on this refer to the [Configuration](Configuration#%EF%B8%8
 - `AdditionalAttributes` (_object_) – Custom attributes for log entries.
 
 ### 🌐 OTLP (OpenTelemetry Protocol) Exporter
-The OTLP Exporter is the recommended way to send OpenTelemetry data. It allows you to export traces, metrics, and logs to platforms like Grafana, Jaeger, Tempo, Prometheus, and others.
+The OTLP Exporter is the recommended way to send OpenTelemetry data. It allows you to export traces, metrics, and logs to platforms like **Grafana**, **Jaeger**, **Tempo**, **Prometheus**, and more.
 
 - `Enabled` (_boolean_) – Enables or disables the OTLP exporter.
 - `Endpoint` (_string?_) – The OTLP collector URL (e.g., `http://localhost:4317`).
@@ -82,7 +80,7 @@ The OTLP Exporter is the recommended way to send OpenTelemetry data. It allows y
   - `"grpc"` (__default__)
   - `"http/protobuf"`
 
-The recommended way to configure the OTLP exporter can is via the officially supported environment variables.
+The recommended way to configure the OTLP exporter is via the officially supported environment variables.
 
 For a full list of available variables, check the [OpenTelemetry .NET OTLP Exporter Docs](https://github.com/open-telemetry/opentelemetry-dotnet/blob/main/src/OpenTelemetry.Exporter.OpenTelemetryProtocol/README.md#environment-variables).
 
