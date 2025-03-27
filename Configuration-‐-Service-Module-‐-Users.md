@@ -26,17 +26,6 @@ For more information on this refer to the [Configuration](Configuration#%EF%B8%8
 ## 🔧 Configuration Options
 - **DefaultAdminUser** : Specifies the default admin user. The fomat is `{email}:{password}`.
 
-### 📧 Email and Password Requirements
-
-- **Email**: The email must be a valid format. It is not used for any communication or marketing purpose.
-- **Password**: Must be at least 10 characters long.
-
-## 🔒 Recommended Practice: Creating a New Admin
-For better security, it is recommended to:
-
-1. **Create a New Admin User**: After configuring the default admin, create a new user account and promote them to admin status.
-2. **Deactivate the Default Admin**: Once a new admin is established, deactivate the default admin account. This reduces the risk of exposing the default credentials.
-
 > [!Note]
 >
 > The Service Module will always ensure the default admin exists in the database. However, it does not enforce whether the account is active.
