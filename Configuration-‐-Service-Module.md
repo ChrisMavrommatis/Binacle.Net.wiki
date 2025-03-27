@@ -45,9 +45,9 @@ To prevent excessive requests, unauthenticated users are rate-limited.
 🔗 [Configure rate limiting →](Configuration-‐-Service-Module-‐-Rate-Limiter)
 
 ## 📡 API Endpoints
-Once enabled, the Service Module exposes additional API endpoints. 
+Once enabled, the Service Module exposes additional API endpoints for user authentication and management.
 
-For more details on this vitit the [API - Users](API-‐-Users) page
+🔗 [See User's API details →](API-‐-Users)
 
 ## 🔧 Activating the Service Module
 To enable the Service Module, set the environment variable:
