@@ -35,7 +35,7 @@ UI_MODULE=True
 ## 🛠️ Configuration
 The UI Module attempts to auto-detect the **Binacle.Net API URL** by default. However, in some cases—particularly when using proxies or forwarding services—automatic detection may fail, leading to issues with the Packing Demo or API communication.
 
-If automatic detection fails, you can manually specify the API endpoint for **BinacleApi **in the ConnectionStrings.json file.
+If automatic detection fails, you can manually specify the API endpoint for **BinacleApi** in the ConnectionStrings.json file.
 
 **Default configuration:**
 ```json
