@@ -45,25 +45,9 @@ To prevent excessive requests, unauthenticated users are rate-limited.
 🔗 [Configure rate limiting →](Configuration-‐-Service-Module-‐-Rate-Limiter)
 
 ## 📡 API Endpoints
-Once enabled, the Service Module exposes the following API endpoints:
+Once enabled, the Service Module exposes additional API endpoints. 
 
-### 🔑 Authentication API
-- `POST /api/auth/token` – Authenticates a user using email and password, returning a JWT token.<br>
-  The token must be included in the Authorization header as a Bearer token for API requests.
-
-### 👥 User Management API (Admin Only)
-- `POST /api/users` – Create a new user.
-- `PUT /api/users/{email}` – Update user details.
-- `PATCH /api/users/{email}` – Change a user’s password.
-- `DELETE /api/users/{email}` – Soft-delete a user (users remain in the database but cannot be restored).
-
-## 🔑 User Management Rules
-- ✔️ Only admin users can manage other users.
-- ✔️ Admins can create, modify, activate, and deactivate accounts.
-- ✔️ Admins can promote or demote users.
-- ✔️ Only active users can interact with the API.
-- ✔️ Deleting a user is a soft delete – the user remains in the database but cannot be restored.
-- ✔️ A new user with the same email can be created after deletion.
+For more details on this vitit the [API - Users](API-‐-Users) page
 
 ## 🔧 Activating the Service Module
 To enable the Service Module, set the environment variable:
