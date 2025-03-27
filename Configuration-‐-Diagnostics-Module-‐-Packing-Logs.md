@@ -1,11 +1,11 @@
-Packing Logs track the usage of the API by logging requests along with their parameters and results. These logs help analyze:
+Packing Logs track API usage by logging requests, parameters, and results. These logs help you analyze:
 
-- 📊 Service Usage – Understand how the API is being used.
-- 📏 Popular Sizes – Identify frequently requested package dimensions.
-- 📦 Packing Efficiency – Determine how often successful packings occur.
-- 🔄 Function Popularity – Track which packing or fitting functions are used most.
+- 📊 **Service Usage** – Understand how the API is being utilized.
+- 📏 **Popular Sizes** – Identify the most frequently requested package dimensions.
+- 📦 **Packing Efficiency** – Determine the frequency of successful packings.
+- 🔄 **Function Popularity** – Track which packing or fitting functions are used most often.
 
-Packing Logs are stored in NDJSON (newline-delimited JSON) format. No built-in analysis is performed—Binacle.Net simply generates the logs, leaving interpretation up to external tools.
+Packing Logs are stored in **NDJSON** (newline-delimited JSON) format. Binacle.Net does not perform any built-in analysis; the logs are simply generated, and interpretation is left to external tools.
 
 ## 🛠️ Configuration
 Packing Logs are configured via the `PackingLogs.json` file. 
@@ -38,10 +38,10 @@ Packing Logs are configured via the `PackingLogs.json` file.
 ```
 
 You can modify the Packing Logs using **Production Overrides** by creating a `PackingLogs.Production.json` file, or by using **Environment Variables**.
-- 📁 Location: `/app/Config_Files/DiagnosticsModule` 
-- 📌 Full Path: `/app/Config_Files/DiagnosticsModule/PackingLogs.Production.json`
+- 📁 **Location**: `/app/Config_Files/DiagnosticsModule` 
+- 📌 **Full Path**: `/app/Config_Files/DiagnosticsModule/PackingLogs.Production.json`
 
-For more information on this refer to the [Configuration](Configuration#%EF%B8%8F-overriding-configuration) page.
+For more information on overriding configurations, refer to the [Configuration](Configuration#%EF%B8%8F-overriding-configuration) page.
 
 ## 🔧 Configuration Options
 - `Enabled` (_boolean_) – Enables or disables packing logs.
