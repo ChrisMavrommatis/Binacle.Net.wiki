@@ -17,7 +17,7 @@
 
 ## [Configuration](Configuration)
 
-- [Core](Configuration---Core)
+- [Core](Configuration-‐-Core)
   - [Presets](Configuration---Core-‐-Presets)
 - [Diagnostics Module](Configuration---Diagnostics-Module)
   - [Logging](Configuration---Diagnostics-Module-‐-Logging)
