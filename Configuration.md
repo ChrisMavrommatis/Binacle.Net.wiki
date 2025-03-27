@@ -105,19 +105,19 @@ Settings__Logs__Retention=5
 ### 🔄 Connection String Fallbacks
 Connection strings can be configured using dedicated environment variables that act as a fallback mechanism. This is the recommended way for connection strings when they contain sensitive credentials.
 
-- 🔹 Format: Uppercase connection name + `_CONNECTION_STRING`
+- 🔹 **Format**: Uppercase connection name + `_CONNECTION_STRING`
+- 🔹 **Example**: `DATABASE_CONNECTION_STRING=endpoint=https://localhost:1413`
 
 
 ## ⚖️ Configuration Precidence
 When multiple configuration methods define the same setting, the following priority order applies (higher wins):
 
-| Order | Method                     | Example Setting (`Logs.Retention`) | Example Connection String (`ConnectionStrings.Database`)      |
-|-------|----------------------------|------------------------------------|---------------------------------------------------------------|
-| 1     | Environment Variable       | `Settings__Logs__Retention=5`      | `ConnectionStrings__Database=endpoint=https://localhost:1413` |
-| 2     | Production Override        | `Settings.Production.json`         | `ConnectionStrings.Production.json`                           |
-| 3     | Direct File Edit           | `Settings.json`                    | `ConnectionStrings.json`                                      |
-| 4     | Connection String Fallback | N/A                                | `DATABASE_CONNECTION_STRING=endpoint=https://localhost:1413`  |
-
+| Order | Method                     | Example Setting <br> (`Logs.Retention`) | Example Connection String <br> (`ConnectionStrings.Database`) |
+|-------|----------------------------|-----------------------------------------|---------------------------------------------------------------|
+| 1     | Environment Variable       | `Settings__Logs__Retention=5`           | `ConnectionStrings__Database=endpoint=https://localhost:1413` |
+| 2     | Production Override        | `Settings.Production.json`              | `ConnectionStrings.Production.json`                           |
+| 3     | Direct File Edit           | `Settings.json`                         | `ConnectionStrings.json`                                      |
+| 4     | Connection String Fallback | N/A                                     | `DATABASE_CONNECTION_STRING=endpoint=https://localhost:1413`  |
 ---
 
 ## 🔧 Binacle.Net Modules Overview
