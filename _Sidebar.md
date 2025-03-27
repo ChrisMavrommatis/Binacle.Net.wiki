@@ -24,12 +24,12 @@
   - [Health Checks](Configuration-‐-Diagnostics-Module-‐-Health-Checks)
   - [Packing Logs](Configuration-‐-Diagnostics-Module-‐-Packing-Logs)
   - [OpenTelemetry](Configuration-‐-Diagnostics-Module-‐-OpenTelemetry)
-- [Service Module](Configuration---Service-Module)
-  - [Database](Configuration---Service-Module-‐-Database)
-  - [Authentication](Configuration---Service-Module-‐-Authentication)
-  - [Users](Configuration---Service-Module-‐-Users)
-  - [Rate Limiter](Configuration---Service-Module-‐-Rate-Limiter)
-- [UI Module](Configuration---UI-Module)
+- [Service Module](Configuration-‐-Service-Module)
+  - [Database](Configuration-‐-Service-Module-‐-Database)
+  - [Authentication](Configuration-‐-Service-Module-‐-Authentication)
+  - [Users](Configuration-‐-Service-Module-‐-Users)
+  - [Rate Limiter](Configuration-‐-Service-Module-‐-Rate-Limiter)
+- [UI Module](Configuration-‐-UI-Module)
 
 ## Other
 - [ViPaq Protocol](ViPaq-Protocol)
