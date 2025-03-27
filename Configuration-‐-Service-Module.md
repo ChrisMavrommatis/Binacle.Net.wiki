@@ -27,22 +27,22 @@ app
 ## 🗄️ Database
 The Service Module relies on a database to manage users. You must configure a database for proper operation.
 
-🔗 [Learn more about database configuration →](Configuration%3A-Service-Module-‐-Database)
+🔗 [Learn more about database configuration →](Configuration-‐-Service-Module-‐-Database)
 
 ## 🔐 Authentication
 The module uses **stateless JWT tokens** for authentication. Users authenticate using their **email and password** to receive a token.
 
-🔗 [See authentication configuration →](Configuration%3A-Service-Module-‐-Authentication)
+🔗 [See authentication configuration →](Configuration-‐-Service-Module-‐-Authentication)
 
 ## 👥 Users
 When the Service Module is first enabled, a default admin user is created. 
 
-🔗 [Users configuration guide →](Configuration%3A-Service-Module-‐-Users)
+🔗 [Users configuration guide →](Configuration-‐-Service-Module-‐-Users)
 
 ## 📊 Rate Limiter
 To prevent excessive requests, unauthenticated users are rate-limited.
 
-🔗 [Configure rate limiting →](Configuration%3A-Service-Module-‐-Rate-Limiter)
+🔗 [Configure rate limiting →](Configuration-‐-Service-Module-‐-Rate-Limiter)
 
 ## 📡 API Endpoints
 Once enabled, the Service Module exposes the following API endpoints:
