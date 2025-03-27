@@ -11,7 +11,7 @@ This guide covers the configuration system, including file-based settings, envir
   - [🌍 Using Environment Variables](#-environment-variables)
   - [🔄 Connection String Fallbacks](#-connection-string-fallbacks)
 - [⚖️ Configuration Precedence](#%EF%B8%8F-configuration-precidence)
-- [🔧 Configuration Sections](#-binaclenet-modules-overview)
+- [🔧 Modules Overview](#-binaclenet-modules-overview)
   - [🏗️ Core](#%EF%B8%8F-binaclenet-core)
   - [📊 Diagnostics Module](#-diagnostics-module)
   - [🛡️ Service Module](#%EF%B8%8F-service-module)
