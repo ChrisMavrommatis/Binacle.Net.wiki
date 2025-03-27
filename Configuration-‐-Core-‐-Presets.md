@@ -46,8 +46,8 @@ For more information on this refer to the [Configuration](Configuration#%EF%B8%8
 
 However, unlike other configurations, presets are rarely modified incrementally. In most cases, it’s best to override the entire file instead of making selective changes.
 
-- 📁 Location: `/app/Config_Files` 
-- 📌 Full Path: `/app/Config_Files/Presets.json`
+- 📁 **Location**: `/app/Config_Files` 
+- 📌 **Full Path**: `/app/Config_Files/Presets.json`
 
 ---
 
