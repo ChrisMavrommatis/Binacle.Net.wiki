@@ -1,8 +1,8 @@
 Version 3 of the Binacle.Net API builds upon Version 2's Pack By Custom but only accepts an algorithm selection as a parameter. It also introduces ViPaq, a protocol for encoding packing information efficiently.
 
 🔍 Learn more:
-- [What the fitting function is](about-the-api#fitting-function)
-- [What the packing function is](about-the-api#packing-function)
+- [What the fitting function is](about-the-api#-fitting)
+- [What the packing function is](about-the-api#-packing)
 - [ViPaq Protocol](ViPaq-Protocol)
 
 > [!Warning] 
