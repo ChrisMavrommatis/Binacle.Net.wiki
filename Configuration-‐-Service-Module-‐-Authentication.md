@@ -1,6 +1,5 @@
-The **Service Module** in Binacle.Net uses **stateless JWT tokens** to allow authenticated users to bypass the rate limiter. These tokens are generated through the authentication endpoint and remain valid for a specified duration.
+The **Service Module** in Binacle.Net uses **stateless JWT tokens** to authenticate users and bypass the rate limiter. These tokens are generated through the authentication endpoint and remain valid for a specified duration.
 
-To enable token generation, the Service Module requires proper configuration.
 
 ## 🛠️ Configuration
 The JWT Auth settings are configured via the `JwtAuth.json` file.
@@ -18,8 +17,8 @@ The JWT Auth settings are configured via the `JwtAuth.json` file.
 ```
 
 You can modify the JWT Settings using **Production Overrides** by creating a `JwtAuth.Production.json` file, or by using **Environment Variables**.
-- 📁 Location: `/app/Config_Files/ServiceModule` 
-- 📌 Full Path: `/app/Config_Files/ServiceModule/JwtAuth.Production.json`
+- 📁 **Location**: `/app/Config_Files/ServiceModule` 
+- 📌 **Full Path**: `/app/Config_Files/ServiceModule/JwtAuth.Production.json`
 
 For more information on this refer to the [Configuration](Configuration#%EF%B8%8F-overriding-configuration) page.
 
