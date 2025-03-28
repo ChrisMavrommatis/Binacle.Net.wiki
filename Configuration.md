@@ -15,7 +15,7 @@ This guide covers the configuration system, including file-based settings, envir
   - [🏗️ Core](#%EF%B8%8F-binaclenet-core)
   - [📊 Diagnostics Module](#-diagnostics-module)
   - [🛡️ Service Module](#%EF%B8%8F-service-module)
-  - [🎨 UI Module](#-ui-module)
+  - [🖥️ UI Module](%EF%B8%8F-ui-module)
 
 ---
 
