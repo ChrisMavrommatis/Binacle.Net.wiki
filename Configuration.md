@@ -124,8 +124,8 @@ Each module adds functionality to Binacle.Net. This section provides an overview
 
 ### 🏗️ Binacle.Net Core
 The foundation of Binacle.Net. Provides essential API functionality, Swagger UI, and presets.
-- [📖 Core Overview](Configuration-‐-Core)
-- [⚙️ Presets](Configuration-‐-Core-‐-Presets)
+- [🔍 Core Overview](Configuration-‐-Core)
+- [📖 Presets](Configuration-‐-Core-‐-Presets)
 
 
 ### 📊 Diagnostics Module
@@ -144,6 +144,6 @@ Allows Binacle.Net to run as a managed service with authentication and rate limi
 - [👥 Users](Configuration-‐-Service-Module-‐-Users)
 - [📉 Rate Limiter](Configuration-‐-Service-Module-‐-Rate-Limiter)
 
-### 🎨 UI Module
+### 🖥️ UI Module
 Provides a web-based UI for packing demos and protocol decoding.
-- [🖥️ UI Module Overview](Configuration-‐-UI-Module)
+- [🔍 UI Module Overview](Configuration-‐-UI-Module)
