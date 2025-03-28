@@ -8,11 +8,11 @@
 - [The Bin Set](Integration%3A-The-Bin-Set)
 - [A Typical Implementation](Integration%3A-A-Typical-Implementation)
 
-## API
-- [v1]
-- [v2]
-- [v3]
-- [Users](API-‐-Users)
+## API 📡
+- [V1](API-‐-V1) 🚨
+- [V2](API-‐-V2) ⚖️
+- [V3](API-‐-V3) 🧪
+- [Users](API-‐-Users) 👥
 
 
 ## [Configuration](Configuration)
