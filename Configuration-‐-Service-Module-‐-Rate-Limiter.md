@@ -1,4 +1,4 @@
-When the **Service Module** is enabled, rate limiting is applied to the calculation endpoints. The rate limiter is preconfigured with default settings, but you can adjust these to fit your specific requirements.
+When the **Service Module** is enabled, **rate limiting** is applied to calculation endpoints to prevent abuse and ensure fair usage. By default, Binacle.Net enforces a predefined rate limit, but you can customize these settings to fit your needs.
 
 ## 🛠️ Configuration
 The rate limiter is configured via the `RateLimiter.json` file. 
@@ -13,32 +13,35 @@ The rate limiter is configured via the `RateLimiter.json` file.
 ```
 
 You can modify the Rate Limiter using **Production Overrides** by creating a `RateLimiter.Production.json` file, or by using **Environment Variables**.
-- 📁 Location: `/app/Config_Files/ServiceModule` 
-- 📌 Full Path: `/app/Config_Files/ServiceModule/RateLimiter.Production.json`
+- 📁 **Location**: `/app/Config_Files/ServiceModule` 
+- 📌 **Full Path**: `/app/Config_Files/ServiceModule/RateLimiter.Production.json`
 
 For more information on this refer to the [Configuration](Configuration#%EF%B8%8F-overriding-configuration) page.
 
 ## 🔧 Configuration Options
 
-- **Anonymous**: Specifies the rate limiter settings for anonymous users. This global setting applies to all anonymous users collectively, meaning the limit is shared across all users. For example, if you set the rate limit to 10 requests per minute, it applies to all anonymous users combined, not individually.
+### 👤 Anonymous Requests
+The Anonymous setting defines the rate limit for unauthenticated users.
+
+This global limit applies collectively to all anonymous users, meaning if the limit is set to 10 requests per minute, it applies across all anonymous users, not individually.
 
 ## ⚙️ Rate Limiter Configuration
-The rate limiter configuration follows the format:
+The rate limiter follows this syntax:
 ```text
-{RateLimiterType}::{RateLimiterConfiguration}
+{RateLimiterType}::{Number of requests}/{Time in seconds}[-{Segments}]
 ```
 
-**🔑 Supported Rate Limiter Types**
+🔑 **Supported Rate Limiter Types**
 - **Fixed Window** (`FixedWindow`)
 - **Sliding Window** (`SlidingWindow`)
 
 
 ## 🕰️ Fixed Window
-The Fixed Window rate limiter enforces a hard limit on the number of requests within a fixed time window. It applies a constant rate limit regardless of when the requests occur within the window.
+The **Fixed Window** strategy enforces a strict limit within a fixed time window. Once the window resets, users can make new requests.
 
-**Configuration Format:**
+**Format:**
 ```text
-{Number of requests}/{Time in seconds}
+FixedWindow::{Number of requests}/{Time in seconds}
 ```
 
 **Example:**
@@ -50,14 +53,14 @@ FixedWindow::10/60
 - **10**: Allows 10 requests during the time window.
 - **60**: Time window lasts 60 seconds (1 minute).
 
-This configuration limits users to a maximum of 10 requests every 60 seconds, with the counter resetting at the end of each window.
+If a user exceeds this limit, their requests are rejected until the next window.
 
 ## ↔️ Sliding Window
-The Sliding Window rate limiter provides a more adaptive approach by dividing the time window into smaller segments. This smoother traffic handling reduces sudden bursts or idle periods, ensuring a more consistent request flow.
+The **Sliding Window** strategy provides a more flexible limit by dividing the time window into smaller segments. This helps smooth traffic distribution and prevents sudden bursts.
 
-**Configuration Format:**
+**Format:**
 ```text
-{Number of requests}/{Time in seconds}-{Number of segments}
+SlidingWindow::{Number of requests}/{Time in seconds}-{Number of segments}
 ```
 
 **Example:**
@@ -70,4 +73,4 @@ SlidingWindow::100/30-3
 - **30**: Time window lasts 30 seconds.
 - **3**: The window is divided into 3 segments.
 
-In this configuration, the time window is split into 3 segments. When requests in expired segments are processed, they’re recycled into the current segment, leading to a more balanced distribution of requests over time.
+When a segment expires, its requests are recycled into the current segment for a more balanced request flow.
