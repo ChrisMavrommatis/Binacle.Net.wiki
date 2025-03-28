@@ -1,5 +1,5 @@
 ## Contents
-Binacle.Net employs specialized algorithms and techniques to address different aspects of the bin packing problem. Below are the key sections:
+Binacle.Net leverages specialized algorithms and techniques to address various aspects of the bin packing problem. Below are the key sections detailing how the system functions:
 - [🧠 Algorithms](#algorithms)
 - [🛠️ Functions](#functions)
 
@@ -37,28 +37,11 @@ The Best Fit Decreasing (BFD) algorithm, also in the experimental stage and avai
 ---
 
 ## 🛠️ Functions
-Binacle.Net provides two core functions to address different packing needs:
-- 🎯 **Fitting** – Determines if a given set of items can fit inside a bin
-- 📦 **Packing** – Determines not only if items fit but also their precise placement within the bin
+Binacle.Net provides two essential functions to address your packing needs: **Fitting** and **Packing**.
 
-### 🎯 Fitting 
-The Fitting function checks whether a specific set of items can fit into a predefined bin.
+- 🧩 **Fitting**: Checks if a set of items can fit into a bin.
+- 📦 **Packing**: Not only determines if items fit, but also calculates their precise placement within the bin.
 
-**🚀 Why use Fitting?**
-- ✅ Ideal for pre-checks before checkout or shipping
-- ✅ Returns a result indicating which items fit and which do not
-- ✅ Provides a fast, real-time assessment of bin suitability
+These functions are designed for speed and precision, enabling quick, real-time packing decisions.
 
-### 📦 Packing
-The Packing function goes beyond Fitting, determining exactly where each item is placed within the bin. If all items don’t fit, the function attempts to optimize placement to pack as many items as possible.
-
-**📌 Why use Packing?**
-- ✅ Tracks item positions inside the bin
-- ✅ Optimizes space usage for better packing efficiency
-- ✅ Helps fulfillment teams with step-by-step packing instructions
-
-
-> [!Note] 
-> Both the **Fitting** and **Packing** functions support multiple bins in a single request. 
->
-> The API will return results for each bin in one response, reducing the need for multiple API calls and improving overall efficiency in your packing workflow.
+For a detailed overview, visit the [About the API](#About-the-API#%EF%B8%8F-core-functions) page to learn more about how these functions work.
