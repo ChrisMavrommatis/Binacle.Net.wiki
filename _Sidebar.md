@@ -8,14 +8,14 @@
 - [The Bin Set](Integration%3A-The-Bin-Set)
 - [A Typical Implementation](Integration%3A-A-Typical-Implementation)
 
-## API 📡
+## 📡 API 
 - [V1](API-‐-V1) 🚨
 - [V2](API-‐-V2) ⚖️
 - [V3](API-‐-V3) 🧪
 - [Users](API-‐-Users) 👥
 
 
-## [Configuration](Configuration) 🔧
+## [🔧 Configuration](Configuration) 
 
 - [🏗️ Core](Configuration-‐-Core)
   - [📖 Presets](Configuration-‐-Core-‐-Presets)
@@ -23,13 +23,13 @@
   - [📜 Logging](Configuration-‐-Diagnostics-Module-‐-Logging) 
   - [❤️‍🩹 Health Checks](Configuration-‐-Diagnostics-Module-‐-Health-Checks) 
   - [📦 Packing Logs](Configuration-‐-Diagnostics-Module-‐-Packing-Logs) 
-  - [📡 OpenTelemetry](Configuration-‐-Diagnostics-Module-‐-OpenTelemetry) 📡
-- [Service Module](Configuration-‐-Service-Module) 🛡️
-  - [Database](Configuration-‐-Service-Module-‐-Database) 🗄️
-  - [Authentication](Configuration-‐-Service-Module-‐-Authentication) 🔐
-  - [Users](Configuration-‐-Service-Module-‐-Users) 👥
-  - [Rate Limiter](Configuration-‐-Service-Module-‐-Rate-Limiter) 📉
-- [UI Module](Configuration-‐-UI-Module) 🖥️
+  - [📡 OpenTelemetry](Configuration-‐-Diagnostics-Module-‐-OpenTelemetry)
+- [🛡️ Service Module](Configuration-‐-Service-Module) 
+  - [🗄️ Database](Configuration-‐-Service-Module-‐-Database) 
+  - [🔐 Authentication](Configuration-‐-Service-Module-‐-Authentication) 
+  - [👥 Users](Configuration-‐-Service-Module-‐-Users) 
+  - [📉 Rate Limiter](Configuration-‐-Service-Module-‐-Rate-Limiter) 
+- [🖥️ UI Module](Configuration-‐-UI-Module) 
 
 ## Other
 - [ViPaq Protocol](ViPaq-Protocol)
