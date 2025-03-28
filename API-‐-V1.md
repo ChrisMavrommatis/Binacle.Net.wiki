@@ -9,14 +9,14 @@ Version 1 of the Binacle.Net API focuses exclusively on the **Fitting** function
 
 ### 📜 Presets
 `GET /api/v1/presets` <br>
-📦 Returns a list of predefined bin collections. <br>
+📩 Returns a list of predefined bin collections. <br>
 
-### 📥 Query by Preset
+### 💡 Query by Preset
 `POST /api/v1/query/by-preset/{preset}` <br>
 📡 Provide a list of items and a preset key. <br>
-📦 The API will return the smallest bin from the preset that can fit all items (if possible). <br>
+📩 The API will return the smallest bin from the preset that can fit all items (if possible). <br>
 
-### 📤 Query by Custom
+### 💡 Query by Custom
 `POST /api/v1/query/by-custom` <br>
 📡 Provide a list of bins and items. <br>
-📦 Returns the smallest bin from the given bins that fits all items. <br>
+📩 Returns the smallest bin from the given bins that fits all items. <br>
