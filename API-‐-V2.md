@@ -29,3 +29,17 @@ Version 2 of the Binacle.Net API expands upon Version 1 by providing both the Fi
 `POST /api/v2/pack/by-custom` <br>
 📡 **Request**: Provide a list of bins and items. <br>
 📩 **Returns**: The API performs the Packing function and returns results for each bin, including the specific locations for each item. <br>
+
+
+## 📐 Fitting Parameters
+The Fit endpoints support the following optional parameters, which are disabled by default:
+- **Report Fitted Items**: Include details of items that fit.
+- **Report Unfitted Items**: Include details of items that couldn't fit.
+- **Find Smallest Bin Only**: Return only the smallest bin that fits all items.
+
+## 📦 Packing Parameters
+The Pack endpoints accepts the following optional parameters, which are disabled by default:
+- **Opt In To Early Fails**: Stop early if items cannot be packed.
+- **Report Packed Items Only When Fully Packed**: Only show results if all items are packed.
+- **Never Report Unpacked Items**: Hide details of unpacked items.
+- **Stop At Smallest Bin**: Stop checking bins after finding the smallest valid one.
