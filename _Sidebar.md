@@ -1,7 +1,7 @@
 ## [Home](Home)
 - [How Binacle.Net Works](How-Binacle.Net-Works)
 - [📡 About the API](About-the-API)
-- [Quick Start](Quick-Start)
+- [🚀 Quick Start](Quick-Start)
 - [🔧 Configuration](Configuration)
 
 ## [Integration](Integration)
