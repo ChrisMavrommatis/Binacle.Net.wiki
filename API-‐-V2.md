@@ -1,8 +1,8 @@
 Version 2 of the Binacle.Net API expands upon Version 1 by providing both the Fitting and Packing functions. In addition to finding the smallest bin for fitting, it returns results for all bins. This version provides more detailed information and increased flexibility compared to the deprecated Version 1.
 
 🔍 Learn more: 
-- [What the fitting function is](about-the-api#fitting)
-- [What the packing function is](about-the-api#packing)
+- [What the fitting function is](about-the-api#-fitting)
+- [What the packing function is](about-the-api#-packing)
 
 ## 🔌 Endpoints
 
