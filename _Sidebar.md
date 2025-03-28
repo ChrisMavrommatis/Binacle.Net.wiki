@@ -1,7 +1,8 @@
 ## [Home](Home)
 - [How Binacle.Net Works](How-Binacle.Net-Works)
-- [About the API](About-the-API)
+- [📡 About the API](About-the-API)
 - [Quick Start](Quick-Start)
+- [🔧 Configuration](Configuration)
 
 ## [Integration](Integration)
 - [Dimensions and Unit of Measurement](Integration%3A-Dimensions-and-Unit-of-Measurement)
@@ -15,7 +16,7 @@
 - [Users](API-‐-Users) 👥
 
 
-## [🔧 Configuration](Configuration) 
+## 🔧 Configuration
 
 - [🏗️ Core](Configuration-‐-Core)
   - [📖 Presets](Configuration-‐-Core-‐-Presets)
