@@ -1,4 +1,6 @@
-## [Home](Home)
+[Home](Home)
+
+## Main
 - [🏗️ How Binacle.Net Works](How-Binacle.Net-Works)
 - [🚀 Quick Start](Quick-Start)
 - [Integration](Integration)
