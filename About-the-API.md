@@ -1,6 +1,9 @@
-Binacle.Net offers three versions of its API, each tailored to different needs.
+Binacle.Net is a powerful API designed to solve the 3D Bin Packing Problem in real time. Whether you need to **verify if items fit** or **optimize their placement**, Binacle.Net offers fast, efficient solutions.
+
+With multiple API versions and flexible packing functions, Binacle.Net adapts to different use cases, from **e-commerce fulfillment** to **warehouse logistics**.
 
 ## 🔢 API Versions
+Binacle.Net offers three versions of its API, each tailored to different needs.
 
 ### 🚨 Version 1 (Deprecated)
 Version 1 focuses solely on the Fitting function, identifying the smallest bin that can accommodate all provided items.
