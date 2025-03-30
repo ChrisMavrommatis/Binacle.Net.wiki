@@ -22,14 +22,14 @@ To achieve accurate packing, your system must define product dimensions correctl
 
 ➡️ Read more: [Dimensions and Unit of Measurement](Integration-Guide-‐-Dimensions-and-Unit-of-Measurement)
 
-## 📦 Configuring Your Bin Set
+## 📦 Your Bin Set
 Selecting the appropriate bins is critical to maximizing packing efficiency. This section covers:
 
 - Using final bin destination dimensions (e.g., lockers or storage bins).
 - Using your own packaging boxes as predefined bins.
 - Additional considerations to ensure scalability, customer experience, and operational efficiency.
 
-➡️ Read more: [Configuring-Your-Bin-Set](Integration-Guide-‐-Configuring-Your-Bin-Set)
+➡️ Read more: [Your-Bin-Set](Integration-Guide-‐-Your-Bin-Set)
 
 
 ## 🚀 Step-by-Step Implementation
