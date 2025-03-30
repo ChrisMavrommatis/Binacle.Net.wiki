@@ -9,7 +9,7 @@
 ## 🔗 Integration
 - [📏 Dimensions and Unit of Measurement](Integration-Guide-‐-Dimensions-and-Unit-of-Measurement)
 - [📦 Your Bin Set](Integration-Guide-‐-Your-Bin-Set)
-- [A Typical Implementation](Integration%3A-A-Typical-Implementation)
+- [🌟 Typical Integration Process](Integration-Guide-‐-Typical-Integration-Process)
 
 ## 📡 API 
 - [V1](API-‐-V1) 🚨
