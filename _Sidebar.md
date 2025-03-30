@@ -6,7 +6,7 @@
 - [📡 About the API](About-the-API)
 - [🔧 Configuration](Configuration)
 
-## 🔗 Integration
+## 🔗 Integration Guide
 - [📏 Dimensions and Unit of Measurement](Integration-Guide-‐-Dimensions-and-Unit-of-Measurement)
 - [📦 Your Bin Set](Integration-Guide-‐-Your-Bin-Set)
 - [🌟 Typical Integration Process](Integration-Guide-‐-Typical-Integration-Process)
