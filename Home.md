@@ -16,7 +16,7 @@ Get started with Binacle.Net in just a few steps! The Quick Start Guide covers t
 ## 🔍 [How Binacle.Net Works](How-Binacle.Net-Works)
 Discover the algorithms behind Binacle.Net and learn how it handles fitting and packing items into bins.
 
-## 📦 [About the API](About-the-API)
+## 📡 [About the API](About-the-API)
 Understand the API endpoints, including how to use presets, send custom bin and item data, and query by preset to find the most efficient packing solution.
 
 Below are the main API versions and related resources:
