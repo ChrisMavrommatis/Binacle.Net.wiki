@@ -23,13 +23,13 @@ To achieve accurate packing, your system must define product dimensions correctl
 ➡️ Read more: [Dimensions and Unit of Measurement](Integration-Guide-‐-Dimensions-and-Unit-of-Measurement)
 
 ## 📦 Configuring Your Bin Set
-Your bin selection significantly impacts packing efficiency. This section explains:
+Selecting the appropriate bins is critical to maximizing packing efficiency. This section covers:
 
-- Choosing the right bins for your products
-- Defining bin sizes and properties for accurate fitting
-- How Binacle.Net evaluates bin options
+- Using final bin destination dimensions (e.g., lockers or storage bins).
+- Using your own packaging boxes as predefined bins.
+- Additional considerations to ensure scalability, customer experience, and operational efficiency.
 
-➡️ Read more: [Integration: The Bin Set](Integration%3A-The-Bin-Set)
+➡️ Read more: [Configuring-Your-Bin-Set](Integration-Guide-‐-Configuring-Your-Bin-Set)
 
 
 ## 🚀 Step-by-Step Implementation
