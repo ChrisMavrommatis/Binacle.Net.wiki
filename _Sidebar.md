@@ -1,6 +1,6 @@
 ## 📌 Getting Started
 - [🏠 Home](Home)
-- [🏗️ How Binacle.Net Works](How-Binacle.Net-Works)
+- [🔍 How Binacle.Net Works](How-Binacle.Net-Works)
 - [🚀 Quick Start](Quick-Start)
 - [🔗 Integration Guide](Integration-Guide)
 - [📡 About the API](About-the-API)
