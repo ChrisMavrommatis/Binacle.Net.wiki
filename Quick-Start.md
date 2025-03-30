@@ -1,12 +1,14 @@
-Getting started with Binacle.Net is simple. You can quickly run it locally using a Docker image, complete with a pre-configured Swagger UI with to interact with all available API calls.
+Getting started with Binacle.Net is easy! You can run it locally using Docker or deploy it to the cloud, all with minimal setup. The setup runs Binacle.Net with **Swagger UI** and the **UI Module**.
+
+
 
 ## 🖥️ Run Locally with Docker
-This option is the fastest if you want to just try it out.
+The fastest way to try Binacle.Net is by running it in a Docker container.
 
-### Step 1: Install Docker
+### 1️⃣ Install Docker
 Ensure Docker is installed on your system. If not, follow the instructions on the [Docker website](https://www.docker.com/get-started/).
 
-### Step 2: Run Binacle.Net
+### 2️⃣ Run Binacle.Net
 Open your terminal and run:
 
 ```bash
@@ -15,20 +17,20 @@ docker run -d --name binacle-net -p 8080:8080 -e SWAGGER_UI=True -e UI_MODULE=Tr
 
 This command will:
 
-- Pull the latest Binacle.Net image.
-- Start the container with the Swagger UI and UI Module enabled.
-- Expose the API on port 8080.
+- ✔️ Pull the latest Binacle.Net image.
+- ✔️ Start the container with the **Swagger UI** and **UI Module** enabled.
+- ✔️ Expose the API on port 8080.
 
-### Step 3: Access Binacle.Net
+### 3️⃣ Access Binacle.Net
 - **Swagger UI**: http://localhost:8080/swagger/
 - **UI Module**: http://localhost:8080/
 
 ## 📦 Run with Docker Compose 
 For more advanced setups, you can use Docker Compose. Choose one of the provided [Samples](https://github.com/ChrisMavrommatis/Binacle.Net/tree/main/samples/docker) for a quick start:
 
-- [Minimal Setup](https://github.com/ChrisMavrommatis/Binacle.Net/tree/main/samples/docker/minimal-setup): Set up Binacle.Net with minimal configuration.
-- [Full Deployment](https://github.com/ChrisMavrommatis/Binacle.Net/tree/main/samples/docker/full-deployment): Run Binacle.Net with all features enabled, including Azurite for local storage, Open Telemetry and Aspire Dashboard.
-- [UI Module Only](https://github.com/ChrisMavrommatis/Binacle.Net/tree/main/samples/docker/ui-module-only): Run Binacle.Net with just the UI Module for quick visual demos.
+- 🔹 [Minimal Setup](https://github.com/ChrisMavrommatis/Binacle.Net/tree/main/samples/docker/minimal-setup): Set up Binacle.Net with minimal configuration.
+- 🔹 [Full Deployment](https://github.com/ChrisMavrommatis/Binacle.Net/tree/main/samples/docker/full-deployment): Run Binacle.Net with all features enabled, including Azurite for local storage, Open Telemetry and Aspire Dashboard.
+- 🔹 [UI Module Only](https://github.com/ChrisMavrommatis/Binacle.Net/tree/main/samples/docker/ui-module-only): Run Binacle.Net with just the UI Module for quick visual demos.
 
 ## ☁️ Cloud Deployment
 Want to deploy Binacle.Net to the cloud? Here are the recommended platforms:
