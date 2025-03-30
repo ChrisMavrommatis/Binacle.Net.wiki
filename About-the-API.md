@@ -1,7 +1,21 @@
 Binacle.Net offers three versions of its API, each tailored to different needs.
-- [🚨 Version 1 (Deprecated)](API-‐-V1)
-- [⚖️ Version 2](API-‐-V2)
-- [🧪 Version 3 (Experimental)](API-‐-V3)
+
+## 🔢 API Versions
+
+### 🚨 Version 1 (Deprecated)
+Version 1 focuses solely on the Fitting function, identifying the smallest bin that can accommodate all provided items.
+
+➡️ Learn more about [Version 1](API-‐-V1)
+
+### ⚖️ Version 2
+Version 2 of the Binacle.Net API expands upon Version 1 by providing both the Fitting and Packing functions. In addition to finding the smallest bin for fitting, it returns results for all bins. This version provides more detailed information and increased flexibility compared to the deprecated Version 1.
+
+➡️ Learn more about [Version 2](API-‐-V2)
+
+### 🧪 Version 3 (Experimental)
+Version 3 of the Binacle.Net API builds upon Version 2's Pack By Custom but only accepts an algorithm selection as a parameter. It also introduces ViPaq, a protocol for encoding packing information efficiently.
+
+➡️ Learn more about [Version 3](API-‐-V3)
 
 ---
 
