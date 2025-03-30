@@ -1,9 +1,8 @@
-[Home](Home)
-
-## Main
+## 📌 Getting Started
+- [🏠 Home](Home)
 - [🏗️ How Binacle.Net Works](How-Binacle.Net-Works)
 - [🚀 Quick Start](Quick-Start)
-- [Integration](Integration)
+- [Integration Guide](Integration)
 - [📡 About the API](About-the-API)
 - [🔧 Configuration](Configuration)
 
