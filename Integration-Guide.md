@@ -14,11 +14,13 @@ The following sections break down these critical areas, providing clear explanat
 ## 📏 Dimensions and Unit of Measurement
 To achieve accurate packing, your system must define product dimensions correctly. This section covers:
 
-- How Binacle.Net interprets dimensions (e.g., length, width, height)
-- Choosing the right unit of measurement (cm, inches, etc.)
-- Formatting product data for seamless API integration
+- 🧮 Choosing the Right Measurement Unit
+- 📏 Ensuring Consistent Dimensions
+- 🔄 Conversion Considerations
+- ⚖️ Weight Considerations
+- ⚙️ Additional Best Practices
 
-➡️ Read more: [Integration: Dimensions and Unit of Measurement](Integration%3A-Dimensions-and-Unit-of-Measurement)
+➡️ Read more: [Dimensions and Unit of Measurement](Integration-Guide-‐-Dimensions-and-Unit-of-Measurement)
 
 ## 📦 Configuring Your Bin Set
 Your bin selection significantly impacts packing efficiency. This section explains:
