@@ -1,3 +1,5 @@
+Binacle.Net is designed to solve the 3D Bin Packing Problem efficiently using specialized **heuristic algorithms** and **real-time computation techniques**. By balancing speed and accuracy, it provides optimized packing solutions for logistics, warehousing, and e-commerce applications.
+
 ## Contents
 Binacle.Net leverages specialized algorithms and techniques to address various aspects of the bin packing problem. Below are the key sections detailing how the system functions:
 - [🧠 Algorithms](#algorithms)
@@ -44,4 +46,4 @@ Binacle.Net provides two essential functions to address your packing needs: **Fi
 
 These functions are designed for speed and precision, enabling quick, real-time packing decisions.
 
-For a detailed overview, visit the [About the API](#About-the-API#%EF%B8%8F-core-functions) page to learn more about how these functions work.
+📌 For a deeper dive into these functions, visit the [About the API](#About-the-API#%EF%B8%8F-core-functions) page.
