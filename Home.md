@@ -32,7 +32,7 @@ Learn how to integrate Binacle.Net into your platform. Includes detailed section
 - [📦 Your Bin Set](Integration-Guide-‐-Your-Bin-Set)
 - [🌟 Typical Integration Process](Integration-Guide-‐-Typical-Integration-Process)
 
-## ⚙️ [Configuration](Configuration)
+## 🔧 [Configuration](Configuration)
 Customize Binacle.Net to suit your environment. Explore the following configuration modules:
 
 - [🏗️ Core](Configuration-‐-Core): Provides essential API functionality, including Presets customization.
