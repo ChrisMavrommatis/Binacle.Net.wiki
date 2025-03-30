@@ -14,25 +14,25 @@ Explore the following sections to get started and learn more about Binacle.Net:
 Get started with Binacle.Net in just a few steps! The Quick Start Guide covers the basics you need to run it quickly.
 
 ## 🔍 [How Binacle.Net Works](How-Binacle.Net-Works)
-Discover the algorithm behind Binacle.Net, including its First Fit Decreasing (FFD) strategy, and learn how it handles fitting and packing items into bins.
+Discover the algorithms behind Binacle.Net and learn how it handles fitting and packing items into bins.
 
 ## 📦 [About the API](About-the-API)
-Understand the core API endpoints, including how to use presets, send custom bin and item data, and query by preset to find the most efficient packing solution.
+Understand the API endpoints, including how to use presets, send custom bin and item data, and query by preset to find the most efficient packing solution.
 
-## 🔗 [Integration](Integration)
+## 🔗 [Integration Guide](Integration-Guide)
 Learn how to integrate Binacle.Net into your platform. Includes detailed sections on:
 
-- [Dimensions and Unit of Measurement](Integration%3A-Dimensions-and-Unit-of-Measurement)
-- [Bin Set](Integration%3A-The-Bin-Set)
-- [Typical Implementation](Integration%3A-A-Typical-Implementation)
+- [📏 Dimensions and Unit of Measurement](Integration-Guide-‐-Dimensions-and-Unit-of-Measurement)
+- [📦 Your Bin Set](Integration-Guide-‐-Your-Bin-Set)
+- [🌟 Typical Integration Process](Integration-Guide-‐-Typical-Integration-Process)
 
 ## ⚙️ [Configuration](Configuration)
 Customize Binacle.Net to suit your environment. Explore the following configuration modules:
 
-- [Presets](Configuration%3A-Presets): Set up pre-defined bin sets.
-- [Diagnostics Module](Configuration%3A-Diagnostics-Module): Configure logging, health checks, and telemetry.
-- [Service Module](Configuration%3A-Service-Module): Enable rate limiting, authentication, and cloud logging.
-- [UI Module](Configuration%3A-UI-Module): Enable the visual demo interface for packing simulations.
+- [🏗️ Core](Configuration-‐-Core): Provides essential API functionality, including Presets customization.
+- [📊 Diagnostics Module](Configuration-‐-Diagnostics-Module): Configure logging, health checks, and telemetry.
+- [🛡️ Service Module](Configuration-‐-Service-Module): Enable rate limiting, authentication, and cloud logging.
+- [🖥️ UI Module](Configuration-‐-UI-Module): Enable the visual demo interface for packing simulations.
 
 ---
 
