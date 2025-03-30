@@ -19,6 +19,12 @@ Discover the algorithms behind Binacle.Net and learn how it handles fitting and 
 ## 📦 [About the API](About-the-API)
 Understand the API endpoints, including how to use presets, send custom bin and item data, and query by preset to find the most efficient packing solution.
 
+Below are the main API versions and related resources:
+- 🚨 [V1](API-‐-V1): The original version of the API. **It is deprecated**
+- ⚖️ [V2](API-‐-V2): Introduces several new features, including the packing function which tracks the positions of the items.
+- 🧪 [V3](API-‐-V3): Introduces algorithm selection: **This version is still experimental**
+- 👥 [Users](API-‐-Users): Becomes available only after you enable the Service Module.
+
 ## 🔗 [Integration Guide](Integration-Guide)
 Learn how to integrate Binacle.Net into your platform. Includes detailed sections on:
 
