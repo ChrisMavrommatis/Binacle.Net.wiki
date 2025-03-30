@@ -7,7 +7,7 @@
 - [🔧 Configuration](Configuration)
 
 ## 🔗 Integration
-- [Dimensions and Unit of Measurement](Integration%3A-Dimensions-and-Unit-of-Measurement)
+- [📏 Dimensions and Unit of Measurement](Integration-Guide-‐-Dimensions-and-Unit-of-Measurement)
 - [The Bin Set](Integration%3A-The-Bin-Set)
 - [A Typical Implementation](Integration%3A-A-Typical-Implementation)
 
